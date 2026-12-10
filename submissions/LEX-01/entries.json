@@ -1,0 +1,342 @@
+[
+  {
+    "id": "artificial-intelligence",
+    "term": "Artificial intelligence",
+    "collection": "Start Here",
+    "definitionPlain": "Artificial intelligence is the broad field of building computer systems that perform tasks people usually associate with human thinking, like recognizing images, understanding language, or making decisions. It covers many approaches, not just chatbots.",
+    "whyItMatters": "It is the umbrella word people use for almost every new AI tool, so understanding what it does and does not cover helps cut through the hype.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A spam filter, a chess engine, and a translation app are all narrow forms of artificial intelligence.",
+    "sources": [
+      {
+        "title": "Artificial intelligence - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "ai-system",
+    "term": "AI system",
+    "collection": "Start Here",
+    "definitionPlain": "An AI system is a specific piece of software built to do one job, such as recommending a video, detecting fraud, or answering questions. The phrase is often used to point at the whole product rather than the underlying model.",
+    "whyItMatters": "People buy and use systems, not raw models, so the word shifts attention from how it works to what it is for.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A voice assistant on a phone is an AI system that combines speech recognition and a language model.",
+    "sources": [
+      {
+        "title": "AI system - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_system",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "algorithm",
+    "term": "Algorithm",
+    "collection": "Start Here",
+    "definitionPlain": "An algorithm is a fixed set of step by step rules a computer follows to solve a problem or reach an answer. In older software it was written by hand, and in modern AI many of the rules are learned from data.",
+    "whyItMatters": "The word reminds people that behind every automated decision there is a procedure, even when that procedure was learned rather than written.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A recipe that tells you exactly which steps to follow in order is a simple everyday analogy for an algorithm.",
+    "sources": [
+      {
+        "title": "Algorithm - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Algorithm",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "model",
+    "term": "Model",
+    "collection": "Start Here",
+    "definitionPlain": "In AI, a model is the learned part of a system, a large collection of numbers adjusted during training so it can make predictions. The model is the brain, while the app around it is the product people actually touch.",
+    "whyItMatters": "Knowing that the model is only one piece helps people separate the clever core from the interface built on top of it.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A chatbot you talk to is a product, and the model is the trained engine doing the writing behind it.",
+    "sources": [
+      {
+        "title": "Model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mathematical_model",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "data",
+    "term": "Data",
+    "collection": "Start Here",
+    "definitionPlain": "Data is the raw material AI learns from, such as text, images, or measurements. The quality and variety of that material shape what a model can and can not do later.",
+    "whyItMatters": "Who collects the data and how they label it decides a lot of what a system ends up knowing or missing.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A model trained mostly on one language will usually be weaker in others because of the data it saw.",
+    "sources": [
+      {
+        "title": "Data - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "training",
+    "term": "Training",
+    "collection": "Start Here",
+    "definitionPlain": "Training is the long process of showing a model many examples so it adjusts its internal numbers to recognise patterns. It happens once, usually before the model is released, and it is what gives the model its abilities.",
+    "whyItMatters": "Training is expensive and slow, which is why people talk about the cost and the data behind a model rather than the moment you use it.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A model spent weeks training on text before it could hold a conversation.",
+    "sources": [
+      {
+        "title": "Training, validation, test - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "inference",
+    "term": "Inference",
+    "collection": "Start Here",
+    "definitionPlain": "Inference is the moment a trained model is actually used to produce an answer, like generating text or classifying an image. The model has already learned, and inference is the quick step where it applies that learning to your input.",
+    "whyItMatters": "Separating training from inference explains why using a model can feel fast even though building it took a long time.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "When you send a prompt and get a reply, that reply is the result of inference.",
+    "sources": [
+      {
+        "title": "Inference - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Inference",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "prediction",
+    "term": "Prediction",
+    "collection": "Start Here",
+    "definitionPlain": "A prediction is the output a model produces when it guesses what comes next or which category something belongs to. It is a best guess based on patterns, not a statement of fact.",
+    "whyItMatters": "Treating an AI answer as a prediction rather than truth helps people stay skeptical of confident sounding output.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A weather model makes a prediction about tomorrow, and it is often right but not always.",
+    "sources": [
+      {
+        "title": "Statistical prediction - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Predictive_analysis",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "automation",
+    "term": "Automation",
+    "collection": "Start Here",
+    "definitionPlain": "Automation is using a machine to do a task that a person used to do by hand. Traditional automation followed fixed rules, while newer AI automation can handle messier tasks like sorting or writing.",
+    "whyItMatters": "The word frames AI as a tool for work, which is how many people first meet it at a job.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A factory robot arm is automation, and a system that writes emails is a newer form of it.",
+    "sources": [
+      {
+        "title": "Automation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Automation",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "machine-learning",
+    "term": "Machine learning",
+    "collection": "Start Here",
+    "definitionPlain": "Machine learning is the approach where a system improves at a task by studying examples rather than following rules a person wrote. The computer finds the patterns in the data on its own.",
+    "whyItMatters": "It is the idea behind most modern AI, and the shift from writing rules to learning from data is what changed the field.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A spam filter that learns from the messages you flag is doing machine learning.",
+    "sources": [
+      {
+        "title": "Machine learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Machine_learning",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "deep-learning",
+    "term": "Deep learning",
+    "collection": "Start Here",
+    "definitionPlain": "Deep learning is a style of machine learning that uses many layered neural networks to find patterns in large amounts of data. The layers let the system learn complicated features on its own.",
+    "whyItMatters": "It is the engine behind most of the AI tools people use now, from image recognition to language models.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "The technology that recognises faces in a photo is deep learning.",
+    "sources": [
+      {
+        "title": "Deep learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deep_learning",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "neural-network",
+    "term": "Neural network",
+    "collection": "Start Here",
+    "definitionPlain": "A neural network is a computing structure loosely inspired by the brain, made of many small connected units that adjust their strength as they learn. It is the basic building block behind deep learning.",
+    "whyItMatters": "The name explains why people keep comparing AI to a brain, even though the structure is only a rough inspiration.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A simple neural network might have a few layers, while a large language model has many more.",
+    "sources": [
+      {
+        "title": "Neural network - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Natural_neural_network",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "supervised-learning",
+    "term": "Supervised learning",
+    "collection": "Start Here",
+    "definitionPlain": "Supervised learning is machine learning where the system is shown examples that already have the correct answer, so it learns to match inputs to those answers. A person or process provides the labels.",
+    "whyItMatters": "It is the most common way models are first taught, and it explains why the training data often needs careful human labelling.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "Teaching a model to sort photos by showing it thousands of labelled pictures is supervised learning.",
+    "sources": [
+      {
+        "title": "Supervised learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Supervised_learning",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "unsupervised-learning",
+    "term": "Unsupervised learning",
+    "collection": "Start Here",
+    "definitionPlain": "Unsupervised learning is machine learning where the system finds structure in data on its own, without being told the correct answers. It looks for groups or patterns that were not labelled in advance.",
+    "whyItMatters": "It shows that a model can sometimes learn useful structure without anyone hand making answers for it.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A system that groups similar customer records together without labels is doing unsupervised learning.",
+    "sources": [
+      {
+        "title": "Unsupervised learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unsupervised_learning",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "reinforcement-learning",
+    "term": "Reinforcement learning",
+    "collection": "Start Here",
+    "definitionPlain": "Reinforcement learning is a style of training where a system learns by trial and error, getting rewards for good actions and penalties for bad ones. It improves through practice rather than labelled examples.",
+    "whyItMatters": "It explains how some systems get very good at a single game or control task through repeated attempts.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A program that learns to play a game by playing it many times uses reinforcement learning.",
+    "sources": [
+      {
+        "title": "Reinforcement learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reinforcement_learning",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "classification",
+    "term": "Classification",
+    "collection": "Start Here",
+    "definitionPlain": "Classification is a machine learning task where the system sorts something into one of a set of categories, like spam or not spam. The output is a label rather than a number.",
+    "whyItMatters": "Many everyday AI tools are really classifiers, and knowing that helps people understand what they are actually doing.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "Deciding whether an email is spam is a classification task.",
+    "sources": [
+      {
+        "title": "Statistical classification - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Statistical_classification",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "regression",
+    "term": "Regression",
+    "collection": "Start Here",
+    "definitionPlain": "Regression is a machine learning task where the system predicts a number, like a price or a temperature, rather than a category. It estimates a continuous value from patterns in data.",
+    "whyItMatters": "It is the quieter cousin of classification and shows that not every AI output is a label, some are numbers.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "Predicting how many tickets an event will sell is a regression task.",
+    "sources": [
+      {
+        "title": "Regression analysis - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Regression_analysis",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "computer-vision",
+    "term": "Computer vision",
+    "collection": "Start Here",
+    "definitionPlain": "Computer vision is the field of teaching machines to interpret images and video, so they can recognise objects, faces, or scenes. It turns pixels into meaning.",
+    "whyItMatters": "It is how many cameras and phone features understand what they are looking at.",
+    "status": "stable",
+    "editorialState": "draft",
+    "example": "A phone that recognises a friend in a photo is using computer vision.",
+    "sources": [
+      {
+        "title": "Computer vision - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Computer_vision",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "natural-language-processing",
+    "term": "Natural language processing",
+    "collection": "Start Here",
+    "definitionPlain": "Natural language processing is the field of teaching machines to understand and generate human text or speech. It covers tasks like translation, summarising, and answering questions.",
+    "whyItMatters": "It is the branch that made chatbots and translation feel natural, and it is where most language models come from.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A tool that translates one language into another is doing natural language processing.",
+    "sources": [
+      {
+        "title": "Natural language processing - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Natural-language_processing",
+        "accessed": "2026-12-10"
+      }
+    ]
+  },
+  {
+    "id": "ai-product",
+    "term": "AI product",
+    "collection": "Start Here",
+    "definitionPlain": "An AI product is a finished thing people use that is built on an AI model, like a writing assistant or a recommendation feature. The product is the polished experience, not the raw model underneath.",
+    "whyItMatters": "It keeps the focus on what the tool does for a person rather than the technical parts behind it.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "example": "A writing app that helps you draft emails is an AI product built on a language model.",
+    "sources": [
+      {
+        "title": "Product - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Product_lifecycle_management",
+        "accessed": "2026-12-10"
+      }
+    ]
+  }
+]
