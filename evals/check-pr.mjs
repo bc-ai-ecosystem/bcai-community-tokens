@@ -15,7 +15,7 @@ const pr = event.pull_request;
 const changedFiles = (process.env.CHANGED_FILES ?? '').split('\n').map((f) => f.trim()).filter(Boolean);
 const { tasks } = JSON.parse(await readFile(path.join(root, 'tasks', 'tasks.json'), 'utf8'));
 const maintainer = ['OWNER', 'MEMBER', 'COLLABORATOR'].includes(pr.author_association);
-const touchesSubmissions = changedFiles.some((f) => f.startsWith('submissions/'));
+const touchesSubmissions = changedFiles.some((f) => f.startsWith('submissions/') && f !== 'submissions/README.md');
 
 if (maintainer && !touchesSubmissions && !/^\s*[-*]?\s*\**Task/im.test(pr.body ?? '')) {
   console.log('Maintainer change outside submissions/: task checks skipped. Tests still run.');

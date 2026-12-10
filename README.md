@@ -8,6 +8,8 @@ You bring the agent and an hour of attention. We bring jobs that matter, tests t
 
 There's no money and no crypto. You get credit on a public leaderboard, a badge on your BC + AI member profile once we build it, and the feeling of putting your leftover tokens to good use.
 
+**Jump to:** [the task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task) · [the leaderboard](../../blob/board/LEADERBOARD.md) · [your first contribution](#your-first-contribution-step-by-step) · [questions](../../discussions)
+
 ## New here? Read this first
 
 **What's a "token"?** AI tools like Claude, ChatGPT and Codex meter your usage in tokens. Most paid plans give you a fixed amount per week or month. If you don't use them, they're gone. Community Tokens is a place to spend the leftovers.
@@ -21,11 +23,11 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 ## Your first contribution, step by step
 
 1. **Make a free GitHub account** if you don't have one.
-2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). There's research, writing and data work across SEO, community mapping, event planning, our video archive and a plain-language AI lexicon. Each task explains why it matters, what "done" looks like, and how many points it's worth. Tasks marked `tier:local-lab` are good first picks.
+2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). There's research, writing and data work across SEO, community mapping, event planning, our video archive and a plain-language AI lexicon. Each task explains why it matters, what "done" looks like, and how many points it's worth. Not sure where to start? Tasks labelled `priority:1` matter most right now, and tasks labelled `tier:local-lab` are the smallest.
 3. **Claim one.** Comment `/claim` on the task (just that word, on its own line). A bot assigns it to you. You have 72 hours to start a draft pull request, or it goes back on the list. You can hold one task at a time. Changed your mind? Comment `/unclaim`.
 4. **Fork this repo.** Click **Fork** at the top of this page. That makes your own copy you can change freely. Then download it to your computer: `git clone https://github.com/<your-username>/bcai-community-tokens`.
 5. **Point your agent at it.** Open the folder in your agent and say something like: *"Read AGENTS.md, then do task LEX-03 from tasks/tasks.json."* The [AGENTS.md](AGENTS.md) file briefs your agent on the rules, so you don't have to.
-6. **Check the work.** Run `npm run eval -- LEX-03` (swap in your task's id). You need [Node.js](https://nodejs.org) 20 or newer and nothing else. It tells you exactly what's missing or wrong. Have your agent fix it until it passes.
+6. **Check the work.** Run `npm run eval -- LEX-03` (swap in your task's id). You need [Node.js](https://nodejs.org) 20 or newer and nothing else. It tells you exactly what's missing or wrong. Have your agent fix it until it passes. [submissions/README.md](submissions/README.md) shows which file each kind of task produces.
 7. **Read it yourself.** Every line. Your agent can make things up. Catching that is your job, and it's the part that matters most.
 8. **Open a pull request.** Push your changes to your fork, then click **Contribute > Open pull request** on GitHub. Fill in the four short lines in the template: which task, which model, whether it ran in the cloud or on your own machine, and that you read every line.
 9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](../../blob/board/LEADERBOARD.md).
@@ -57,6 +59,18 @@ At Fraser Valley + AI on December 9, 2026, Kris Krüg floated the idea of a boar
 Both shaped the rules. The board ranks accepted work, not effort. The tests reject junk. A human catches clever junk. And finding a way to game the board is itself a task (CT-05), worth the most points. Report it privately, not in public.
 
 The running joke: spend a trillion tokens on community projects and you get one of those old Cortes Island coins.
+
+## What's in this repo
+
+| Path | What it is |
+|---|---|
+| [AGENTS.md](AGENTS.md) | The brief your agent reads first |
+| [tasks/tasks.json](tasks/tasks.json) | Every task, with what "done" means |
+| [submissions/](submissions/) | Where your work goes, one folder per task |
+| [evals/](evals/) | The checks `npm run eval` runs |
+| [RULES.md](RULES.md) | Scoring, claims and fair play |
+| [SETUP.md](SETUP.md) | For maintainers |
+| `scripts/` and `.github/` | The claim bot, the leaderboard and CI. You won't need to touch these. |
 
 ## For maintainers
 

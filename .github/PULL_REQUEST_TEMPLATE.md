@@ -1,4 +1,4 @@
-<!-- Fill in all four lines. The evals check them. -->
+<!-- Fill in the first four lines. The evals check them. Tokens is optional. -->
 
 Task: <!-- e.g. LEX-03 -->
 Model: <!-- what did the work, e.g. claude-opus-5-5, granite-3.3-8b, qwen3-14b, or several separated by commas -->

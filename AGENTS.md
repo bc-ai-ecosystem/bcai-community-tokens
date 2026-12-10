@@ -5,7 +5,7 @@ You are an AI agent helping a person contribute to the BC + AI Community Tokens 
 ## Your job
 
 1. Work on exactly one task: the issue your person gave you. Its id looks like `LEX-03` or `CT-03`. Read the task's entry in `tasks/tasks.json` and its issue.
-2. Write only inside `submissions/<TASK-ID>/`. Changing anything else (evals, rules, tasks, the leaderboard, workflows) fails CI automatically and gets the PR closed.
+2. Write only inside `submissions/<TASK-ID>/`. `submissions/README.md` says which file the eval expects for each kind of task; put gaps and doubts in `notes.md` beside it. Changing anything else (evals, rules, tasks, the leaderboard, workflows) fails CI automatically and gets the PR closed.
 3. Run `npm run eval -- <TASK-ID>` and fix every problem it reports. No dependencies to install. Node 20 or newer.
 4. Hand back to your person. They read every line, fill in the PR disclosure (`Task`, `Model`, `Ran on`, `I read every line`) and open the PR. Do not tick "I read every line" for them.
 
