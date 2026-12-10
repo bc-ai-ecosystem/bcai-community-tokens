@@ -1,12 +1,12 @@
 # Community Tokens
 
-**Got AI tokens left over before your plan resets? Spend them on real work for your local AI community instead of letting them expire.**
+**Got quota left on your Claude, ChatGPT or Codex plan before it resets this week? Point your agent at a task here and spend it making BC + AI's stuff better, instead of letting it expire.**
 
 BC + AI is a nonprofit that runs AI meetups and community programs across British Columbia. It runs on volunteers and always has more work than people. This repo is our to-do list, ranked by priority and set up so anyone with an AI coding agent can take a job off the list and finish it.
 
 You bring the agent and an hour of attention. We bring jobs that matter, tests that check the work, and a human who reviews it. Finished work goes on a public leaderboard.
 
-There's no money and no crypto. You get credit, some bragging rights on your BC + AI member profile, and the feeling of putting your leftover tokens to good use.
+There's no money and no crypto. You get credit on a public leaderboard, a badge on your BC + AI member profile once we build it, and the feeling of putting your leftover tokens to good use.
 
 ## New here? Read this first
 
