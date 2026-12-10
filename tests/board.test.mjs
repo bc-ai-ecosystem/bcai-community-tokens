@@ -4,7 +4,7 @@ import { readFile, mkdtemp, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkLexicon, checkSourcedTable, checkChapters, checkPullRequest, parseDisclosure } from '../evals/checks.mjs';
+import { checkLexicon, checkSourcedTable, checkChapters, checkPullRequest, parseDisclosure, checkDoc } from '../evals/checks.mjs';
 import { runEval } from '../evals/run.mjs';
 import { computeBoard, renderMarkdown } from '../scripts/leaderboard.mjs';
 import { decideClaim, expiredClaims, readMarker } from '../scripts/claims.mjs';
@@ -31,7 +31,7 @@ const goodBody = ['Task: LEX-01', 'Model: claude-opus-5-5', 'Ran on: cloud', 'I 
 test('task file is coherent', () => {
   const ids = board.tasks.map((t) => t.id);
   assert.equal(new Set(ids).size, ids.length, 'task ids are unique');
-  assert.ok(board.tasks.length >= 10 && board.tasks.length <= 20, 'board stays small: 10 to 20 tasks');
+  assert.ok(board.tasks.length >= 10 && board.tasks.length <= 30, 'board stays focused: 10 to 30 tasks');
   for (const t of board.tasks) {
     assert.ok(board.tiers[t.tier], `${t.id} has a known tier`);
     assert.ok(t.owner && t.why && t.done.length && t.notOk.length, `${t.id} has an owner, a why and a definition of done`);
@@ -126,7 +126,7 @@ test('leaderboard ranks merged work, credits each task once, ignores tokens and 
     pr(6, 'closed', 'Task: LEX-04', null),
     pr(7, 'dominic', 'Task: CT-05\nModel: x\nRan on: local\nI read every line: yes', '2027-01-09T10:00:00Z'),
   ];
-  const result = computeBoard(prs, board, { hallOfFame: [] });
+  const result = computeBoard(prs, board, { hallOfFame: [], claims: [{ taskId: 'COM-01', login: 'kk' }, { taskId: 'CT-06', login: 'late' }] });
   assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 3], ['dominic', 1]]);
   assert.deepEqual(result.localLab.map((p) => p.login), ['dominic']);
   assert.deepEqual(result.models.map((m) => m.model).sort(), ['claude-opus-5-5', 'granite-3-3b']);
@@ -134,6 +134,9 @@ test('leaderboard ranks merged work, credits each task once, ignores tokens and 
   const md = renderMarkdown(result, { generatedAt: 'now' });
   assert.match(md, /\| 1 \| @kk \| 3 \| 1 \| 0 \|/);
   assert.match(md, /Tokens burned count for nothing/);
+  assert.deepEqual(result.inProgress.map((c) => c.taskId), ['COM-01'], 'finished tasks drop out of in-progress');
+  assert.match(md, /\| COM-01: Map every AI meetup .* \| @kk \| standard \|/);
+  assert.match(md, /\| CT-06 \| @kk \| 3 \| claude-opus-5-5 \| 2027-01-06 \(#2\) \|/);
 });
 
 test('claims: one at a time, no stealing, cooldown after rejects, exact commands only', () => {
@@ -167,4 +170,27 @@ test('seeded issues carry labels, done criteria and the claim instructions', () 
   assert.match(body, /npm run eval -- LEX-03/);
   assert.deepEqual(issueLabels(task('CT-05')), ['community-task', 'tier:frontier', 'priority:1', 'advisory-only']);
   assert.doesNotMatch(renderIssue(task('CT-05'), board.tiers), /\/claim/);
+});
+
+test('doc eval wants the headings, length, links and no em dashes', () => {
+  const t = task('COM-02');
+  const link = '[source](https://bc-ai.ca/)';
+  const body = t.doc.requiredHeadings.map((h) => `## ${h}\n\n${'Plain friendly words about the meetup for new people. '.repeat(12)} ${link}`).join('\n\n');
+  assert.deepEqual(checkDoc(t, `# FAQ\n\n${body}`), []);
+  const bad = checkDoc(t, '## Who comes\n\nShort \u2014 and thin.').join('\n');
+  assert.match(bad, /missing heading: What happens at a meetup/);
+  assert.match(bad, /needs 500 to 1400/);
+  assert.match(bad, /https links/);
+  assert.match(bad, /em dash/);
+});
+
+test('table extras: allowed lists, word ranges and em dashes', () => {
+  const t = task('DATA-02');
+  const row = (v) => ({ videoId: v, summary: 'word '.repeat(40).trim(), primaryTopic: 'data', sourceUrl: `https://www.youtube.com/watch?v=${v}`, accessed: '2026-12-10' });
+  assert.deepEqual(checkSourcedTable(t, t.videos.map(row)), []);
+  const bad = [{ ...row('nope'), summary: 'Too short \u2014 really.' }];
+  const text = checkSourcedTable(t, bad).join('\n');
+  assert.match(text, /videoId must be one of/);
+  assert.match(text, /summary is 4 words, needs 30 to 70/);
+  assert.match(text, /em dash/);
 });

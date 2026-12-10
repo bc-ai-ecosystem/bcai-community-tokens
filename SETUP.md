@@ -13,7 +13,7 @@ Recommended, not yet on: protect `main` (require the `evals` check and one revie
 ## Adding a task
 
 1. Add it to `tasks/tasks.json` with an id, tier, priority, a named owner, a why, a `done` list, a `notOk` list and an eval type (`lexicon`, `sourced-table`, `chapters`, `report`, `module`, or `advisory`).
-2. Run `npm test`. The board must stay between 10 and 20 tasks.
+2. Run `npm test`. The board must stay between 10 and 30 tasks.
 3. Merge, then post it: `GITHUB_TOKEN=... node scripts/seed-board.mjs --repo <owner>/bcai-community-tokens --apply`. The script skips tasks that already have an issue.
 
 ## Reviewing a pull request

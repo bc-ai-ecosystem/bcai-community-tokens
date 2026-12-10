@@ -12,7 +12,7 @@ import { parseDisclosure } from '../evals/checks.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
-export function computeBoard(prs, { tasks, tiers }, { hallOfFame = [] } = {}) {
+export function computeBoard(prs, { tasks, tiers }, { hallOfFame = [], claims = [] } = {}) {
   const byId = new Map(tasks.map((t) => [t.id, t]));
   const credited = new Map();
 
@@ -67,6 +67,10 @@ export function computeBoard(prs, { tasks, tiers }, { hallOfFame = [] } = {}) {
       .sort((a, b) => b.tasks - a.tasks || a.model.localeCompare(b.model)),
     credits: [...credited.values()],
     open: tasks.filter((t) => !credited.has(t.id) && t.eval !== 'advisory').length,
+    inProgress: claims
+      .filter((c) => byId.has(c.taskId) && !credited.has(c.taskId))
+      .map((c) => ({ ...c, title: byId.get(c.taskId).title, tier: byId.get(c.taskId).tier }))
+      .sort((a, b) => a.taskId.localeCompare(b.taskId)),
     hallOfFame,
   };
 }
@@ -84,6 +88,20 @@ export function renderMarkdown(board, { generatedAt }) {
   else {
     lines.push('| Rank | Who | Points | Tasks merged | Ran locally |', '|---|---|---|---|---|');
     board.people.forEach((p, i) => lines.push(`| ${i + 1} | @${p.login} | ${p.points} | ${p.tasks} | ${p.local} |`));
+    lines.push('');
+  }
+  lines.push('## Being worked on right now', '');
+  if (!board.inProgress?.length) lines.push('Nothing claimed. Pick a task and comment `/claim`.', '');
+  else {
+    lines.push('| Task | Who | Tier |', '|---|---|---|');
+    board.inProgress.forEach((c) => lines.push(`| ${c.taskId}: ${c.title} | @${c.login} | ${c.tier} |`));
+    lines.push('');
+  }
+  lines.push('## Finished work', '');
+  if (!board.credits.length) lines.push('Nothing merged yet.', '');
+  else {
+    lines.push('| Task | Who | Points | Model | Merged |', '|---|---|---|---|---|');
+    [...board.credits].reverse().forEach((c) => lines.push(`| ${c.taskId} | @${c.author} | ${c.points} | ${c.model} | ${c.mergedAt.slice(0, 10)} (#${c.pr}) |`));
     lines.push('');
   }
   lines.push('## Local labs', '', 'Merged work that ran on hardware in somebody\'s house, office or dumpster find.', '');
@@ -105,6 +123,16 @@ export function renderMarkdown(board, { generatedAt }) {
   else board.hallOfFame.forEach((h) => lines.push(`- @${h.login}: ${h.finding} (${h.date})`));
   lines.push('', `${board.open} task(s) still open on the board.`, '');
   return lines.join('\n');
+}
+
+async function fetchClaims(repo, token) {
+  const res = await fetch(`https://api.github.com/repos/${repo}/issues?state=open&labels=community-task&per_page=100`, {
+    headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json' },
+  });
+  if (!res.ok) throw new Error(`GitHub API ${res.status}`);
+  return (await res.json())
+    .filter((i) => !i.pull_request && i.assignees?.length)
+    .map((i) => ({ taskId: i.title.split(':')[0].trim(), login: i.assignees[0].login }));
 }
 
 async function fetchMergedPrs(repo, token) {
@@ -136,7 +164,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   const prs = fromIdx > -1
     ? JSON.parse(await readFile(process.argv[fromIdx + 1], 'utf8'))
     : await fetchMergedPrs(process.env.GITHUB_REPOSITORY, process.env.GITHUB_TOKEN);
-  const board = computeBoard(prs, taskFile, { hallOfFame });
+  const claims = fromIdx > -1 ? [] : await fetchClaims(process.env.GITHUB_REPOSITORY, process.env.GITHUB_TOKEN);
+  const board = computeBoard(prs, taskFile, { hallOfFame, claims });
   const md = renderMarkdown(board, { generatedAt: new Date().toISOString().slice(0, 16).replace('T', ' ') + ' UTC' });
   await writeFile(path.join(root, 'LEADERBOARD.md'), md);
   console.log(`LEADERBOARD.md: ${board.people.length} people, ${board.credits.length} tasks credited`);

@@ -40,6 +40,15 @@ export function renderIssue(task, tiers) {
     ...task.notOk.map((d) => `- ${d}`),
   ];
   if (task.terms) parts.push('', '## Terms', '', task.terms.map((t) => `- ${t}`).join('\n'));
+  if (task.table) {
+    const fields = task.table.required.map((f) => {
+      const allowed = task.table.enums?.[f];
+      return allowed && allowed.length <= 12 ? `- \`${f}\`: one of ${allowed.map((a) => `\`${a}\``).join(', ')}` : `- \`${f}\``;
+    });
+    parts.push('', `## Fields (each row in rows.json, at least ${task.table.minRows} rows)`, '', ...fields);
+  }
+  if (task.events) parts.push('', '## Events', '', task.events.map((e) => `- ${e}`).join('\n'));
+  if (task.doc) parts.push('', '## Required headings', '', task.doc.requiredHeadings.map((h) => `- ${h}`).join('\n'));
   if (task.videos) parts.push('', '## Videos', '', task.videos.map((v) => `- https://www.youtube.com/watch?v=${v}`).join('\n'));
   parts.push(
     '',

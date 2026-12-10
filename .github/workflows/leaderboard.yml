@@ -1,17 +1,20 @@
 name: leaderboard
 
-# Rebuilds LEADERBOARD.md after every merge to main and once a day.
+# Rebuilds LEADERBOARD.md after every merge to main, whenever a claim changes, and hourly.
 # Runs in this repo's own context (never on contributor code), so it can commit.
 on:
   push:
     branches: [main]
     paths-ignore: [LEADERBOARD.md]
+  issues:
+    types: [assigned, unassigned, closed, reopened]
   schedule:
-    - cron: '5 13 * * *'
+    - cron: '5 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: read
   pull-requests: read
 
 concurrency:

@@ -21,7 +21,7 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 ## Your first contribution, step by step
 
 1. **Make a free GitHub account** if you don't have one.
-2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). Each task explains why it matters, what "done" looks like, and how many points it's worth. Tasks marked `tier:local-lab` are good first picks.
+2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). There's research, writing and data work across SEO, community mapping, event planning, our video archive and a plain-language AI lexicon. Each task explains why it matters, what "done" looks like, and how many points it's worth. Tasks marked `tier:local-lab` are good first picks.
 3. **Claim one.** Comment `/claim` on the task (just that word, on its own line). A bot assigns it to you. You have 72 hours to start a draft pull request, or it goes back on the list. You can hold one task at a time. Changed your mind? Comment `/unclaim`.
 4. **Fork this repo.** Click **Fork** at the top of this page. That makes your own copy you can change freely. Then download it to your computer: `git clone https://github.com/<your-username>/bcai-community-tokens`.
 5. **Point your agent at it.** Open the folder in your agent and say something like: *"Read AGENTS.md, then do task LEX-03 from tasks/tasks.json."* The [AGENTS.md](AGENTS.md) file briefs your agent on the rules, so you don't have to.

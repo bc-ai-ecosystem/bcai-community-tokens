@@ -73,6 +73,17 @@ export function checkSourcedTable(task, rows) {
     for (const [f, allowed] of Object.entries(spec.enums ?? {})) {
       if (r?.[f] && !allowed.includes(r[f])) problems.push(`${at}: ${f} must be one of ${allowed.join(', ')}`);
     }
+    for (const [f, [lo, hi]] of Object.entries(spec.wordRanges ?? {})) {
+      const n = words(r?.[f]);
+      if (r?.[f] && (n < lo || n > hi)) problems.push(`${at}: ${f} is ${n} words, needs ${lo} to ${hi}`);
+    }
+    for (const [f, [lo, hi]] of Object.entries(spec.charRanges ?? {})) {
+      const n = String(r?.[f] ?? '').length;
+      if (r?.[f] && (n < lo || n > hi)) problems.push(`${at}: ${f} is ${n} characters, needs ${lo} to ${hi}`);
+    }
+    for (const [f, v] of Object.entries(r ?? {})) {
+      if (typeof v === 'string' && EM_DASH.test(v)) problems.push(`${at}: ${f} uses an em dash (house style says no)`);
+    }
     const key = (spec.urlFields ?? []).map((f) => r?.[f]).join('|');
     if (key && seen.has(key)) problems.push(`${at}: duplicate source ${key}`);
     seen.add(key);
@@ -109,6 +120,20 @@ export function checkChapters(task, chapters) {
   for (const id of Object.keys(chapters)) {
     if (!task.videos.includes(id)) problems.push(`${id}: not one of this task's videos`);
   }
+  return problems;
+}
+
+export function checkDoc(task, text) {
+  const spec = task.doc;
+  const problems = [];
+  if (typeof text !== 'string' || !text.trim()) return [`${spec.file} is empty`];
+  const headings = [...text.matchAll(/^#{1,3}\s+(.+?)\s*$/gm)].map((m) => norm(m[1]));
+  for (const h of spec.requiredHeadings) if (!headings.includes(norm(h))) problems.push(`missing heading: ${h}`);
+  const n = words(text.replace(/[#*_>`-]/g, ' '));
+  if (n < spec.minWords || n > spec.maxWords) problems.push(`${n} words, needs ${spec.minWords} to ${spec.maxWords}`);
+  const links = [...text.matchAll(/\]\((https:\/\/[^)\s]+)\)/g)].length;
+  if (links < spec.minLinks) problems.push(`${links} https links, needs at least ${spec.minLinks}`);
+  if (EM_DASH.test(text)) problems.push('uses an em dash (house style says no)');
   return problems;
 }
 
