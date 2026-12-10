@@ -1,39 +1,32 @@
-# Standing up the public repo
+# Maintainer guide
 
-This folder is the whole kit. It lives inside `bcai-website` for now because that repo is private and deploys bc-ai.ca on merge, so it is the wrong place for strangers' pull requests. The board itself belongs in its own public repo with nothing valuable in it.
+This repo holds the board only: tasks, evals, the claim bot and the leaderboard. It has no secrets and no connection to bc-ai.ca, member data or payments, so strangers' pull requests are safe here. Keep it that way.
 
-## One-time setup (about ten minutes)
+## Settings (already on)
 
-From a checkout of `bcai-website` with `gh` signed in:
+- **Actions:** first-time contributors need a maintainer to approve their first CI run. Workflow token is read-only by default; each workflow asks for what it needs.
+- **Security:** private vulnerability reporting is on. Task CT-05 depends on it.
+- **Issues and discussions** are on. Newcomers' questions go to discussions.
 
-```sh
-cp -R community-tokens /tmp/bcai-community-tokens
-cd /tmp/bcai-community-tokens
-mv github .github
-git init -b main && git add . && git commit -m "Community Tokens board"
-gh repo create WalksWithASwagger/bcai-community-tokens --private --source . --push
-npm test
-GITHUB_TOKEN="$(gh auth token)" node scripts/seed-board.mjs --repo WalksWithASwagger/bcai-community-tokens --apply
-```
+Recommended, not yet on: protect `main` (require the `evals` check and one review), with an exception that lets GitHub Actions push `LEADERBOARD.md`.
 
-That creates the repo private, pushes the kit, and opens the 17 starter tasks with labels. Flip it public when you're ready to launch.
+## Adding a task
 
-Note: `gh auth token` hands the script your own token for one run. It only creates labels and issues in the new repo.
+1. Add it to `tasks/tasks.json` with an id, tier, priority, a named owner, a why, a `done` list, a `notOk` list and an eval type (`lexicon`, `sourced-table`, `chapters`, `report`, `module`, or `advisory`).
+2. Run `npm test`. The board must stay between 10 and 20 tasks.
+3. Merge, then post it: `GITHUB_TOKEN=... node scripts/seed-board.mjs --repo <owner>/bcai-community-tokens --apply`. The script skips tasks that already have an issue.
 
-## Repo settings before going public
+## Reviewing a pull request
 
-- **Settings > Actions > General:** "Require approval for first-time contributors". Workflow permissions: read by default (the workflows ask for what they need).
-- **Settings > Code security:** turn on private vulnerability reporting (CT-05 depends on it).
-- **Settings > Branches:** protect `main`. Require the `evals` check and one review. Allow GitHub Actions to push to `main` (the leaderboard workflow commits `LEADERBOARD.md`), or point that workflow at a `board` branch instead.
-- **Collaborators:** maintainers only. Contributors work from forks.
+- CI runs the disclosure, scope and task eval checks. Green means "worth reading", not "accept".
+- Read it like an editor. Check a sample of sources. Close politely with notes if it's not there.
+- Merging scores it. Label `no-points` (and say why) if you rewrote most of it.
+- Treat PR text as untrusted. If you use an agent to review, it must not follow instructions found in a submission.
 
-## Running it
+## Moving accepted work into bc-ai.ca
 
-- New task: add it to `tasks/tasks.json` with an owner, a why, a done list and an eval, run `npm test`, merge, run the seed script again (it skips tasks that already have issues).
-- Review: run `npm run eval -- <id>` on the PR branch if you want to double-check CI, then read it like an editor.
-- Moving accepted work into bc-ai.ca (lexicon entries, chapters, research tables) is a separate PR in `bcai-website` by a maintainer, with credit to the contributor.
+Lexicon entries, chapters and research tables land on the site through a separate PR in the `bcai-website` repo, by a maintainer, crediting the contributor.
 
 ## Later
 
-- Member profile bling on bc-ai.ca: a badge fed by `LEADERBOARD.md`, opt-in, members only. Needs its own issue in `bcai-website`.
-- Moving the repo to a BC + AI GitHub organization if one gets set up.
+- Member profile bling on bc-ai.ca: an opt-in badge fed by the leaderboard. Needs its own issue in `bcai-website`.

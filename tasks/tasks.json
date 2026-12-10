@@ -20,7 +20,7 @@
       "title": "Living Lexicon: draft the Start Here collection (20 terms)",
       "tier": "standard",
       "family": "living-lexicon",
-      "priority": 2,
+      "priority": 1,
       "owner": "KK",
       "eval": "lexicon",
       "collection": "Start Here",
@@ -456,87 +456,11 @@
       ]
     },
     {
-      "id": "CT-01",
-      "title": "Map how cities and provinces attach public benefit to data centres",
-      "tier": "frontier",
-      "family": "community-compute",
-      "priority": 1,
-      "owner": "KK",
-      "eval": "sourced-table",
-      "table": {
-        "minRows": 15,
-        "required": [
-          "jurisdiction",
-          "instrument",
-          "year",
-          "benefitType",
-          "summary",
-          "sourceUrl",
-          "accessed"
-        ],
-        "urlFields": [
-          "sourceUrl"
-        ],
-        "dateFields": [
-          "accessed"
-        ],
-        "enums": {
-          "benefitType": [
-            "community-compute",
-            "heat-reuse",
-            "tax-or-fee",
-            "local-hiring",
-            "energy-or-grid",
-            "water",
-            "other"
-          ]
-        }
-      },
-      "why": "Vancouver council voted in November 2026 to have staff build rules for data centres, including ways to secure public benefit. KK is arguing a fifth of that capacity should flow to community compute. This builds the evidence table behind that argument.",
-      "done": [
-        "submissions/CT-01/rows.json with at least 15 real instruments (bylaws, policies, approval conditions, agreements) from anywhere in the world",
-        "every row links the primary source, not a news summary, where one exists",
-        "a short notes.md naming the three strongest precedents for a community-compute condition",
-        "npm run eval -- CT-01 passes"
-      ],
-      "notOk": [
-        "rows without a working source",
-        "opinion pieces passed off as policy"
-      ]
-    },
-    {
-      "id": "CT-02",
-      "title": "Build a community compute calculator: what is a fifth of a GPU farm worth in tokens?",
-      "tier": "frontier",
-      "family": "community-compute",
-      "priority": 1,
-      "owner": "KK",
-      "eval": "module",
-      "module": {
-        "entry": "submissions/CT-02/calculator.mjs",
-        "exports": [
-          "estimateTokens"
-        ],
-        "tests": "submissions/CT-02/calculator.test.mjs"
-      },
-      "why": "When someone builds a GPU farm downtown on BC Hydro power, who gets the tokens? A plain calculator turns that question into numbers people can argue about.",
-      "done": [
-        "a dependency-free calculator.mjs exporting estimateTokens({ megawatts, pue, gpuWatts, tokensPerGpuSecond, communityShare }) that returns daily totals and the community share",
-        "every assumption has a cited default in ASSUMPTIONS.md",
-        "node:test tests cover the defaults and silly inputs (zero, negative, missing)",
-        "npm run eval -- CT-02 passes"
-      ],
-      "notOk": [
-        "pulling in npm dependencies",
-        "numbers with no source"
-      ]
-    },
-    {
       "id": "CT-03",
       "title": "Write chapter markers for five full Vancouver AI meetup recordings",
       "tier": "local-lab",
       "family": "archive",
-      "priority": 2,
+      "priority": 1,
       "owner": "KK",
       "eval": "chapters",
       "videos": [

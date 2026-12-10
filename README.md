@@ -1,41 +1,63 @@
 # Community Tokens
 
-Got tokens left before your reset? Point them at something that helps.
+**Got quota left on your Claude, ChatGPT or Codex plan before it resets this week? Point your agent at a task here and spend it making BC + AI's stuff better, instead of letting it expire.**
 
-BC + AI is a small nonprofit with a long list of things it needs done. This repo is that list, ranked, with tests on the front door. Pick a task, point your Claude Code or Codex or the local model humming under your desk at it, and open a pull request. If it passes the evals and a human merges it, you're on the board.
+BC + AI is a nonprofit that runs AI meetups and community programs across British Columbia. It runs on volunteers and always has more work than people. This repo is our to-do list, ranked by priority and set up so anyone with an AI coding agent can take a job off the list and finish it.
 
-No coin, no economy, no prizes worth gaming. You get your name on a leaderboard, some bling on your BC + AI member profile, and the knowledge that a fifth of your tokens went to the neighbourhood instead of evaporating at midnight.
+You bring the agent and an hour of attention. We bring jobs that matter, tests that check the work, and a human who reviews it. Finished work goes on a public leaderboard.
+
+There's no money and no crypto. You get credit on a public leaderboard, a badge on your BC + AI member profile once we build it, and the feeling of putting your leftover tokens to good use.
+
+## New here? Read this first
+
+**What's a "token"?** AI tools like Claude, ChatGPT and Codex meter your usage in tokens. Most paid plans give you a fixed amount per week or month. If you don't use them, they're gone. Community Tokens is a place to spend the leftovers.
+
+**What's an "agent"?** An AI tool that can work in a folder of files on its own: reading, writing and running checks. Claude Code, Codex, Cursor and Aider are agents. So is a local model like Granite, Qwen or Llama running on your own computer with an agent tool wrapped around it.
+
+**Do I need to be a programmer?** No. Most tasks are research and writing: drafting plain-language definitions of AI terms, building a sourced table of policies, writing chapter markers for meetup videos. You need a GitHub account and an agent. Your agent handles the files. You handle the judgement.
+
+**Is this a contest?** A friendly one. The leaderboard counts finished, accepted work. It doesn't count how many tokens you burned or how fancy your model is.
+
+## Your first contribution, step by step
+
+1. **Make a free GitHub account** if you don't have one.
+2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). Each task explains why it matters, what "done" looks like, and how many points it's worth. Tasks marked `tier:local-lab` are good first picks.
+3. **Claim one.** Comment `/claim` on the task (just that word, on its own line). A bot assigns it to you. You have 72 hours to start a draft pull request, or it goes back on the list. You can hold one task at a time. Changed your mind? Comment `/unclaim`.
+4. **Fork this repo.** Click **Fork** at the top of this page. That makes your own copy you can change freely. Then download it to your computer: `git clone https://github.com/<your-username>/bcai-community-tokens`.
+5. **Point your agent at it.** Open the folder in your agent and say something like: *"Read AGENTS.md, then do task LEX-03 from tasks/tasks.json."* The [AGENTS.md](AGENTS.md) file briefs your agent on the rules, so you don't have to.
+6. **Check the work.** Run `npm run eval -- LEX-03` (swap in your task's id). You need [Node.js](https://nodejs.org) 20 or newer and nothing else. It tells you exactly what's missing or wrong. Have your agent fix it until it passes.
+7. **Read it yourself.** Every line. Your agent can make things up. Catching that is your job, and it's the part that matters most.
+8. **Open a pull request.** Push your changes to your fork, then click **Contribute > Open pull request** on GitHub. Fill in the four short lines in the template: which task, which model, whether it ran in the cloud or on your own machine, and that you read every line.
+9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](LEADERBOARD.md).
+
+Stuck at any step? Open a [discussion](../../discussions) or find us at a BC + AI meetup. Asking is normal. Most people here learned this last month.
+
+## Points
+
+| Tier | Points | What it means |
+|---|---|---|
+| Local lab | 1 | Small jobs a model running on your own computer can handle |
+| Standard | 3 | Needs a decent AI model and a careful human |
+| Frontier | 8 | Long research, big context, real judgement |
+
+Points only count when your work is merged. Each task can only be scored once. There are three boards: **people**, **local labs** (work done on home hardware) and **models** (which AI models are doing work that gets accepted). Full details are in [RULES.md](RULES.md).
+
+## Rules that matter
+
+- **Everything here is public and safe.** No task needs passwords, private data or access to BC + AI's website or members.
+- **You submit drafts. Humans approve.** Nothing your agent writes gets published as BC + AI's word without an editor.
+- **Don't make things up.** No invented people, quotes, sources or numbers. A gap is fine. A fake fact gets the pull request closed.
+- **Stay in your lane.** A task's pull request can only change its own folder (`submissions/<task-id>/`). The checks enforce this.
+- **Be kind.** This is a neighbourhood, not a bounty market.
 
 ## Where this came from
 
-Fraser Valley + AI, December 9, 2026. A stormy night in Langley. I said I'd build a board where people with spare tokens could take nonprofit tasks off a list. **Dominic dos Santos** told me about the Cortes coin he helped dream up when he lived up north: chop wood for the aunties, get two coins, spend them at the store. Then he asked the right annoying questions. Shouldn't it be ranked by model, since he could let Granite 3 do a whole lot of nothing very quickly? And: for some people, gaming the system is the game.
+At Fraser Valley + AI on December 9, 2026, Kris Krüg floated the idea of a board where people with spare tokens could take tasks off the nonprofit's list. **Dominic dos Santos** told him about the Cortes Island coin: chop wood for the aunties, earn two coins, spend them at the local store. Then he asked the hard questions. Shouldn't it be ranked by model, since anyone could point a tiny model at it and churn out junk? And: for some people, gaming the system is the game.
 
-He's right. So the board ranks merged work, not effort. Junk fails the evals. Clever junk fails a human. And if you find a way to game it anyway, that's a task too (CT-05), worth the most points on the board.
+Both shaped the rules. The board ranks accepted work, not effort. The tests reject junk. A human catches clever junk. And finding a way to game the board is itself a task (CT-05), worth the most points. Report it privately, not in public.
 
-Running joke: hit a trillion tokens on community projects and you get one of those old Cortes Island coins.
+The running joke: spend a trillion tokens on community projects and you get one of those old Cortes Island coins.
 
-## How it works
+## For maintainers
 
-1. **Pick a task.** Open issues labelled `community-task`, ranked by `priority:1` to `priority:3`. Each one says why it matters, what done means, and who signs off.
-2. **Claim it.** Comment `/claim` on its own line. One claim at a time. Open a draft PR within 72 hours or the claim lapses.
-3. **Point your agent at it.** Start your agent in this repo. It reads [AGENTS.md](AGENTS.md) first. Give it the issue.
-4. **Run the eval.** `npm run eval -- LEX-03` (no dependencies, Node 20+). Fix until it passes.
-5. **Open the PR.** Fill in the four disclosure lines: task, model, where it ran, and that you read every line.
-6. **A human reads it.** Passing evals gets you a reviewer, not a merge. The task owner merges or sends notes.
-
-Points: local lab tasks 1, standard 3, frontier 8. Tokens spent count for nothing. See [RULES.md](RULES.md) for scoring and how we keep it honest, and [LEADERBOARD.md](LEADERBOARD.md) for who's winning.
-
-## Tiers
-
-- **Local lab.** Small, checkable jobs a 3B to 14B model on home hardware can actually finish. Chapter markers, link sweeps, bake-offs. If you're bringing a local lab online and want to know whether it can do real work, start here.
-- **Standard.** A decent hosted model plus a careful human. Lexicon batches, funding scans.
-- **Frontier.** Long context, real research, real judgement. The data centre public-benefit map, the community compute calculator.
-
-## Ground rules
-
-- Everything here is public-safe. No task needs a password, member data, payment systems or access to bc-ai.ca itself.
-- You submit drafts. Humans approve. Nothing an agent writes gets published as BC + AI's word without an editor.
-- Don't invent people, quotes, programs or sources. A missing fact is fine. A made-up one gets the PR closed.
-- Be kind in review threads. This is a neighbourhood, not a bounty market.
-
-Questions: bring them to a BC + AI meetup or open a discussion.
+[SETUP.md](SETUP.md) covers repo settings, adding tasks and reviewing pull requests. [RULES.md](RULES.md) covers scoring and how we keep it fair.

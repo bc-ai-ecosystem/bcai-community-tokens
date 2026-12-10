@@ -56,17 +56,17 @@ test('lexicon eval passes a complete draft batch and rejects junk', () => {
 });
 
 test('sourced table eval checks rows, urls, dates and enums', () => {
-  const t = task('CT-01');
+  const t = task('CT-06');
   const row = (i) => ({
-    jurisdiction: `Place ${i}`, instrument: 'Bylaw', year: '2025', benefitType: 'heat-reuse', summary: 'Waste heat goes to a district system.',
-    sourceUrl: `https://example.org/${i}`, accessed: '2026-12-10',
+    program: `Program ${i}`, funder: 'A foundation', level: 'foundation', amountRange: '$5k-$25k', deadline: 'rolling',
+    fit: 'Community AI education.', sourceUrl: `https://example.org/${i}`, accessed: '2026-12-10',
   });
-  assert.deepEqual(checkSourcedTable(t, Array.from({ length: 15 }, (_, i) => row(i))), []);
-  const bad = [row(1), { ...row(1) }, { ...row(2), benefitType: 'vibes', accessed: 'Dec 10' }];
+  assert.deepEqual(checkSourcedTable(t, Array.from({ length: 12 }, (_, i) => row(i))), []);
+  const bad = [row(1), { ...row(1) }, { ...row(2), level: 'vibes', accessed: 'Dec 10' }];
   const problems = checkSourcedTable(t, bad).join('\n');
-  assert.match(problems, /at least 15/);
+  assert.match(problems, /at least 12/);
   assert.match(problems, /duplicate source/);
-  assert.match(problems, /benefitType must be one of/);
+  assert.match(problems, /level must be one of/);
   assert.match(problems, /accessed must be YYYY-MM-DD/);
 });
 
@@ -119,20 +119,20 @@ test('leaderboard ranks merged work, credits each task once, ignores tokens and 
   const pr = (n, author, body, mergedAt, labels = []) => ({ number: n, author, body, mergedAt, labels });
   const prs = [
     pr(1, 'dominic', 'Task: CT-03\nModel: granite-3-3b\nRan on: local\nI read every line: yes', '2027-01-05T10:00:00Z'),
-    pr(2, 'kk', 'Task: CT-01\nModel: claude-opus-5-5\nRan on: cloud\nI read every line: yes\nTokens: 9000000', '2027-01-06T10:00:00Z'),
-    pr(3, 'copycat', 'Task: CT-01\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-07T10:00:00Z'),
+    pr(2, 'kk', 'Task: CT-06\nModel: claude-opus-5-5\nRan on: cloud\nI read every line: yes\nTokens: 9000000', '2027-01-06T10:00:00Z'),
+    pr(3, 'copycat', 'Task: CT-06\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-07T10:00:00Z'),
     pr(4, 'farmer', 'Task: LEX-02\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-08T10:00:00Z', ['no-points']),
     pr(5, 'dependabot[bot]', 'Task: LEX-03', '2027-01-08T10:00:00Z'),
     pr(6, 'closed', 'Task: LEX-04', null),
     pr(7, 'dominic', 'Task: CT-05\nModel: x\nRan on: local\nI read every line: yes', '2027-01-09T10:00:00Z'),
   ];
   const result = computeBoard(prs, board, { hallOfFame: [] });
-  assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 8], ['dominic', 1]]);
+  assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 3], ['dominic', 1]]);
   assert.deepEqual(result.localLab.map((p) => p.login), ['dominic']);
   assert.deepEqual(result.models.map((m) => m.model).sort(), ['claude-opus-5-5', 'granite-3-3b']);
   assert.equal(result.credits.length, 2);
   const md = renderMarkdown(result, { generatedAt: 'now' });
-  assert.match(md, /\| 1 \| @kk \| 8 \| 1 \| 0 \|/);
+  assert.match(md, /\| 1 \| @kk \| 3 \| 1 \| 0 \|/);
   assert.match(md, /Tokens burned count for nothing/);
 });
 
