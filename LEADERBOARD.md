@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-10 18:35 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-10 22:15 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -8,7 +8,9 @@ Nobody yet. The first merged task takes the top spot.
 
 ## Being worked on right now
 
-Nothing claimed. Pick a task and comment `/claim`.
+| Task | Who | Tier |
+|---|---|---|
+| LEX-01: Living Lexicon: draft the Start Here collection (20 terms) | @domdoss | standard |
 
 ## Finished work
 
