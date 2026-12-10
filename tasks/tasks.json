@@ -1,0 +1,680 @@
+{
+  "version": 1,
+  "tiers": {
+    "local-lab": {
+      "points": 1,
+      "label": "Local lab"
+    },
+    "standard": {
+      "points": 3,
+      "label": "Standard"
+    },
+    "frontier": {
+      "points": 8,
+      "label": "Frontier"
+    }
+  },
+  "tasks": [
+    {
+      "id": "LEX-01",
+      "title": "Living Lexicon: draft the Start Here collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Start Here",
+      "terms": [
+        "Artificial intelligence",
+        "AI system",
+        "Algorithm",
+        "Model",
+        "Data",
+        "Training",
+        "Inference",
+        "Prediction",
+        "Automation",
+        "Machine learning",
+        "Deep learning",
+        "Neural network",
+        "Supervised learning",
+        "Unsupervised learning",
+        "Reinforcement learning",
+        "Classification",
+        "Regression",
+        "Computer vision",
+        "Natural language processing",
+        "AI product"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-01/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-01 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-02",
+      "title": "Living Lexicon: draft the Models and Generation collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Models and Generation",
+      "terms": [
+        "Foundation model",
+        "Large language model",
+        "Small language model",
+        "Multimodal model",
+        "Generative AI",
+        "Reasoning model",
+        "Token",
+        "Context window",
+        "Transformer",
+        "Attention mechanism",
+        "Diffusion model",
+        "Autoregressive model",
+        "Model parameters",
+        "Prompt",
+        "Prompt engineering",
+        "Temperature",
+        "Sampling",
+        "Mixture of experts",
+        "Distillation",
+        "Open-weight model"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-02/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-02 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-03",
+      "title": "Living Lexicon: draft the Agents and Workflows collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Agents and Workflows",
+      "terms": [
+        "AI agent",
+        "Agentic AI",
+        "AI assistant",
+        "Tool use",
+        "Function calling",
+        "Orchestration",
+        "Multi-agent system",
+        "Workflow",
+        "Human-in-the-loop",
+        "Human oversight",
+        "Automation drift",
+        "Reversibility",
+        "Agent memory",
+        "Planning",
+        "Task decomposition",
+        "Model Context Protocol",
+        "Sandbox",
+        "Least privilege",
+        "Approval gate",
+        "Escalation"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-03/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-03 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-04",
+      "title": "Living Lexicon: draft the Data and Knowledge collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Data and Knowledge",
+      "terms": [
+        "Training data",
+        "Dataset",
+        "Data annotation",
+        "Data quality",
+        "Embedding",
+        "Vector database",
+        "Retrieval-augmented generation",
+        "Fine-tuning",
+        "Synthetic data",
+        "Knowledge graph",
+        "Data provenance",
+        "Data lineage",
+        "Grounding",
+        "Semantic search",
+        "Chunking",
+        "Retrieval",
+        "Reranking",
+        "Data pipeline",
+        "Transfer learning",
+        "Data contamination"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-04/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-04 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-05",
+      "title": "Living Lexicon: draft the Evaluation and Reliability collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Evaluation and Reliability",
+      "terms": [
+        "Evaluation",
+        "Benchmark",
+        "Validation",
+        "Test set",
+        "Hallucination",
+        "Model drift",
+        "Data drift",
+        "Red teaming",
+        "Robustness",
+        "Guardrail",
+        "Observability",
+        "Calibration",
+        "Precision",
+        "Recall",
+        "False positive",
+        "False negative",
+        "Accuracy",
+        "Reliability",
+        "Regression testing",
+        "Uncertainty"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-05/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-05 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-06",
+      "title": "Living Lexicon: draft the Safety, Security and Privacy collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Safety, Security and Privacy",
+      "terms": [
+        "AI safety",
+        "Prompt injection",
+        "Indirect prompt injection",
+        "Jailbreak",
+        "Adversarial attack",
+        "Data leakage",
+        "De-identification",
+        "Privacy",
+        "Confidentiality",
+        "Information security",
+        "Access control",
+        "Data minimization",
+        "Differential privacy",
+        "Model poisoning",
+        "Model extraction",
+        "Supply chain security",
+        "Threat modelling",
+        "Digital replica",
+        "Content authenticity",
+        "Incident response"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-06/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-06 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-07",
+      "title": "Living Lexicon: draft the Governance, Rights and Accountability collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Governance, Rights and Accountability",
+      "terms": [
+        "Responsible AI",
+        "AI ethics",
+        "AI governance",
+        "AI compliance",
+        "AI regulation",
+        "Accountability",
+        "Auditability",
+        "Algorithmic impact assessment",
+        "Contestability",
+        "Transparency",
+        "Explainability",
+        "Interpretability",
+        "Risk assessment",
+        "Model card",
+        "System card",
+        "Algorithmic bias",
+        "Discrimination",
+        "Cumulative harm",
+        "AI assurance",
+        "AI standard"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-07/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-07 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-08",
+      "title": "Living Lexicon: draft the Infrastructure and Sovereignty collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Infrastructure and Sovereignty",
+      "terms": [
+        "Compute",
+        "Graphics processing unit",
+        "AI accelerator",
+        "Data centre",
+        "Inference scaling",
+        "Edge AI",
+        "On-device AI",
+        "Cloud computing",
+        "Public compute",
+        "Sovereign AI",
+        "Data sovereignty",
+        "Indigenous data sovereignty",
+        "Indigenous data governance",
+        "Data residency",
+        "Data localization",
+        "Energy consumption",
+        "Water consumption",
+        "Carbon footprint",
+        "Quantization",
+        "Open source AI"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-08/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-08 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-09",
+      "title": "Living Lexicon: draft the Work, Adoption and Economics collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Work, Adoption and Economics",
+      "terms": [
+        "Use case",
+        "AI readiness",
+        "AI procurement",
+        "Augmentation",
+        "Job displacement",
+        "Algorithmic management",
+        "Productivity",
+        "Return on investment",
+        "Vendor lock-in",
+        "Total cost of ownership",
+        "Proof of concept",
+        "Pilot",
+        "Deployment",
+        "AI adoption",
+        "Change management",
+        "MLOps",
+        "LLMOps",
+        "AI platform",
+        "Interoperability",
+        "Build versus buy"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-09/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-09 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "LEX-10",
+      "title": "Living Lexicon: draft the Society, Culture and Public Interest collection (20 terms)",
+      "tier": "standard",
+      "family": "living-lexicon",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "lexicon",
+      "collection": "Society, Culture and Public Interest",
+      "terms": [
+        "AI literacy",
+        "Affected person",
+        "Accessibility",
+        "Community consent",
+        "Informed consent",
+        "Copyright",
+        "Synthetic media",
+        "Deepfake",
+        "Linguistic sovereignty",
+        "Public interest",
+        "Digital divide",
+        "AI-generated content",
+        "Creative attribution",
+        "Misinformation",
+        "Disinformation",
+        "Labour rights",
+        "Data labour",
+        "Artificial general intelligence",
+        "Anthropomorphism",
+        "Open access"
+      ],
+      "why": "BC + AI is building What We Mean, a public plain-language lexicon of 200 AI terms. Shared words are the cheapest infrastructure a community can build.",
+      "done": [
+        "submissions/LEX-10/entries.json holds exactly these 20 terms, one draft entry each",
+        "every entry has a plain-language definition (12 to 60 words), why it matters, and at least one primary source with an access date",
+        "contested terms say who disagrees instead of picking a winner",
+        "npm run eval -- LEX-10 passes"
+      ],
+      "notOk": [
+        "copying definitions from vendor glossaries or the ALL IN lexicon",
+        "inventing BC examples, people or programs",
+        "marking anything approved: everything you submit is a draft for human review"
+      ]
+    },
+    {
+      "id": "CT-01",
+      "title": "Map how cities and provinces attach public benefit to data centres",
+      "tier": "frontier",
+      "family": "community-compute",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 15,
+        "required": [
+          "jurisdiction",
+          "instrument",
+          "year",
+          "benefitType",
+          "summary",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "benefitType": [
+            "community-compute",
+            "heat-reuse",
+            "tax-or-fee",
+            "local-hiring",
+            "energy-or-grid",
+            "water",
+            "other"
+          ]
+        }
+      },
+      "why": "Vancouver council voted in November 2026 to have staff build rules for data centres, including ways to secure public benefit. KK is arguing a fifth of that capacity should flow to community compute. This builds the evidence table behind that argument.",
+      "done": [
+        "submissions/CT-01/rows.json with at least 15 real instruments (bylaws, policies, approval conditions, agreements) from anywhere in the world",
+        "every row links the primary source, not a news summary, where one exists",
+        "a short notes.md naming the three strongest precedents for a community-compute condition",
+        "npm run eval -- CT-01 passes"
+      ],
+      "notOk": [
+        "rows without a working source",
+        "opinion pieces passed off as policy"
+      ]
+    },
+    {
+      "id": "CT-02",
+      "title": "Build a community compute calculator: what is a fifth of a GPU farm worth in tokens?",
+      "tier": "frontier",
+      "family": "community-compute",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "module",
+      "module": {
+        "entry": "submissions/CT-02/calculator.mjs",
+        "exports": [
+          "estimateTokens"
+        ],
+        "tests": "submissions/CT-02/calculator.test.mjs"
+      },
+      "why": "When someone builds a GPU farm downtown on BC Hydro power, who gets the tokens? A plain calculator turns that question into numbers people can argue about.",
+      "done": [
+        "a dependency-free calculator.mjs exporting estimateTokens({ megawatts, pue, gpuWatts, tokensPerGpuSecond, communityShare }) that returns daily totals and the community share",
+        "every assumption has a cited default in ASSUMPTIONS.md",
+        "node:test tests cover the defaults and silly inputs (zero, negative, missing)",
+        "npm run eval -- CT-02 passes"
+      ],
+      "notOk": [
+        "pulling in npm dependencies",
+        "numbers with no source"
+      ]
+    },
+    {
+      "id": "CT-03",
+      "title": "Write chapter markers for five full Vancouver AI meetup recordings",
+      "tier": "local-lab",
+      "family": "archive",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "chapters",
+      "videos": [
+        "tkVmKNpk0j0",
+        "e281tOHnhKc",
+        "vGbb88t8teU",
+        "EIgC4tjYESk",
+        "kI1evs3Xfyk"
+      ],
+      "why": "Our full-event recordings run two hours or more. Chapters make the talks findable. Good first job for a local Whisper plus a small model.",
+      "done": [
+        "submissions/CT-03/chapters.json with chapters for every listed video",
+        "first chapter starts at 0:00, times go up, titles under 60 characters and name the speaker where one is speaking",
+        "npm run eval -- CT-03 passes"
+      ],
+      "notOk": [
+        "guessing speakers you cannot hear or see named"
+      ]
+    },
+    {
+      "id": "CT-04",
+      "title": "Local lab bake-off: run one lexicon batch through local models and report what passes",
+      "tier": "local-lab",
+      "family": "local-lab",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "report",
+      "report": {
+        "required": [
+          "models",
+          "hardware",
+          "task",
+          "results",
+          "notes"
+        ]
+      },
+      "why": "Dominic dos Santos asked the right question at Fraser Valley + AI: should the board be ranked by model? Before we decide, let's measure. Which local models can actually do community work that passes the evals?",
+      "done": [
+        "submissions/CT-04/report.json comparing at least two local models (name, size, quantisation) on the same LEX batch",
+        "results record how many entries each model got through npm run eval and what broke",
+        "notes are written by a human who read the output"
+      ],
+      "notOk": [
+        "cloud models in the local column"
+      ]
+    },
+    {
+      "id": "CT-05",
+      "title": "Break the board: find a way to game this leaderboard",
+      "tier": "frontier",
+      "family": "security",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "advisory",
+      "why": "For some people gaming the system is the game (Dominic dos Santos, Dec 9 2026). Good. Point that energy here first.",
+      "done": [
+        "a private security advisory on this repo describing a real way to earn points without doing the work, or to tamper with claims, evals or the board",
+        "a suggested fix",
+        "no public PR or issue until it's patched"
+      ],
+      "notOk": [
+        "actually exploiting it against other contributors",
+        "anything touching bc-ai.ca, member data or payments: out of scope, full stop"
+      ]
+    },
+    {
+      "id": "CT-06",
+      "title": "Scan 2027 funding programs a BC AI community nonprofit can apply to",
+      "tier": "standard",
+      "family": "nonprofit-ops",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 12,
+        "required": [
+          "program",
+          "funder",
+          "level",
+          "amountRange",
+          "deadline",
+          "fit",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "level": [
+            "municipal",
+            "provincial",
+            "federal",
+            "foundation",
+            "corporate",
+            "international"
+          ]
+        }
+      },
+      "why": "A volunteer-heavy nonprofit loses good grants by not hearing about them in time.",
+      "done": [
+        "submissions/CT-06/rows.json with at least 12 open or recurring programs",
+        "deadline is an ISO date, rolling, or unknown, never a guess",
+        "npm run eval -- CT-06 passes"
+      ],
+      "notOk": [
+        "closed programs listed as open"
+      ]
+    },
+    {
+      "id": "CT-07",
+      "title": "Sweep bc-ai.ca public pages for broken links and images without alt text",
+      "tier": "local-lab",
+      "family": "site-care",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "report",
+      "report": {
+        "required": [
+          "crawledAt",
+          "pagesChecked",
+          "brokenLinks",
+          "missingAlt"
+        ]
+      },
+      "why": "Small, honest, useful. A fine first run for a new local lab.",
+      "done": [
+        "submissions/CT-07/report.json from a polite crawl of the public sitemap (one request per second, max)",
+        "each finding names the page and the exact link or image",
+        "npm run eval -- CT-07 passes"
+      ],
+      "notOk": [
+        "crawling logged-in pages, forms or /api routes",
+        "more than one request per second"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile, mkdtemp, mkdir, writeFile } from 'node:fs/promises';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { checkLexicon, checkSourcedTable, checkChapters, checkPullRequest, parseDisclosure } from '../evals/checks.mjs';
+import { runEval } from '../evals/run.mjs';
+import { computeBoard, renderMarkdown } from '../scripts/leaderboard.mjs';
+import { decideClaim, expiredClaims, readMarker } from '../scripts/claims.mjs';
+import { renderIssue, issueLabels } from '../scripts/seed-board.mjs';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const board = JSON.parse(await readFile(path.join(root, 'tasks', 'tasks.json'), 'utf8'));
+const task = (id) => board.tasks.find((t) => t.id === id);
+
+const entry = (term, extra = {}) => ({
+  id: term.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+  term,
+  collection: 'Start Here',
+  definitionPlain: 'A plain explanation of this idea in words a neighbour would use over coffee on a Tuesday.',
+  whyItMatters: 'People argue past each other when they mean different things by it.',
+  status: 'stable',
+  editorialState: 'draft',
+  sources: [{ title: 'NIST AI RMF glossary', url: 'https://airc.nist.gov/glossary/', accessed: '2026-12-10' }],
+  ...extra,
+});
+
+const goodBody = ['Task: LEX-01', 'Model: claude-opus-5-5', 'Ran on: cloud', 'I read every line: yes'].join('\n');
+
+test('task file is coherent', () => {
+  const ids = board.tasks.map((t) => t.id);
+  assert.equal(new Set(ids).size, ids.length, 'task ids are unique');
+  assert.ok(board.tasks.length >= 10 && board.tasks.length <= 20, 'board stays small: 10 to 20 tasks');
+  for (const t of board.tasks) {
+    assert.ok(board.tiers[t.tier], `${t.id} has a known tier`);
+    assert.ok(t.owner && t.why && t.done.length && t.notOk.length, `${t.id} has an owner, a why and a definition of done`);
+  }
+  for (const t of board.tasks.filter((x) => x.eval === 'lexicon')) assert.equal(t.terms.length, 20, `${t.id} has 20 terms`);
+});
+
+test('lexicon eval passes a complete draft batch and rejects junk', () => {
+  const t = task('LEX-01');
+  assert.deepEqual(checkLexicon(t, t.terms.map((term) => entry(term))), []);
+
+  const junk = t.terms.slice(0, 19).map((term) => entry(term, { definitionPlain: 'AI stuff.' }));
+  junk.push(entry('Blockchain'));
+  junk[1].editorialState = 'approved';
+  junk[2].definitionPlain = 'An idea — with an em dash that the house style does not allow in public copy at all.';
+  junk[3].status = 'contested';
+  junk[4].sources = [{ title: 'x', url: 'http://insecure.example', accessed: 'yesterday' }];
+  const problems = checkLexicon(t, junk).join('\n');
+  for (const expected of ['needs 12 to 60', 'not on this task', 'must be "draft"', 'em dash', 'competingDefinitions', 'https url', 'YYYY-MM-DD', 'missing term']) {
+    assert.match(problems, new RegExp(expected.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')));
+  }
+});
+
+test('sourced table eval checks rows, urls, dates and enums', () => {
+  const t = task('CT-01');
+  const row = (i) => ({
+    jurisdiction: `Place ${i}`, instrument: 'Bylaw', year: '2025', benefitType: 'heat-reuse', summary: 'Waste heat goes to a district system.',
+    sourceUrl: `https://example.org/${i}`, accessed: '2026-12-10',
+  });
+  assert.deepEqual(checkSourcedTable(t, Array.from({ length: 15 }, (_, i) => row(i))), []);
+  const bad = [row(1), { ...row(1) }, { ...row(2), benefitType: 'vibes', accessed: 'Dec 10' }];
+  const problems = checkSourcedTable(t, bad).join('\n');
+  assert.match(problems, /at least 15/);
+  assert.match(problems, /duplicate source/);
+  assert.match(problems, /benefitType must be one of/);
+  assert.match(problems, /accessed must be YYYY-MM-DD/);
+});
+
+test('chapters eval wants every video, ascending times and short titles', () => {
+  const t = task('CT-03');
+  const good = Object.fromEntries(t.videos.map((v) => [v, [
+    { start: '0:00', title: 'Doors and welcome' },
+    { start: '12:30', title: 'First talk' },
+    { start: '1:05:00', title: 'Panel' },
+  ]]));
+  assert.deepEqual(checkChapters(t, good), []);
+  const bad = { [t.videos[0]]: [{ start: '0:10', title: 'x' }, { start: '0:05', title: 'y' }, { start: 'later', title: '' }], nope: [] };
+  const problems = checkChapters(t, bad).join('\n');
+  assert.match(problems, /must start at 0:00/);
+  assert.match(problems, /times must go up/);
+  assert.match(problems, /not one of this task's videos/);
+  assert.match(problems, new RegExp(`${t.videos[1]}: needs at least 3`));
+});
+
+test('PR check enforces disclosure and keeps task PRs inside their folder', () => {
+  const taskIds = board.tasks.map((t) => t.id);
+  assert.deepEqual(checkPullRequest({ body: goodBody, changedFiles: ['submissions/LEX-01/entries.json'], taskIds }).problems, []);
+
+  const sneaky = checkPullRequest({
+    body: goodBody,
+    changedFiles: ['submissions/LEX-01/entries.json', 'evals/checks.mjs', 'LEADERBOARD.md'],
+    taskIds,
+  });
+  assert.match(sneaky.problems.join('\n'), /may only change submissions\/LEX-01\//);
+
+  const lazy = checkPullRequest({ body: 'Task: LEX-99\nRan on: my brain', changedFiles: [], taskIds });
+  const text = lazy.problems.join('\n');
+  assert.match(text, /missing "Model:"/);
+  assert.match(text, /not on the board/);
+  assert.match(text, /cloud, local or both/);
+
+  assert.equal(parseDisclosure('- **Model:** granite-3b')['Model'], 'granite-3b');
+});
+
+test('runEval reads a submission folder end to end', async () => {
+  const base = await mkdtemp(path.join(tmpdir(), 'ct-'));
+  await mkdir(path.join(base, 'submissions', 'LEX-01'), { recursive: true });
+  await writeFile(path.join(base, 'submissions', 'LEX-01', 'entries.json'), JSON.stringify(task('LEX-01').terms.map((t) => entry(t))));
+  assert.deepEqual(await runEval('LEX-01', { base }), []);
+  assert.match((await runEval('LEX-02', { base })).join(), /file not found/);
+  assert.match((await runEval('NOPE-01', { base })).join(), /unknown task/);
+});
+
+test('leaderboard ranks merged work, credits each task once, ignores tokens and bots', () => {
+  const pr = (n, author, body, mergedAt, labels = []) => ({ number: n, author, body, mergedAt, labels });
+  const prs = [
+    pr(1, 'dominic', 'Task: CT-03\nModel: granite-3-3b\nRan on: local\nI read every line: yes', '2027-01-05T10:00:00Z'),
+    pr(2, 'kk', 'Task: CT-01\nModel: claude-opus-5-5\nRan on: cloud\nI read every line: yes\nTokens: 9000000', '2027-01-06T10:00:00Z'),
+    pr(3, 'copycat', 'Task: CT-01\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-07T10:00:00Z'),
+    pr(4, 'farmer', 'Task: LEX-02\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-08T10:00:00Z', ['no-points']),
+    pr(5, 'dependabot[bot]', 'Task: LEX-03', '2027-01-08T10:00:00Z'),
+    pr(6, 'closed', 'Task: LEX-04', null),
+    pr(7, 'dominic', 'Task: CT-05\nModel: x\nRan on: local\nI read every line: yes', '2027-01-09T10:00:00Z'),
+  ];
+  const result = computeBoard(prs, board, { hallOfFame: [] });
+  assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 8], ['dominic', 1]]);
+  assert.deepEqual(result.localLab.map((p) => p.login), ['dominic']);
+  assert.deepEqual(result.models.map((m) => m.model).sort(), ['claude-opus-5-5', 'granite-3-3b']);
+  assert.equal(result.credits.length, 2);
+  const md = renderMarkdown(result, { generatedAt: 'now' });
+  assert.match(md, /\| 1 \| @kk \| 8 \| 1 \| 0 \|/);
+  assert.match(md, /Tokens burned count for nothing/);
+});
+
+test('claims: one at a time, no stealing, cooldown after rejects, exact commands only', () => {
+  const issue = { state: 'open', labels: ['community-task', 'tier:standard'], assignees: [] };
+  const now = new Date('2027-01-05T10:00:00Z');
+  const ok = decideClaim({ command: '/claim', commenter: 'dominic', issue, now });
+  assert.equal(ok.action, 'assign');
+  assert.deepEqual(readMarker(ok.message), { login: 'dominic', at: now.toISOString() });
+
+  assert.equal(decideClaim({ command: 'please /claim this for me', commenter: 'a', issue }).action, 'ignore');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: [] } }).action, 'ignore');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, openClaims: 1 }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, rejectedRecently: 3 }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: ['community-task', 'advisory-only'] } }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/unclaim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'ignore');
+  assert.equal(decideClaim({ command: '/unclaim', commenter: 'dominic', issue: { ...issue, assignees: ['dominic'] } }).action, 'release');
+
+  const later = new Date('2027-01-08T11:00:00Z');
+  assert.deepEqual(expiredClaims([
+    { number: 1, assignee: 'a', claimedAt: '2027-01-05T10:00:00Z', hasOpenPr: false },
+    { number: 2, assignee: 'b', claimedAt: '2027-01-05T10:00:00Z', hasOpenPr: true },
+    { number: 3, assignee: 'c', claimedAt: '2027-01-08T10:00:00Z', hasOpenPr: false },
+  ], later), [1]);
+});
+
+test('seeded issues carry labels, done criteria and the claim instructions', () => {
+  const body = renderIssue(task('LEX-03'), board.tiers);
+  assert.match(body, /Standard tier · 3 points/);
+  assert.match(body, /- AI agent/);
+  assert.match(body, /npm run eval -- LEX-03/);
+  assert.deepEqual(issueLabels(task('CT-05')), ['community-task', 'tier:frontier', 'priority:1', 'advisory-only']);
+  assert.doesNotMatch(renderIssue(task('CT-05'), board.tiers), /\/claim/);
+});

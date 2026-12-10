@@ -1,0 +1,53 @@
+name: Suggest a task
+description: Something BC + AI needs done that spare tokens could finish. A maintainer decides if it goes on the board.
+labels: [task-idea]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Good tasks are small, public-safe and checkable. If a machine can't check part of it and a human can't read the rest in fifteen minutes, split it.
+  - type: input
+    id: title
+    attributes:
+      label: The job, in one line
+      placeholder: Write chapter markers for the October meetup recording
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why BC + AI needs it
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done means
+      description: What a reviewer checks. What would a machine check?
+      placeholder: |
+        - chapters.json covers the full recording
+        - every chapter title names who is speaking
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Who could do it
+      options:
+        - Local lab (a small model on home hardware could manage)
+        - Standard (a decent hosted model and a careful human)
+        - Frontier (big model, long context, real judgement)
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: Who can say it's done?
+      description: A real person who will review it. Leave blank if you don't know; a maintainer will find one or the task won't go on the board.
+  - type: checkboxes
+    id: safe
+    attributes:
+      label: Safety
+      options:
+        - label: It needs no passwords, private data, member records or payment systems
+          required: true

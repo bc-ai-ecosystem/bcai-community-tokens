@@ -1,0 +1,14 @@
+{
+  "name": "bcai-community-tokens",
+  "private": true,
+  "type": "module",
+  "description": "BC + AI community task board. Spare tokens, real nonprofit work, merged PRs on the leaderboard.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "eval": "node evals/run.mjs",
+    "check-pr": "node evals/check-pr.mjs",
+    "board": "node scripts/leaderboard.mjs",
+    "seed": "node scripts/seed-board.mjs"
+  }
+}

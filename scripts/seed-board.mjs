@@ -1,0 +1,96 @@
+#!/usr/bin/env node
+// Turns tasks/tasks.json into labels and GitHub issues.
+// Dry run by default: prints what it would create.
+// Real run: GITHUB_TOKEN=... node scripts/seed-board.mjs --repo owner/name --apply
+
+import { readFile } from 'node:fs/promises';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import path from 'node:path';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+export const LABELS = [
+  { name: 'community-task', color: '0b1f3a', description: 'On the Community Tokens board' },
+  { name: 'tier:local-lab', color: 'd4e157', description: '1 point. Small and local models welcome' },
+  { name: 'tier:standard', color: '9fb3c8', description: '3 points' },
+  { name: 'tier:frontier', color: '5c6bc0', description: '8 points. Bring a strong model and a careful human' },
+  { name: 'priority:1', color: 'b71c1c', description: 'Do this first' },
+  { name: 'priority:2', color: 'ef6c00', description: 'Next up' },
+  { name: 'priority:3', color: 'fbc02d', description: 'When you can' },
+  { name: 'advisory-only', color: '000000', description: 'Report privately, no PR' },
+  { name: 'no-points', color: 'eeeeee', description: 'Merged, but not scored' },
+  { name: 'task-idea', color: 'c5e1a5', description: 'Suggested task, not on the board yet' },
+];
+
+export function renderIssue(task, tiers) {
+  const tier = tiers[task.tier];
+  const parts = [
+    `**${task.id}** · ${tier.label} tier · ${tier.points} point${tier.points === 1 ? '' : 's'} · task owner: ${task.owner}`,
+    '',
+    '## Why this matters',
+    '',
+    task.why,
+    '',
+    '## Done means',
+    '',
+    ...task.done.map((d) => `- [ ] ${d}`),
+    '',
+    '## Not OK',
+    '',
+    ...task.notOk.map((d) => `- ${d}`),
+  ];
+  if (task.terms) parts.push('', '## Terms', '', task.terms.map((t) => `- ${t}`).join('\n'));
+  if (task.videos) parts.push('', '## Videos', '', task.videos.map((v) => `- https://www.youtube.com/watch?v=${v}`).join('\n'));
+  parts.push(
+    '',
+    '## How to take it',
+    '',
+    task.eval === 'advisory'
+      ? 'Do not claim this or open a PR. Open a private security advisory on this repo (Security tab, "Report a vulnerability").'
+      : `Comment \`/claim\` on its own line. Point your agent at AGENTS.md and this issue. Submit to \`submissions/${task.id}/\` only. Run \`npm run eval -- ${task.id}\` before asking for review.`,
+  );
+  return parts.join('\n');
+}
+
+export function issueLabels(task) {
+  const labels = ['community-task', `tier:${task.tier}`, `priority:${task.priority}`];
+  if (task.eval === 'advisory') labels.push('advisory-only');
+  return labels;
+}
+
+async function gh(repo, token, method, route, body) {
+  const res = await fetch(`https://api.github.com/repos/${repo}${route}`, {
+    method,
+    headers: { authorization: `Bearer ${token}`, accept: 'application/vnd.github+json' },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  if (!res.ok && res.status !== 422) throw new Error(`${method} ${route}: ${res.status} ${await res.text()}`);
+  return res.status === 422 ? null : res.json();
+}
+
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const { tasks, tiers } = JSON.parse(await readFile(path.join(root, 'tasks', 'tasks.json'), 'utf8'));
+  const apply = process.argv.includes('--apply');
+  const repo = process.argv[process.argv.indexOf('--repo') + 1];
+  const ordered = [...tasks].sort((a, b) => a.priority - b.priority || a.id.localeCompare(b.id));
+
+  if (!apply) {
+    for (const t of ordered) console.log(`[${issueLabels(t).join(', ')}] ${t.id}: ${t.title}`);
+    console.log(`\n${ordered.length} issues, ${LABELS.length} labels. Re-run with --repo owner/name --apply to create them.`);
+  } else {
+    const token = process.env.GITHUB_TOKEN;
+    if (!repo || !token) throw new Error('--apply needs --repo owner/name and GITHUB_TOKEN');
+    for (const l of LABELS) await gh(repo, token, 'POST', '/labels', l);
+    const existing = await gh(repo, token, 'GET', '/issues?state=all&labels=community-task&per_page=100');
+    const have = new Set((existing ?? []).map((i) => i.title.split(':')[0]));
+    for (const t of ordered) {
+      if (have.has(t.id)) continue;
+      const issue = await gh(repo, token, 'POST', '/issues', {
+        title: `${t.id}: ${t.title}`,
+        body: renderIssue(t, tiers),
+        labels: issueLabels(t),
+      });
+      console.log(`#${issue.number} ${t.id}`);
+    }
+  }
+}

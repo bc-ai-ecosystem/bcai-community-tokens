@@ -1,0 +1,30 @@
+name: evals
+
+# Runs on every pull request, including forks. Fork PRs get a read-only token and
+# no secrets, which is the point: contributed code never runs next to anything valuable.
+# Never switch this to pull_request_target.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Board tests
+        run: npm test
+      - name: Disclosure, scope and task eval
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          CHANGED_FILES="$(git diff --name-only "$BASE_SHA"...HEAD)" node evals/check-pr.mjs

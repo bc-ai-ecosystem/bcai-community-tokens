@@ -1,0 +1,151 @@
+// Deterministic evals for Community Tokens submissions.
+// Every check returns a list of human-readable problems. Empty list = pass.
+// No network, no dependencies: the same result on a laptop, a local lab or CI.
+
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+const HTTPS = /^https:\/\/[^\s]+$/;
+const EM_DASH = /—/;
+const LEXICON_STATUS = new Set(['stable', 'evolving', 'contested', 'emerging', 'deprecated']);
+
+const words = (s) => String(s ?? '').trim().split(/\s+/).filter(Boolean).length;
+const norm = (s) => String(s ?? '').trim().toLowerCase();
+const isText = (v) => typeof v === 'string' && v.trim().length > 0;
+
+export function checkLexicon(task, entries) {
+  const problems = [];
+  if (!Array.isArray(entries)) return ['entries.json must be a JSON array'];
+  const wanted = new Map(task.terms.map((t) => [norm(t), t]));
+  const seenTerms = new Set();
+  const seenIds = new Set();
+
+  entries.forEach((e, i) => {
+    const at = `entry ${i + 1} (${e?.term ?? 'no term'})`;
+    if (!e || typeof e !== 'object') return problems.push(`${at}: not an object`);
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(e.id ?? '')) problems.push(`${at}: id must be a kebab-case slug`);
+    if (seenIds.has(e.id)) problems.push(`${at}: duplicate id ${e.id}`);
+    seenIds.add(e.id);
+
+    const key = norm(e.term);
+    if (!wanted.has(key)) problems.push(`${at}: "${e.term}" is not on this task's term list`);
+    if (seenTerms.has(key)) problems.push(`${at}: term appears twice`);
+    seenTerms.add(key);
+
+    if (e.collection !== task.collection) problems.push(`${at}: collection must be "${task.collection}"`);
+    const n = words(e.definitionPlain);
+    if (n < 12 || n > 60) problems.push(`${at}: definitionPlain is ${n} words, needs 12 to 60`);
+    if (!isText(e.whyItMatters)) problems.push(`${at}: whyItMatters is missing`);
+    if (!LEXICON_STATUS.has(e.status)) problems.push(`${at}: status must be one of ${[...LEXICON_STATUS].join(', ')}`);
+    if (e.editorialState !== 'draft') problems.push(`${at}: editorialState must be "draft" (humans approve, not agents)`);
+    if (e.status === 'contested' && !(Array.isArray(e.competingDefinitions) && e.competingDefinitions.length)) {
+      problems.push(`${at}: contested terms need competingDefinitions`);
+    }
+    if (!Array.isArray(e.sources) || e.sources.length === 0) {
+      problems.push(`${at}: needs at least one source`);
+    } else {
+      e.sources.forEach((s, j) => {
+        if (!isText(s?.title)) problems.push(`${at}: source ${j + 1} needs a title`);
+        if (!HTTPS.test(s?.url ?? '')) problems.push(`${at}: source ${j + 1} needs an https url`);
+        if (!ISO_DATE.test(s?.accessed ?? '')) problems.push(`${at}: source ${j + 1} needs accessed as YYYY-MM-DD`);
+      });
+    }
+    for (const field of ['definitionPlain', 'whyItMatters', 'example']) {
+      if (EM_DASH.test(e[field] ?? '')) problems.push(`${at}: ${field} uses an em dash (house style says no)`);
+    }
+  });
+
+  for (const [key, original] of wanted) {
+    if (!seenTerms.has(key)) problems.push(`missing term: ${original}`);
+  }
+  return problems;
+}
+
+export function checkSourcedTable(task, rows) {
+  const spec = task.table;
+  const problems = [];
+  if (!Array.isArray(rows)) return ['rows.json must be a JSON array'];
+  if (rows.length < spec.minRows) problems.push(`needs at least ${spec.minRows} rows, found ${rows.length}`);
+  const seen = new Set();
+  rows.forEach((r, i) => {
+    const at = `row ${i + 1}`;
+    for (const f of spec.required) if (!isText(String(r?.[f] ?? ''))) problems.push(`${at}: ${f} is missing`);
+    for (const f of spec.urlFields ?? []) if (r?.[f] && !HTTPS.test(r[f])) problems.push(`${at}: ${f} must be an https url`);
+    for (const f of spec.dateFields ?? []) if (r?.[f] && !ISO_DATE.test(r[f])) problems.push(`${at}: ${f} must be YYYY-MM-DD`);
+    for (const [f, allowed] of Object.entries(spec.enums ?? {})) {
+      if (r?.[f] && !allowed.includes(r[f])) problems.push(`${at}: ${f} must be one of ${allowed.join(', ')}`);
+    }
+    const key = (spec.urlFields ?? []).map((f) => r?.[f]).join('|');
+    if (key && seen.has(key)) problems.push(`${at}: duplicate source ${key}`);
+    seen.add(key);
+  });
+  return problems;
+}
+
+const toSeconds = (ts) => {
+  if (!/^\d{1,2}(:\d{2}){1,2}$/.test(ts ?? '')) return NaN;
+  return ts.split(':').reduce((acc, part) => acc * 60 + Number(part), 0);
+};
+
+export function checkChapters(task, chapters) {
+  const problems = [];
+  if (!chapters || typeof chapters !== 'object' || Array.isArray(chapters)) {
+    return ['chapters.json must be an object keyed by YouTube video id'];
+  }
+  for (const id of task.videos) {
+    const list = chapters[id];
+    if (!Array.isArray(list) || list.length < 3) {
+      problems.push(`${id}: needs at least 3 chapters`);
+      continue;
+    }
+    let last = -1;
+    list.forEach((c, i) => {
+      const s = toSeconds(c?.start);
+      if (Number.isNaN(s)) problems.push(`${id} chapter ${i + 1}: start must look like 0:00 or 1:02:03`);
+      if (i === 0 && s !== 0) problems.push(`${id}: first chapter must start at 0:00`);
+      if (s <= last) problems.push(`${id} chapter ${i + 1}: times must go up`);
+      last = s;
+      if (!isText(c?.title) || c.title.length > 60) problems.push(`${id} chapter ${i + 1}: title needs 1 to 60 characters`);
+    });
+  }
+  for (const id of Object.keys(chapters)) {
+    if (!task.videos.includes(id)) problems.push(`${id}: not one of this task's videos`);
+  }
+  return problems;
+}
+
+export function checkReport(task, report) {
+  if (!report || typeof report !== 'object' || Array.isArray(report)) return ['report.json must be a JSON object'];
+  return task.report.required.filter((f) => report[f] === undefined || report[f] === '').map((f) => `report.${f} is missing`);
+}
+
+// Scope check for a pull request: task PRs may only touch their own submission folder,
+// and must carry the disclosure block. This is what stops a task PR from editing
+// the evals, the rules or the board.
+export const DISCLOSURE_FIELDS = ['Task', 'Model', 'Ran on', 'I read every line'];
+
+export function parseDisclosure(body) {
+  const out = {};
+  for (const line of String(body ?? '').split(/\r?\n/)) {
+    const m = line.match(/^\s*[-*]?\s*\**(Task|Model|Ran on|Tokens|I read every line)[^:]*\**:\s*(.+?)\s*$/i);
+    if (m) {
+      const key = DISCLOSURE_FIELDS.find((f) => f.toLowerCase() === m[1].toLowerCase()) ?? m[1];
+      out[key] = m[2].replace(/^\*+|\*+$/g, '').trim();
+    }
+  }
+  return out;
+}
+
+export function checkPullRequest({ body, changedFiles, taskIds }) {
+  const problems = [];
+  const d = parseDisclosure(body);
+  for (const f of DISCLOSURE_FIELDS) if (!d[f]) problems.push(`PR description is missing "${f}:"`);
+  const task = d.Task?.match(/[A-Z]{2,4}-\d{2}/)?.[0];
+  if (d.Task && !task) problems.push('Task: must name a task id like LEX-01 or CT-03');
+  if (task && !taskIds.includes(task)) problems.push(`Task ${task} is not on the board`);
+  if (d['Ran on'] && !/^(cloud|local|both)$/i.test(d['Ran on'])) problems.push('Ran on: must be cloud, local or both');
+  if (d['I read every line'] && !/^yes$/i.test(d['I read every line'])) problems.push('I read every line: must be yes');
+  if (task) {
+    const outside = changedFiles.filter((f) => !f.startsWith(`submissions/${task}/`));
+    if (outside.length) problems.push(`task PRs may only change submissions/${task}/, this one also touches: ${outside.join(', ')}`);
+  }
+  return { task, disclosure: d, problems };
+}
