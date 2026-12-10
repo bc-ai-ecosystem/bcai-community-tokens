@@ -51,4 +51,4 @@ Found something this table misses? That's task CT-05. Report it privately and it
 - A first review within a week of a passing PR.
 - Clear notes when we close something.
 - New tasks have a named owner and a written definition of done before they go on the board.
-- The board stays small: 10 to 20 open tasks, so every one gets real attention.
+- The board stays small: 10 to 30 open tasks, so every one gets real attention.

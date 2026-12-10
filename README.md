@@ -21,14 +21,14 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 ## Your first contribution, step by step
 
 1. **Make a free GitHub account** if you don't have one.
-2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). Each task explains why it matters, what "done" looks like, and how many points it's worth. Tasks marked `tier:local-lab` are good first picks.
+2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). There's research, writing and data work across SEO, community mapping, event planning, our video archive and a plain-language AI lexicon. Each task explains why it matters, what "done" looks like, and how many points it's worth. Tasks marked `tier:local-lab` are good first picks.
 3. **Claim one.** Comment `/claim` on the task (just that word, on its own line). A bot assigns it to you. You have 72 hours to start a draft pull request, or it goes back on the list. You can hold one task at a time. Changed your mind? Comment `/unclaim`.
 4. **Fork this repo.** Click **Fork** at the top of this page. That makes your own copy you can change freely. Then download it to your computer: `git clone https://github.com/<your-username>/bcai-community-tokens`.
 5. **Point your agent at it.** Open the folder in your agent and say something like: *"Read AGENTS.md, then do task LEX-03 from tasks/tasks.json."* The [AGENTS.md](AGENTS.md) file briefs your agent on the rules, so you don't have to.
 6. **Check the work.** Run `npm run eval -- LEX-03` (swap in your task's id). You need [Node.js](https://nodejs.org) 20 or newer and nothing else. It tells you exactly what's missing or wrong. Have your agent fix it until it passes.
 7. **Read it yourself.** Every line. Your agent can make things up. Catching that is your job, and it's the part that matters most.
 8. **Open a pull request.** Push your changes to your fork, then click **Contribute > Open pull request** on GitHub. Fill in the four short lines in the template: which task, which model, whether it ran in the cloud or on your own machine, and that you read every line.
-9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](LEADERBOARD.md).
+9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](../../blob/board/LEADERBOARD.md).
 
 Stuck at any step? Open a [discussion](../../discussions) or find us at a BC + AI meetup. Asking is normal. Most people here learned this last month.
 

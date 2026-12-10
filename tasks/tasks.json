@@ -599,6 +599,589 @@
         "crawling logged-in pages, forms or /api routes",
         "more than one request per second"
       ]
+    },
+    {
+      "id": "SEO-01",
+      "title": "Audit page titles and meta descriptions across bc-ai.ca",
+      "tier": "standard",
+      "family": "seo",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 20,
+        "required": [
+          "url",
+          "issue",
+          "current",
+          "proposed",
+          "accessed"
+        ],
+        "urlFields": [
+          "url"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "issue": [
+            "missing-title",
+            "missing-description",
+            "title-too-long",
+            "description-too-long",
+            "description-too-short",
+            "duplicate"
+          ]
+        },
+        "charRanges": {
+          "proposed": [
+            1,
+            160
+          ]
+        }
+      },
+      "why": "Search results and link previews show our titles and descriptions before anyone reads a word of the page. Lots of ours were written fast. Good descriptions bring the right people to the right page.",
+      "done": [
+        "submissions/SEO-01/rows.json lists at least 20 public bc-ai.ca pages with a real problem, found by a polite crawl of https://bc-ai.ca/sitemap.xml",
+        "each row quotes the current title or description and proposes a replacement: titles under 60 characters, descriptions 120 to 155 characters, plain words, no hype",
+        "npm run eval -- SEO-01 passes"
+      ],
+      "notOk": [
+        "crawling faster than one request per second, or any logged-in, form or /api page",
+        "proposals that promise things the page doesn't deliver"
+      ]
+    },
+    {
+      "id": "SEO-02",
+      "title": "Find pages that mention BC + AI but don't link to bc-ai.ca",
+      "tier": "standard",
+      "family": "seo",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 15,
+        "required": [
+          "pageUrl",
+          "site",
+          "mention",
+          "linkStatus",
+          "accessed"
+        ],
+        "urlFields": [
+          "pageUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "linkStatus": [
+            "no-link",
+            "links-old-domain",
+            "links-other-page"
+          ]
+        }
+      },
+      "why": "Partners, press and event listings name BC + AI or the Vancouver AI meetup all over the web, often with no link or a link to an old domain. Each one is an easy correction a human can ask for later.",
+      "done": [
+        "submissions/SEO-02/rows.json with at least 15 public pages that name BC + AI, Vancouver AI, Futureproof or a BC + AI community program",
+        "mention quotes the exact words on the page (under 200 characters)",
+        "linkStatus says what's wrong: no link, a link to bc-ai.net or Notion, or a link to the wrong page",
+        "npm run eval -- SEO-02 passes"
+      ],
+      "notOk": [
+        "contacting anyone or submitting forms: this task is research only, a human decides who to ask",
+        "pages that already link bc-ai.ca correctly"
+      ]
+    },
+    {
+      "id": "SEO-03",
+      "title": "Map 40 real questions people ask about AI in BC to bc-ai.ca pages",
+      "tier": "standard",
+      "family": "seo",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 40,
+        "required": [
+          "question",
+          "sourceUrl",
+          "matchingPage",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ]
+      },
+      "why": "If we know the questions people actually type, we can make sure a page answers each one, or write the page that's missing.",
+      "done": [
+        "submissions/SEO-03/rows.json with at least 40 questions people really asked in public (forums, Reddit, Q&A sites, search suggestions), each with the page it came from",
+        "matchingPage is the bc-ai.ca page that answers it, or the word gap",
+        "a notes.md listing the five biggest gaps",
+        "npm run eval -- SEO-03 passes"
+      ],
+      "notOk": [
+        "made-up questions",
+        "quoting private groups or anything behind a login"
+      ]
+    },
+    {
+      "id": "COM-01",
+      "title": "Map every AI meetup and community group in British Columbia",
+      "tier": "standard",
+      "family": "community",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 25,
+        "required": [
+          "name",
+          "city",
+          "region",
+          "url",
+          "cadence",
+          "lastEventDate",
+          "accessed"
+        ],
+        "urlFields": [
+          "url"
+        ],
+        "dateFields": [
+          "lastEventDate",
+          "accessed"
+        ],
+        "enums": {
+          "region": [
+            "metro-vancouver",
+            "fraser-valley",
+            "vancouver-island",
+            "okanagan",
+            "kootenays",
+            "north",
+            "sea-to-sky",
+            "sunshine-coast",
+            "online-bc"
+          ],
+          "cadence": [
+            "weekly",
+            "biweekly",
+            "monthly",
+            "quarterly",
+            "irregular",
+            "dormant"
+          ]
+        }
+      },
+      "why": "BC + AI exists to connect people across the province. We can't do that without knowing who's already gathering where. This map shows where to partner, and where nobody's hosting yet.",
+      "done": [
+        "submissions/COM-01/rows.json with at least 25 AI meetups, groups or recurring events in BC, from all regions you can find (BC + AI's own groups count too)",
+        "lastEventDate is the most recent event you can see on the group's public page",
+        "cadence dormant if nothing in the last six months",
+        "npm run eval -- COM-01 passes"
+      ],
+      "notOk": [
+        "organizers' personal emails or phone numbers: link the public group page only",
+        "one-off conferences (that's EVT-02)"
+      ]
+    },
+    {
+      "id": "COM-02",
+      "title": "Write a newcomer FAQ for the Vancouver AI meetup",
+      "tier": "standard",
+      "family": "community",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "doc",
+      "doc": {
+        "file": "doc.md",
+        "minWords": 500,
+        "maxWords": 1400,
+        "minLinks": 5,
+        "requiredHeadings": [
+          "What happens at a meetup",
+          "Who comes",
+          "How to get a ticket",
+          "Getting there",
+          "Accessibility",
+          "How to get involved"
+        ]
+      },
+      "why": "Every month a chunk of the crowd is brand new. A plain, warm FAQ answers the questions they're too shy to ask and gets them back next month.",
+      "done": [
+        "submissions/COM-02/doc.md with those six headings, 500 to 1,400 words",
+        "every fact comes from a public bc-ai.ca or Luma page, linked inline",
+        "friendly and plain: short sentences, no hype words, no em dashes",
+        "npm run eval -- COM-02 passes"
+      ],
+      "notOk": [
+        "inventing prices, venues, dates or policies: if you can't find it, write a TODO for a human"
+      ]
+    },
+    {
+      "id": "DATA-01",
+      "title": "Find public photos, videos and posts for 20 past events with no recap",
+      "tier": "local-lab",
+      "family": "archive",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "events": [
+        "2026-11-20 AI Happy Hour at FriendsQuarters #7: Heads Down, Look Up",
+        "2026-11-19 ED + AI #15: What It Gave Back, What It Took",
+        "2026-11-12 AI Film Club with Kevin Friel | Nov 12",
+        "2026-11-11 FV + AI November: Fraser Valley AI Community Meetup",
+        "2026-10-27 Open by Design: Tools for Participation, an evening with Internet Archive Canada",
+        "2026-10-22 ED + AI #14: What Counts as Their Own Work?",
+        "2026-10-16 AI Happy Hour at FriendsQuarters #6",
+        "2026-10-14 FV + AI October: Fraser Valley AI Community Meetup",
+        "2026-10-13 BC + AI Life Sciences: Taking action for the Downtown Eastside",
+        "2026-10-08 AHH FQ: VIFF Edition",
+        "2026-09-24 Mind, AI & Consciousness (MAC) Deepdive #014",
+        "2026-09-24 ED + AI #13: Where You Stand on the Future of Learning",
+        "2026-09-18 AI Happy Hour at FriendsQuarters #5: Summer's End",
+        "2026-09-10 AI Film Club with Kevin Friel | Sept 10",
+        "2026-09-01 AI Ethical Futures Lab #7",
+        "2026-08-21 AI Happy Hour at FriendsQuarters",
+        "2026-08-20 AI, Creativity + Student Agency with Philippe Pasquier",
+        "2026-08-05 CV + AI Community Meetup #4: Backyard BBQ",
+        "2026-08-04 AI Ethical Futures Lab #6: AI Transparency, Power & Trust",
+        "2026-07-23 AI in Education Meetup #11"
+      ],
+      "table": {
+        "minRows": 20,
+        "required": [
+          "event",
+          "sourceType",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "event": [
+            "2026-11-20 AI Happy Hour at FriendsQuarters #7: Heads Down, Look Up",
+            "2026-11-19 ED + AI #15: What It Gave Back, What It Took",
+            "2026-11-12 AI Film Club with Kevin Friel | Nov 12",
+            "2026-11-11 FV + AI November: Fraser Valley AI Community Meetup",
+            "2026-10-27 Open by Design: Tools for Participation, an evening with Internet Archive Canada",
+            "2026-10-22 ED + AI #14: What Counts as Their Own Work?",
+            "2026-10-16 AI Happy Hour at FriendsQuarters #6",
+            "2026-10-14 FV + AI October: Fraser Valley AI Community Meetup",
+            "2026-10-13 BC + AI Life Sciences: Taking action for the Downtown Eastside",
+            "2026-10-08 AHH FQ: VIFF Edition",
+            "2026-09-24 Mind, AI & Consciousness (MAC) Deepdive #014",
+            "2026-09-24 ED + AI #13: Where You Stand on the Future of Learning",
+            "2026-09-18 AI Happy Hour at FriendsQuarters #5: Summer's End",
+            "2026-09-10 AI Film Club with Kevin Friel | Sept 10",
+            "2026-09-01 AI Ethical Futures Lab #7",
+            "2026-08-21 AI Happy Hour at FriendsQuarters",
+            "2026-08-20 AI, Creativity + Student Agency with Philippe Pasquier",
+            "2026-08-05 CV + AI Community Meetup #4: Backyard BBQ",
+            "2026-08-04 AI Ethical Futures Lab #6: AI Transparency, Power & Trust",
+            "2026-07-23 AI in Education Meetup #11"
+          ],
+          "sourceType": [
+            "youtube",
+            "luma",
+            "linkedin",
+            "instagram",
+            "threads",
+            "bluesky",
+            "news",
+            "blog",
+            "other"
+          ]
+        }
+      },
+      "why": "Forty past BC + AI events have no recap on the site. The raw material often exists publicly: a LinkedIn post, a YouTube clip, a Luma photo album. Finding it is the slow part.",
+      "done": [
+        "submissions/DATA-01/rows.json with at least 20 public sources across the listed events (event must match the list exactly)",
+        "each sourceUrl is a public page that clearly shows or describes that event",
+        "a notes.md listing which events you found nothing for",
+        "npm run eval -- DATA-01 passes"
+      ],
+      "notOk": [
+        "anything behind a login or in a private group",
+        "downloading or re-hosting anyone's photos: links only"
+      ]
+    },
+    {
+      "id": "DATA-02",
+      "title": "Write plain summaries and a topic for 20 BC + AI videos",
+      "tier": "local-lab",
+      "family": "archive",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "videos": [
+        "V8oyXqBAuuc",
+        "QpFCGBJ5Jbs",
+        "mVVmf0_zfEc",
+        "dE8HdDaVvAM",
+        "kXsheUv7YC4",
+        "kcrL9HMupbE",
+        "GLKfNwB8mzE",
+        "Mk9hPwR3wCs",
+        "gzhzap5c_HQ",
+        "orK6Nnc5oEU",
+        "szFaO-_saYw",
+        "xMtP4b9s3OI",
+        "DvH_-WE0Gx8",
+        "4RB_YT26dOM",
+        "9tgbeJBGKwY",
+        "axVFBjvLEQw",
+        "QVV6mFE4woo",
+        "R10Zmi3r5vI",
+        "vMeFDUGIlUI",
+        "0_Bz1Zk-MSk"
+      ],
+      "table": {
+        "minRows": 20,
+        "required": [
+          "videoId",
+          "summary",
+          "primaryTopic",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "videoId": [
+            "V8oyXqBAuuc",
+            "QpFCGBJ5Jbs",
+            "mVVmf0_zfEc",
+            "dE8HdDaVvAM",
+            "kXsheUv7YC4",
+            "kcrL9HMupbE",
+            "GLKfNwB8mzE",
+            "Mk9hPwR3wCs",
+            "gzhzap5c_HQ",
+            "orK6Nnc5oEU",
+            "szFaO-_saYw",
+            "xMtP4b9s3OI",
+            "DvH_-WE0Gx8",
+            "4RB_YT26dOM",
+            "9tgbeJBGKwY",
+            "axVFBjvLEQw",
+            "QVV6mFE4woo",
+            "R10Zmi3r5vI",
+            "vMeFDUGIlUI",
+            "0_Bz1Zk-MSk"
+          ],
+          "primaryTopic": [
+            "meetups",
+            "film",
+            "data",
+            "ethics",
+            "startups",
+            "mind",
+            "robotics"
+          ]
+        },
+        "wordRanges": {
+          "summary": [
+            30,
+            70
+          ]
+        }
+      },
+      "why": "Our video library has 160+ talks. Short, honest summaries make them findable and help people pick what to watch. Perfect for a local model plus a transcript.",
+      "done": [
+        "submissions/DATA-02/rows.json with one row per listed video",
+        "summary is two or three sentences, 30 to 70 words, says who speaks and what they actually argue",
+        "primaryTopic is the single best fit from the allowed list",
+        "npm run eval -- DATA-02 passes"
+      ],
+      "notOk": [
+        "summaries written from the title alone: watch it or read the transcript",
+        "calling anything revolutionary"
+      ]
+    },
+    {
+      "id": "DATA-03",
+      "title": "Build a sourced list of 50 BC organizations doing AI work",
+      "tier": "standard",
+      "family": "data",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 50,
+        "required": [
+          "name",
+          "city",
+          "type",
+          "sector",
+          "website",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "website",
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "type": [
+            "company",
+            "nonprofit",
+            "research-lab",
+            "public-body",
+            "education",
+            "community-group"
+          ],
+          "sector": [
+            "health",
+            "climate-energy",
+            "creative-media",
+            "education",
+            "government",
+            "finance",
+            "resources",
+            "manufacturing",
+            "software",
+            "research",
+            "community",
+            "other"
+          ]
+        }
+      },
+      "why": "BC + AI is building a directory of the province's AI ecosystem. A clean, sourced seed list beats starting from a blank page.",
+      "done": [
+        "submissions/DATA-03/rows.json with at least 50 organizations based in BC that publicly describe AI or machine learning work",
+        "sourceUrl is the page where they say so (often their own site)",
+        "spread across sectors and regions, not just Vancouver startups",
+        "npm run eval -- DATA-03 passes"
+      ],
+      "notOk": [
+        "individuals or personal contact details",
+        "guessing at funding, headcount or partnerships"
+      ]
+    },
+    {
+      "id": "EVT-01",
+      "title": "Scout 20 Metro Vancouver venues for a 150 to 300 person meetup",
+      "tier": "standard",
+      "family": "events",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 20,
+        "required": [
+          "name",
+          "neighbourhood",
+          "capacity",
+          "accessibility",
+          "transit",
+          "priceInfo",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ]
+      },
+      "why": "The Vancouver AI meetup keeps growing. Having a researched shortlist of rooms means we pick the next venue on fit, not on who answered first.",
+      "done": [
+        "submissions/EVT-01/rows.json with at least 20 venues that publicly list room capacity in the 150 to 300 range",
+        "accessibility notes step-free entry and accessible washrooms where the venue says so, otherwise unknown",
+        "priceInfo is what's published, or not listed",
+        "npm run eval -- EVT-01 passes"
+      ],
+      "notOk": [
+        "emailing or booking venues",
+        "guessing capacity"
+      ]
+    },
+    {
+      "id": "EVT-02",
+      "title": "Build a calendar of BC tech and AI events for January to June 2027",
+      "tier": "local-lab",
+      "family": "events",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 25,
+        "required": [
+          "name",
+          "startDate",
+          "city",
+          "organizer",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "startDate",
+          "accessed"
+        ]
+      },
+      "why": "Clashing with a big conference halves a meetup. Knowing the calendar also shows who we should be showing up at.",
+      "done": [
+        "submissions/EVT-02/rows.json with at least 25 public events in BC between 2027-01-01 and 2027-06-30 (conferences, festivals, hackathons, major meetups)",
+        "startDate is the real announced date",
+        "npm run eval -- EVT-02 passes"
+      ],
+      "notOk": [
+        "events with no announced date",
+        "BC + AI's own events (we know those)"
+      ]
+    },
+    {
+      "id": "EVT-03",
+      "title": "Write an accessible community meetup checklist",
+      "tier": "standard",
+      "family": "events",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "doc",
+      "doc": {
+        "file": "doc.md",
+        "minWords": 600,
+        "maxWords": 1800,
+        "minLinks": 6,
+        "requiredHeadings": [
+          "Before you book a venue",
+          "Registration and communication",
+          "On the night",
+          "Talks and slides",
+          "Online and recordings",
+          "After the event"
+        ]
+      },
+      "why": "We want every BC + AI event to work for disabled, neurodivergent, Deaf and hard of hearing people, and for people new to the country. A practical checklist makes that the default, not an afterthought.",
+      "done": [
+        "submissions/EVT-03/doc.md with those six headings as checklists a volunteer can tick off",
+        "each recommendation that comes from a guideline links it (accessibility standards, disability-led orgs)",
+        "npm run eval -- EVT-03 passes"
+      ],
+      "notOk": [
+        "speaking for any community without a source",
+        "generic filler: every item should be something a volunteer can actually do"
+      ]
     }
   ]
 }

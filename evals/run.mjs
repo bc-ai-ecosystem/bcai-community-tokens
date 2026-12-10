@@ -7,7 +7,7 @@ import { readFile, access } from 'node:fs/promises';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
-import { checkLexicon, checkSourcedTable, checkChapters, checkReport } from './checks.mjs';
+import { checkLexicon, checkSourcedTable, checkChapters, checkReport, checkDoc } from './checks.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -33,6 +33,10 @@ export async function runEval(taskId, { base = root } = {}) {
         return checkSourcedTable(task, await readJson(path.join(dir, 'rows.json')));
       case 'chapters':
         return checkChapters(task, await readJson(path.join(dir, 'chapters.json')));
+      case 'doc':
+        return checkDoc(task, await readFile(path.join(dir, task.doc.file), 'utf8').catch(() => {
+          throw new Error(`submissions/${taskId}/${task.doc.file}: file not found`);
+        }));
       case 'report':
         return checkReport(task, await readJson(path.join(dir, 'report.json')));
       case 'module': {

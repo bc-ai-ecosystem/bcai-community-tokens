@@ -1,17 +1,19 @@
 name: leaderboard
 
-# Rebuilds LEADERBOARD.md after every merge to main and once a day.
-# Runs in this repo's own context (never on contributor code), so it can commit.
+# Rebuilds LEADERBOARD.md after every merge to main, whenever a claim changes, and hourly.
+# Runs in this repo's own context (never on contributor code), so it can commit to the board branch.
 on:
   push:
     branches: [main]
-    paths-ignore: [LEADERBOARD.md]
+  issues:
+    types: [assigned, unassigned, closed, reopened]
   schedule:
-    - cron: '5 13 * * *'
+    - cron: '5 * * * *'
   workflow_dispatch:
 
 permissions:
   contents: write
+  issues: read
   pull-requests: read
 
 concurrency:
@@ -31,11 +33,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/leaderboard.mjs
-      - name: Commit if changed
+      - name: Publish to the board branch
+        # main is protected, so the board lives on its own branch that only this workflow writes.
         run: |
-          if git diff --quiet -I '^Updated ' LEADERBOARD.md; then exit 0; fi
+          cp LEADERBOARD.md /tmp/LEADERBOARD.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth 1 origin board; then
+            git checkout -B board FETCH_HEAD
+          else
+            git checkout --orphan board
+            git rm -rfq .
+          fi
+          if [ -f LEADERBOARD.md ] && diff -q -I '^Updated ' LEADERBOARD.md /tmp/LEADERBOARD.md >/dev/null; then exit 0; fi
+          cp /tmp/LEADERBOARD.md LEADERBOARD.md
           git add LEADERBOARD.md
           git commit -m "Update leaderboard"
-          git push
+          git push origin board

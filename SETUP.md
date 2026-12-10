@@ -8,12 +8,12 @@ This repo holds the board only: tasks, evals, the claim bot and the leaderboard.
 - **Security:** private vulnerability reporting is on. Task CT-05 depends on it.
 - **Issues and discussions** are on. Newcomers' questions go to discussions.
 
-Recommended, not yet on: protect `main` (require the `evals` check and one review), with an exception that lets GitHub Actions push `LEADERBOARD.md`.
+`main` is protected: changes need a pull request, one review and a passing `evals` check. The leaderboard workflow never touches `main`; it publishes `LEADERBOARD.md` to the `board` branch.
 
 ## Adding a task
 
 1. Add it to `tasks/tasks.json` with an id, tier, priority, a named owner, a why, a `done` list, a `notOk` list and an eval type (`lexicon`, `sourced-table`, `chapters`, `report`, `module`, or `advisory`).
-2. Run `npm test`. The board must stay between 10 and 20 tasks.
+2. Run `npm test`. The board must stay between 10 and 30 tasks.
 3. Merge, then post it: `GITHUB_TOKEN=... node scripts/seed-board.mjs --repo <owner>/bcai-community-tokens --apply`. The script skips tasks that already have an issue.
 
 ## Reviewing a pull request
