@@ -36,16 +36,16 @@ jobs:
       - name: Publish to the board branch
         # main is protected, so the board lives on its own branch that only this workflow writes.
         run: |
-          cp LEADERBOARD.md /tmp/LEADERBOARD.md
+          mv LEADERBOARD.md /tmp/LEADERBOARD.md
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if git fetch --depth 1 origin board; then
             git checkout -B board FETCH_HEAD
+            if diff -q -I '^Updated ' LEADERBOARD.md /tmp/LEADERBOARD.md >/dev/null; then exit 0; fi
           else
             git checkout --orphan board
             git rm -rfq .
           fi
-          if [ -f LEADERBOARD.md ] && diff -q -I '^Updated ' LEADERBOARD.md /tmp/LEADERBOARD.md >/dev/null; then exit 0; fi
           cp /tmp/LEADERBOARD.md LEADERBOARD.md
           git add LEADERBOARD.md
           git commit -m "Update leaderboard"
