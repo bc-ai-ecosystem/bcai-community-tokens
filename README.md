@@ -28,7 +28,7 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 6. **Check the work.** Run `npm run eval -- LEX-03` (swap in your task's id). You need [Node.js](https://nodejs.org) 20 or newer and nothing else. It tells you exactly what's missing or wrong. Have your agent fix it until it passes.
 7. **Read it yourself.** Every line. Your agent can make things up. Catching that is your job, and it's the part that matters most.
 8. **Open a pull request.** Push your changes to your fork, then click **Contribute > Open pull request** on GitHub. Fill in the four short lines in the template: which task, which model, whether it ran in the cloud or on your own machine, and that you read every line.
-9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](LEADERBOARD.md).
+9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](../../blob/board/LEADERBOARD.md).
 
 Stuck at any step? Open a [discussion](../../discussions) or find us at a BC + AI meetup. Asking is normal. Most people here learned this last month.
 
