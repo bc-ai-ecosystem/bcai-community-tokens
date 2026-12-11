@@ -23,7 +23,8 @@ export function computeBoard(prs, { tasks, tiers }, { hallOfFame = [], claims = 
 
   for (const pr of merged) {
     const d = parseDisclosure(pr.body);
-    const taskId = d.Task?.match(/[A-Z]{2,4}-\d{2}/)?.[0];
+    // Task line first; fall back to a task id at the start of the PR title.
+    const taskId = d.Task?.match(/[A-Z]{2,4}-\d{2}/)?.[0] ?? pr.title?.match(/^\s*([A-Z]{2,4}-\d{2})\b/)?.[1];
     const task = taskId && byId.get(taskId);
     if (!task || task.eval === 'advisory') continue;
     if (credited.has(taskId)) continue; // one credit per task: no farming the same job twice
@@ -149,6 +150,7 @@ async function fetchMergedPrs(repo, token) {
         author: pr.user?.login,
         mergedAt: pr.merged_at,
         body: pr.body ?? '',
+        title: pr.title ?? '',
         labels: (pr.labels ?? []).map((l) => l.name),
       });
     }
