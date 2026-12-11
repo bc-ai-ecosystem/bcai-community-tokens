@@ -1,0 +1,304 @@
+{
+  "crawledAt": "2026-12-10",
+  "pagesChecked": 195,
+  "brokenLinks": [
+    {
+      "url": "https://reclaimchildhoodmedia.substack.com/p/the-cost-of-no-friction",
+      "status": 404,
+      "found_on": [
+        "https://bc-ai.ca/resources/ai-ethics-reading-list"
+      ]
+    },
+    {
+      "url": "https://a.co/d/5zlbMEl",
+      "status": 404,
+      "found_on": [
+        "https://bc-ai.ca/events/mind-ai-consciousness/library"
+      ]
+    },
+    {
+      "url": "https://a.co/d/6o2EgoC",
+      "status": 404,
+      "found_on": [
+        "https://bc-ai.ca/events/mind-ai-consciousness/library"
+      ]
+    },
+    {
+      "url": "https://a.co/d/5PPA7kn",
+      "status": 404,
+      "found_on": [
+        "https://bc-ai.ca/events/mind-ai-consciousness/library"
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/chrismatthieu_lawrence-okolo-blew-my-mind-with-his-nvidia-activity-7445617473992925184-GvUt",
+      "status": 404,
+      "found_on": [
+        "https://bc-ai.ca/news/the-people-behind-bcs-robots"
+      ]
+    },
+    {
+      "url": "https://www.ourcommons.ca/members/en",
+      "status": 404,
+      "found_on": [
+        "https://bc-ai.ca/news/bcs-response-to-the-canada-s-ai-task-force"
+      ]
+    },
+    {
+      "url": "https://app.notion.com/p/1edc6f799a3380929f78d8fbcfa8bdb7",
+      "status": 404,
+      "found_on": [
+        "https://bc-ai.ca/news/canada-budget-2025-bc-ai"
+      ]
+    }
+  ],
+  "missingAlt": [],
+  "notes": {
+    "totalLinksChecked": 7242,
+    "deadLinks404": 7,
+    "sslErrors": [
+      {
+        "url": "https://www.spaceappschallenge.org/2025/local-events/vancouver/",
+        "status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)>",
+        "found_on": [
+          "https://bc-ai.ca/news/building-sovereign-ai-infrastructure-for-what-comes-next"
+        ]
+      },
+      {
+        "url": "https://investvancouver.ca/Documents/AI_MV_SectorProfile2024.pdf",
+        "status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)>",
+        "found_on": [
+          "https://bc-ai.ca/news/accelerating-bc-s-ai-ecosystem"
+        ]
+      },
+      {
+        "url": "https://investvancouver.ca/Documents/applied-ai-presents-opportunities.pdf",
+        "status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)>",
+        "found_on": [
+          "https://bc-ai.ca/news/accelerating-bc-s-ai-ecosystem"
+        ]
+      },
+      {
+        "url": "https://investvancouver.ca/Documents/emerging-tech-hub-data-driven-perspectives.pdf",
+        "status": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1085)>",
+        "found_on": [
+          "https://bc-ai.ca/news/accelerating-bc-s-ai-ecosystem"
+        ]
+      },
+      {
+        "url": "https://www.openrep.ai/",
+        "status": "<urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1085)>",
+        "found_on": [
+          "https://bc-ai.ca/news/vancouver-ai-building-bcs-ai-future"
+        ]
+      }
+    ],
+    "dnsFailures": [
+      {
+        "url": "https://www.skyshipentertainment.com/",
+        "status": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "found_on": [
+          "https://bc-ai.ca/news/dispatches-from-canadas-first-ai-culture-summit"
+        ]
+      },
+      {
+        "url": "https://www.csmps.com/events/details/?EventID=100",
+        "status": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "found_on": [
+          "https://bc-ai.ca/news/accelerating-bc-s-ai-ecosystem"
+        ]
+      },
+      {
+        "url": "https://spektor.ai/",
+        "status": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "found_on": [
+          "https://bc-ai.ca/news/vancouver-ai-building-bcs-ai-future"
+        ]
+      },
+      {
+        "url": "https://www.wiserbotics.com/",
+        "status": "<urlopen error [Errno -5] No address associated with hostname>",
+        "found_on": [
+          "https://bc-ai.ca/news/vancouver-ai-building-bcs-ai-future"
+        ]
+      },
+      {
+        "url": "https://pacific.film/",
+        "status": "<urlopen error [Errno -3] Temporary failure in name resolution>",
+        "found_on": [
+          "https://bc-ai.ca/news/vancouver-ai-building-bcs-ai-future"
+        ]
+      },
+      {
+        "url": "https://ryvconsulting.ca/About/",
+        "status": "<urlopen error [Errno -5] No address associated with hostname>",
+        "found_on": [
+          "https://bc-ai.ca/news/vancouver-ai-building-bcs-ai-future"
+        ]
+      }
+    ],
+    "timeouts": [
+      {
+        "url": "https://www.cbc.ca/news/business/ai-chatbot-bmw-dealership-9.7230226",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/communities/futures-lab/ai-transparency"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/cope-mayor-allen-withdraws-9.7329958",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/vancouver-civic-ai-voter-guide-2026/methodology"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/ken-sim-11-ai-agents-9.7199081",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/vancouver-civic-ai-voter-guide-2026/methodology"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-mayoral-race-provincial-election-concerns-9.7351233",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/vancouver-civic-ai-voter-guide-2026/methodology"
+        ]
+      },
+      {
+        "url": "https://www.audible.ca/pd/Captured-Audiobook/B0DZJ6PMC4",
+        "status": 503,
+        "found_on": [
+          "https://bc-ai.ca/resources/ai-ethics-reading-list"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/etsy-ai-model-training-backlash-9.7431142",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news",
+          "https://bc-ai.ca/news/radar"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/new-vancouver-council-meeting-nov-17-9.7425947",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/radar",
+          "https://bc-ai.ca/news/vancouver-data-centre-motion-what-changes"
+        ]
+      },
+      {
+        "url": "https://www.memorablepresenter.ca/",
+        "status": 500,
+        "found_on": [
+          "https://bc-ai.ca/news/artificial-talk-back-mark-making-recap",
+          "https://bc-ai.ca/news/vancouver-ai-meetup-32-data-for-good-taleeb-noormohamed-recap"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/ai-data-centre-telus-vancouver-9.7424536",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/vancouver-data-centre-motion-what-changes"
+        ]
+      },
+      {
+        "url": "https://ise.bc.ca/50-years-of-subsea-innovation-celebrating-ises-milestone-anniversary/",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/the-people-behind-bcs-robots"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/investigates/tesla-grok-mom-9.6956930",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/vancouver-ai-meetup-32-data-for-good-taleeb-noormohamed-recap"
+        ]
+      },
+      {
+        "url": "https://ised-isde.canada.ca/site/corporations-canada/en/individuals-significant-control",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/ai-is-heavy-industry-now"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/listen/live-radio/1-91-the-early-edition/clip/16229723-local-ai-leader-explains-provinces-tech-community-responding",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/what-kind-of-ai-province-do-we-want-to-build"
+        ]
+      },
+      {
+        "url": "https://ised-isde.canada.ca/site/ised/en/artificial-intelligence-ecosystem/overview-canadas-national-artificial-intelligence-strategy",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/what-kind-of-ai-province-do-we-want-to-build"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-ai-data-centre-plan-vancouver-kamloops-9.7195426",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/both-hands-on-the-grid"
+        ]
+      },
+      {
+        "url": "https://www.cbc.ca/news/canada/british-columbia/bc-ai-power-centres-9.6946054",
+        "status": "The read operation timed out",
+        "found_on": [
+          "https://bc-ai.ca/news/data-for-good-keynote-the-story-of-bc-ai"
+        ]
+      },
+      {
+        "url": "https://www.motionmetrics.com/motion-metrics-among-british-columbias-top-100-fastest-growing-companies/",
+        "status": "<urlopen error timed out>",
+        "found_on": [
+          "https://bc-ai.ca/news/accelerating-bc-s-ai-ecosystem"
+        ]
+      }
+    ],
+    "other": [
+      {
+        "url": "https://creativemornings.com/cities/van",
+        "status": 202,
+        "found_on": [
+          "https://bc-ai.ca/about/partners",
+          "https://bc-ai.ca/press-kit"
+        ]
+      },
+      {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12012P/TXT",
+        "status": 202,
+        "found_on": [
+          "https://bc-ai.ca/resources/ai-ethics-reading-list"
+        ]
+      },
+      {
+        "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-34",
+        "status": 301,
+        "found_on": [
+          "https://bc-ai.ca/news/taleeb-noormohamed-unscripted-watch-guide"
+        ]
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/9635069/",
+        "status": 203,
+        "found_on": [
+          "https://bc-ai.ca/news/the-ai-values-gap"
+        ]
+      },
+      {
+        "url": "https://www.international.gc.ca/transparency-transparence/indo-pacific-indo-pacifique/index.aspx?lang=eng",
+        "status": "<urlopen error [Errno 104] Connection reset by peer>",
+        "found_on": [
+          "https://bc-ai.ca/news/bcs-response-to-the-canada-s-ai-task-force"
+        ]
+      }
+    ],
+    "botBlockedDropped": "460 bot-blocked links (403/405/999/401/429) dropped as noise"
+  }
+}
