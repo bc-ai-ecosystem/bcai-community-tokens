@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-10 22:15 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-11 20:31 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -33,4 +33,4 @@ No data yet.
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-25 task(s) still open on the board.
+32 task(s) still open on the board.
