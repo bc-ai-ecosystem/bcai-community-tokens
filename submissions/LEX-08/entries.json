@@ -1,0 +1,332 @@
+[
+  {
+    "id": "compute",
+    "term": "Compute",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "In AI, compute means the raw computing power a model needed to be trained or run. It is usually measured as the number of operations performed, not as a bill or a piece of hardware. The word treats compute as a resource, like fuel.",
+    "whyItMatters": "Compute is the word people use when they say AI is getting more expensive to build. It shifts the discussion from chips to a measurable quantity that can be compared across models.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Compute (machine learning) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Compute_(machine_learning)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "graphics-processing-unit",
+    "term": "Graphics processing unit",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "A GPU is a chip built to draw images fast by running many small calculations at the same time. Because AI training also needs many calculations at once, GPUs became the default hardware for deep learning.",
+    "whyItMatters": "Most of today's AI runs on GPUs, which were designed for games, not language. Understanding that shapes how we think about who controls AI infrastructure.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Graphics processing unit - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Graphics_processing_unit",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-accelerator",
+    "term": "AI accelerator",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "An AI accelerator is a chip designed specifically for machine learning workloads, such as a GPU or a neural processing unit. It trades general-purpose flexibility for speed on the math that neural networks need.",
+    "whyItMatters": "The word covers many kinds of hardware, which makes it hard to compare. Who makes the accelerators and on what terms is part of the sovereignty debate.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI accelerator - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AI_accelerator_(computer_hardware)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-centre",
+    "term": "Data centre",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "A data centre is a building filled with servers and networking gear that stores and processes data. Modern AI data centres add specialized hardware and cooling designed for training and running large models.",
+    "whyItMatters": "Data centres are where AI physically happens, and their power and water demands are becoming public issues in the communities that host them.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data center - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_center",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "inference-scaling",
+    "term": "Inference scaling",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Inference scaling means getting better answers from an AI model by spending more compute at run time, such as generating multiple attempts or thinking in stages, rather than only making the model bigger.",
+    "whyItMatters": "It changes the economics: a smaller model with more test-time work can beat a larger one, which shifts where the money goes.",
+    "status": "emerging",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Scaling LLM Test-Time Compute Optimally - arXiv",
+        "url": "https://arxiv.org/abs/2408.03314",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "edge-ai",
+    "term": "Edge AI",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Edge AI means running AI models on devices near where the data is collected, like a camera or a sensor, rather than in a distant data centre. The processing happens locally, so no data needs to leave.",
+    "whyItMatters": "It keeps data local and works without a connection, which matters for privacy and for places with weak internet.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Edge computing - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Edge_computing",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "on-device-ai",
+    "term": "On-device AI",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "On-device AI means an AI model runs directly on a person's own device, such as a phone or laptop, without sending data to a server. The model is trained to fit the device's limited hardware.",
+    "whyItMatters": "It puts AI in the hand rather than on a network, which changes both privacy expectations and what hardware people need to buy.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Empowering Edge Intelligence: A Survey on On-Device AI Models - arXiv",
+        "url": "https://arxiv.org/abs/2503.06027",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "cloud-computing",
+    "term": "Cloud computing",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Cloud computing means renting computing resources, like servers and storage, over a network on demand. Users do not own the hardware; they pay for what they use and access it from anywhere.",
+    "whyItMatters": "Most AI is delivered through the cloud, so the cloud's location, provider and terms decide where and how AI actually runs.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Cloud computing - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cloud_computing",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "public-compute",
+    "term": "Public compute",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Public compute means publicly funded access to computing resources for AI research, often through shared clusters or vouchers. The idea is that the cost of training models should not fall only on a few companies.",
+    "whyItMatters": "It is a governance question: who gets to train models, and whether public money buys access rather than just results.",
+    "status": "emerging",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Computing Commons - Ada Lovelace Institute",
+        "url": "https://www.adalovelaceinstitute.org/report/computing-commons",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "sovereign-ai",
+    "term": "Sovereign AI",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Sovereign AI is a country's or region's ability to build and control its own AI, including the models, data and infrastructure. It is about not depending entirely on foreign providers.",
+    "whyItMatters": "The term is used loosely, so what it covers differs by country. Some mean full control, others mean just a seat at the table.",
+    "status": "contested",
+    "editorialState": "draft",
+    "competingDefinitions": [
+      {
+        "who": "National AI strategy advocates",
+        "definition": "A country can and should build its own full AI stack, from chips to models."
+      },
+      {
+        "who": "Brookings report authors",
+        "definition": "Full-stack sovereignty is not realistic, so countries should manage dependencies rather than eliminate them."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Is AI sovereignty possible? - Brookings",
+        "url": "https://www.brookings.edu/wp-content/uploads/2026-02-20260217_AI_sovereignty_final.pdf",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-sovereignty",
+    "term": "Data sovereignty",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Data sovereignty is the principle that data is subject to the laws of the country where it is collected or stored. It decides which jurisdiction governs the data and who can access it.",
+    "whyItMatters": "It is a legal concept, not a physical one, and it is often confused with data residency and localization.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data sovereignty - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_sovereignty",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "indigenous-data-sovereignty",
+    "term": "Indigenous data sovereignty",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Indigenous data sovereignty is the right of Indigenous peoples to govern the collection, ownership and use of data about them and their communities. It extends self-determination into the digital realm.",
+    "whyItMatters": "It challenges the idea that data about a people can be treated as a free resource. The community decides, not the researcher.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Indigenous data governance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Indigenous_data_governance",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "indigenous-data-governance",
+    "term": "Indigenous data governance",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Indigenous data governance is a framework that lets Indigenous peoples decide how data about them is collected, shared and used. It is often expressed through principles like OCAP or CARE.",
+    "whyItMatters": "It gives a concrete standard for consent and control, rather than leaving data practices to outside institutions.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "CARE Principles for Indigenous Data Governance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/CARE_Principles_for_Indigenous_Data_Governance",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-residency",
+    "term": "Data residency",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Data residency means where data is physically stored, such as which country or region the servers are in. It is a geographic fact, not a legal rule.",
+    "whyItMatters": "Residency matters because the location often decides which laws apply to the data.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "What is data residency? - IBM",
+        "url": "https://www.ibm.com/think/topics/data-residency",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-localization",
+    "term": "Data localization",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Data localization is a rule that requires certain data to be stored and processed inside a country's borders. It is a legal requirement, unlike residency, which only describes a location.",
+    "whyItMatters": "It forces companies to build local infrastructure, which can be expensive and may limit access.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data localization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_localization",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "energy-consumption",
+    "term": "Energy consumption",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "In AI, energy consumption is the electricity a model uses to train or run. It is measured in units like kilowatt-hours or gigawatt-hours and is a large and growing cost.",
+    "whyItMatters": "Energy is the main hidden cost of AI, and it is why power supply and efficiency are now central to AI debates.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Energy demand from AI - IEA",
+        "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "water-consumption",
+    "term": "Water consumption",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Water consumption in AI refers to the water used to cool data centres and to generate electricity. Estimates vary widely because cooling methods and local climates differ.",
+    "whyItMatters": "Water is often the overlooked cost, especially where data centres are built in dry regions.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Why do AI data centers need so much water? - Britannica",
+        "url": "https://www.britannica.com/technology/Why-do-AI-data-centers-need-so-much-water",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "carbon-footprint",
+    "term": "Carbon footprint",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "The carbon footprint of an AI model is the greenhouse gas emissions released while training or running it. It depends on the energy used and how clean that energy was.",
+    "whyItMatters": "It turns AI's cost into a number people can compare, which pushes for cleaner energy and more efficient models.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Environmental impact of artificial intelligence - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Environmental_impact_of_artificial_intelligence",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "quantization",
+    "term": "Quantization",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Quantization means representing a model's weights and activations with fewer bits, like using 8-bit integers rather than 32-bit floats. It makes the model smaller and faster, at some cost to accuracy.",
+    "whyItMatters": "It is one of the main ways people shrink models so they can run on smaller hardware.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Model compression - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Model_compression",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "open-source-ai",
+    "term": "Open source AI",
+    "collection": "Infrastructure and Sovereignty",
+    "definitionPlain": "Open source AI means an AI system whose materials, including weights and training code, are released under terms that let people study, modify and share it. It is more than just open weights.",
+    "whyItMatters": "The line between open source and open weights is contested, and it matters for who can actually rebuild and improve a model.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "The Open Source AI Definition - Open Source Initiative",
+        "url": "https://opensource.org/ai/open-source-ai-definition",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]
