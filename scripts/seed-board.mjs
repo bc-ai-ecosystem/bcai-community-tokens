@@ -20,7 +20,21 @@ export const LABELS = [
   { name: 'advisory-only', color: '000000', description: 'Report privately, no PR' },
   { name: 'no-points', color: 'eeeeee', description: 'Merged, but not scored' },
   { name: 'task-idea', color: 'c5e1a5', description: 'Suggested task, not on the board yet' },
+  { name: 'track:creative', color: 'daf142', description: 'Creative track: design, film, audio and voice' },
+  { name: 'tool:image', color: 'c3e6cf', description: 'Image credits: Midjourney, Firefly, Ideogram, Nano Banana and similar' },
+  { name: 'tool:video', color: 'c3e6cf', description: 'Video credits: Runway, Higgsfield, Kling, Veo, Pika and similar' },
+  { name: 'tool:voice', color: 'c3e6cf', description: 'Voice credits: ElevenLabs and similar (stock voices or your own)' },
+  { name: 'tool:music', color: 'c3e6cf', description: 'Music and sound credits: Suno, Udio, ElevenLabs Music and similar' },
+  { name: 'tool:design', color: 'c3e6cf', description: 'Design tools: Canva, Figma, Adobe Express and similar' },
 ];
+
+const TOOL_NAMES = {
+  image: 'Midjourney, Firefly, Ideogram, Nano Banana or similar',
+  video: 'Runway, Higgsfield, Kling, Veo, Pika or similar',
+  voice: 'ElevenLabs or similar, with a stock voice or your own',
+  music: 'Suno, Udio, ElevenLabs Music or similar',
+  design: 'Canva, Figma, Adobe Express or similar',
+};
 
 export function renderIssue(task, tiers) {
   const tier = tiers[task.tier];
@@ -47,6 +61,17 @@ export function renderIssue(task, tiers) {
     });
     parts.push('', `## Fields (each row in rows.json, at least ${task.table.minRows} rows)`, '', ...fields);
   }
+  if (task.media) {
+    const m = task.media;
+    const lines = [`- at least ${m.minItems} item${m.minItems === 1 ? '' : 's'} in \`media.json\`, kind: ${m.kinds.join(' or ')}`];
+    if (m.sizes) lines.push(`- size: ${m.sizes.join(' or ')}`);
+    if (m.seconds) lines.push(`- length: ${m.seconds[0]} to ${m.seconds[1]} seconds`);
+    lines.push('- small files (under 10 MB) go in the folder, bigger ones go at an https link');
+    lines.push('- every item: title, file, kind, tool, license "CC BY 4.0", people ("none" or "real-photo-untouched"); audio and video also need voice ("none", "stock" or "own")');
+    lines.push('- images need alt text, audio needs a transcript, video needs captions (or "no speech")');
+    parts.push('', '## Deliverables', '', ...lines);
+  }
+  if (task.tools) parts.push('', '## Good tools for this', '', ...task.tools.map((t) => `- ${t}: ${TOOL_NAMES[t]}`));
   if (task.events) parts.push('', '## Events', '', task.events.map((e) => `- ${e}`).join('\n'));
   if (task.doc) parts.push('', '## Required headings', '', task.doc.requiredHeadings.map((h) => `- ${h}`).join('\n'));
   if (task.videos) parts.push('', '## Videos', '', task.videos.map((v) => `- https://www.youtube.com/watch?v=${v}`).join('\n'));
@@ -64,6 +89,8 @@ export function renderIssue(task, tiers) {
 export function issueLabels(task) {
   const labels = ['community-task', `tier:${task.tier}`, `priority:${task.priority}`];
   if (task.eval === 'advisory') labels.push('advisory-only');
+  if (task.family === 'creative') labels.push('track:creative');
+  for (const t of task.tools ?? []) labels.push(`tool:${t}`);
   return labels;
 }
 

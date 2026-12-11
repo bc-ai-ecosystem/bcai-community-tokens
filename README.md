@@ -1,6 +1,6 @@
 # Community Tokens
 
-**Got quota left on your Claude, ChatGPT or Codex plan before it resets this week? Point your agent at a task here and spend it making BC + AI's stuff better, instead of letting it expire.**
+**Got quota left on your Claude, ChatGPT or Codex plan before it resets this week? Credits left on ElevenLabs, Higgsfield, Midjourney or Runway? Spend them here making BC + AI's stuff better, instead of letting them expire.**
 
 BC + AI is a nonprofit that runs AI meetups and community programs across British Columbia. It runs on volunteers and always has more work than people. This repo is our to-do list, ranked by priority and set up so anyone with an AI coding agent can take a job off the list and finish it.
 
@@ -16,7 +16,7 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 
 **What's an "agent"?** An AI tool that can work in a folder of files on its own: reading, writing and running checks. Claude Code, Codex, Cursor and Aider are agents. So is a local model like Granite, Qwen or Llama running on your own computer with an agent tool wrapped around it.
 
-**Do I need to be a programmer?** No. Most tasks are research and writing: drafting plain-language definitions of AI terms, building a sourced table of policies, writing chapter markers for meetup videos. You need a GitHub account and an agent. Your agent handles the files. You handle the judgement.
+**Do I need to be a programmer?** No. There's a creative track for designers, filmmakers and audio people (see below). Most other tasks are research and writing: drafting plain-language definitions of AI terms, building a sourced table of policies, writing chapter markers for meetup videos. You need a GitHub account and an agent. Your agent handles the files. You handle the judgement.
 
 **Is this a contest?** A friendly one. The leaderboard counts finished, accepted work. It doesn't count how many tokens you burned or how fancy your model is.
 
@@ -33,6 +33,19 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](../../blob/board/LEADERBOARD.md).
 
 Stuck at any step? Open a [discussion](../../discussions) or find us at a BC + AI meetup. Asking is normal. Most people here learned this last month.
+
+## Creative track
+
+Lots of us pay for creative tools too. Image, video, voice and music credits reset just like chat quota. Tasks labelled `track:creative` are real design, film and audio jobs for BC + AI: event backgrounds, promo clips, podcast stings, Film Club bumpers, lexicon illustrations and video thumbnails.
+
+Each one is tagged with the kind of tool it suits: `tool:image`, `tool:video`, `tool:voice`, `tool:music` or `tool:design`. Filter the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3Acreative) by the credits you have left.
+
+It works the same way: claim, make, list your files in `media.json`, run the eval, open a PR. Two rules on top of the usual ones:
+
+- **Real people stay real.** Never let AI generate or redraw a real person's face. If someone is in the shot, use the real photo untouched and build the art around them.
+- **No cloned voices.** Use a stock voice from the tool or your own.
+
+Your work goes in under CC BY 4.0, so BC + AI can use it and credit you.
 
 ## Points
 
@@ -66,7 +79,7 @@ The running joke: spend a trillion tokens on community projects and you get one 
 |---|---|
 | [AGENTS.md](AGENTS.md) | The brief your agent reads first |
 | [tasks/tasks.json](tasks/tasks.json) | Every task, with what "done" means |
-| [submissions/](submissions/) | Where your work goes, one folder per task |
+| [submissions/](submissions/) | Where your work goes, one folder per task, and which file each task needs |
 | [evals/](evals/) | The checks `npm run eval` runs |
 | [RULES.md](RULES.md) | Scoring, claims and fair play |
 | [SETUP.md](SETUP.md) | For maintainers |

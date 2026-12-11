@@ -4,7 +4,7 @@ import { readFile, mkdtemp, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkLexicon, checkSourcedTable, checkChapters, checkPullRequest, parseDisclosure, checkDoc } from '../evals/checks.mjs';
+import { checkLexicon, checkSourcedTable, checkChapters, checkPullRequest, parseDisclosure, checkDoc, checkMedia } from '../evals/checks.mjs';
 import { runEval } from '../evals/run.mjs';
 import { computeBoard, renderMarkdown } from '../scripts/leaderboard.mjs';
 import { decideClaim, expiredClaims, readMarker } from '../scripts/claims.mjs';
@@ -31,7 +31,7 @@ const goodBody = ['Task: LEX-01', 'Model: claude-opus-5-5', 'Ran on: cloud', 'I 
 test('task file is coherent', () => {
   const ids = board.tasks.map((t) => t.id);
   assert.equal(new Set(ids).size, ids.length, 'task ids are unique');
-  assert.ok(board.tasks.length >= 10 && board.tasks.length <= 30, 'board stays focused: 10 to 30 tasks');
+  assert.ok(board.tasks.length >= 10 && board.tasks.length <= 40, 'board stays focused: 10 to 40 tasks');
   for (const t of board.tasks) {
     assert.ok(board.tiers[t.tier], `${t.id} has a known tier`);
     assert.ok(t.owner && t.why && t.done.length && t.notOk.length, `${t.id} has an owner, a why and a definition of done`);
@@ -193,4 +193,51 @@ test('table extras: allowed lists, word ranges and em dashes', () => {
   assert.match(text, /videoId must be one of/);
   assert.match(text, /summary is 4 words, needs 30 to 70/);
   assert.match(text, /em dash/);
+});
+
+test('media eval: kinds, sizes, lengths, credits, faces, voices and file sizes', () => {
+  const t = task('ART-02');
+  const clip = (i, extra = {}) => ({
+    title: `Clip ${i}`, file: `clip-${i}.mp4`, kind: 'video', tool: 'Runway Gen-4', license: 'CC BY 4.0',
+    people: 'none', voice: 'none', size: '1080x1920', seconds: 15, captions: 'no speech',
+    sources: ['https://bc-ai.ca/communities/vancouver-ai'], ...extra,
+  });
+  const files = new Map([['clip-1.mp4', 1e6], ['clip-2.mp4', 2e6], ['clip-3.mp4', 3e6], ['huge.mp4', 50e6]]);
+  assert.deepEqual(checkMedia(t, [clip(1), clip(2), clip(3)], { localFiles: files }), []);
+  const bad = checkMedia(t, [
+    clip(1, { people: 'ai-generated', voice: 'cloned', license: 'all rights reserved' }),
+    clip(2, { size: '1080x1080', seconds: 45, sources: [] }),
+    clip(3, { file: 'huge.mp4' }),
+    clip(4, { file: '../evals/run.mjs' }),
+  ], { localFiles: files }).join('\n');
+  for (const want of ['people must be', 'voice must be', 'license must be', 'size must be', 'seconds must be', 'sources must list', 'over 10 MB', 'plain file name']) {
+    assert.match(bad, new RegExp(want), want);
+  }
+  assert.deepEqual(checkMedia(t, [clip(1, { file: 'https://example.org/clip.mp4' }), clip(2), clip(3)], { localFiles: files }), []);
+
+  const art = task('ART-06');
+  const img = (term) => ({ title: term, term, file: `https://example.org/${encodeURIComponent(term)}.png`, kind: 'image', tool: 'Firefly',
+    license: 'CC BY 4.0', people: 'none', size: '1200x1200', alt: 'A quiet navy field with a single lime line crossing it.' });
+  assert.deepEqual(checkMedia(art, art.terms.map(img)), []);
+  const gaps = checkMedia(art, [img(art.terms[0]), { ...img('Vibes'), alt: 'pic' }]).join('\n');
+  assert.match(gaps, /missing term/);
+  assert.match(gaps, /alt needs/);
+  assert.match(gaps, /term must be one of/);
+
+  const audio = task('ART-04');
+  const noTranscript = checkMedia(audio, [{ title: 'Explainer', file: 'https://example.org/a.mp3', kind: 'audio', tool: 'ElevenLabs',
+    license: 'CC BY 4.0', people: 'none', voice: 'stock', seconds: 75 }]).join('\n');
+  assert.match(noTranscript, /transcript is missing/);
+});
+
+test('creative tasks carry the creative track and tool labels', () => {
+  for (const t of board.tasks.filter((x) => x.family === 'creative')) {
+    assert.equal(t.eval, 'media', `${t.id} uses the media eval`);
+    assert.ok(t.tools?.length, `${t.id} names its tools`);
+    const labels = issueLabels(t);
+    assert.ok(labels.includes('track:creative'));
+    for (const tool of t.tools) assert.ok(labels.includes(`tool:${tool}`));
+    assert.match(renderIssue(t, board.tiers), /## Deliverables/);
+    assert.match(t.notOk.join(' '), /faces of real people/);
+  }
 });
