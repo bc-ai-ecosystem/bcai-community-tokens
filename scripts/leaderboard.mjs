@@ -45,7 +45,7 @@ export function computeBoard(prs, { tasks, tiers }, { hallOfFame = [], claims = 
     const p = people.get(c.author) ?? { login: c.author, points: 0, tasks: 0, local: 0, lastMerged: '' };
     p.points += c.points;
     p.tasks += 1;
-    if (c.ranOn === 'local' || c.ranOn === 'both') p.local += 1;
+    if (/local|both/.test(c.ranOn)) p.local += 1;
     p.lastMerged = c.mergedAt > p.lastMerged ? c.mergedAt : p.lastMerged;
     people.set(c.author, p);
 
