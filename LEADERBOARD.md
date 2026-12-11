@@ -1,12 +1,12 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-11 22:56 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-11 22:57 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
 | Rank | Who | Points | Tasks merged | Ran locally |
 |---|---|---|---|---|
-| 1 | @domdoss | 54 | 20 | 20 |
+| 1 | @domdoss | 58 | 22 | 20 |
 
 ## Being worked on right now
 
@@ -36,6 +36,8 @@ Nothing claimed. Pick a task and comment `/claim`.
 | EVT-03 | @domdoss | 3 | mercury (warden) | 2026-12-11 (#37) |
 | COM-02 | @domdoss | 3 | mercury (warden) | 2026-12-11 (#36) |
 | LEX-03 | @domdoss | 3 | mercury (warden) | 2026-12-11 (#35) |
+| CT-07 | @domdoss | 1 | undisclosed | 2026-12-11 (#34) |
+| LEX-01 | @domdoss | 3 | undisclosed | 2026-12-11 (#33) |
 
 ## Local labs
 
@@ -53,10 +55,11 @@ Self-reported in each PR. Which models are doing community work that survives re
 |---|---|---|
 | strata/qwen4-35b-a3b-unlocked | 17 | 1 |
 | mercury (warden) | 3 | 1 |
+| undisclosed | 2 | 1 |
 
 ## Break the board hall of fame
 
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-12 task(s) still open on the board.
+10 task(s) still open on the board.
