@@ -1,0 +1,263 @@
+[
+  {
+    "name": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://bc-ai.ca/communities/vancouver-ai",
+    "cadence": "monthly",
+    "lastEventDate": "2026-11-25",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "FV + AI Fraser Valley AI Community",
+    "city": "Langley",
+    "region": "fraser-valley",
+    "url": "https://bc-ai.ca/communities/fraser-valley-ai",
+    "cadence": "monthly",
+    "lastEventDate": "2026-12-09",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "CV + AI Comox Valley AI Community Meetup",
+    "city": "Comox Valley",
+    "region": "vancouver-island",
+    "url": "https://bc-ai.ca/communities/comox-valley",
+    "cadence": "monthly",
+    "lastEventDate": "2026-12-03",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "OK + AI Okanagan AI Community",
+    "city": "Okanagan",
+    "region": "okanagan",
+    "url": "https://bc-ai.ca/communities/okanagan-ai",
+    "cadence": "irregular",
+    "lastEventDate": "2027-01-06",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "AI Film Club",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://bc-ai.ca/communities/film-club",
+    "cadence": "monthly",
+    "lastEventDate": "2026-12-10",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Ed + AI Education Community",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://bc-ai.ca/communities/ai-education",
+    "cadence": "monthly",
+    "lastEventDate": "2026-12-10",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://bc-ai.ca/communities/futures-lab",
+    "cadence": "monthly",
+    "lastEventDate": "2026-12-01",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Life Sciences & AI Community Meetup",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://bc-ai.ca/communities/life-sciences-ai",
+    "cadence": "monthly",
+    "lastEventDate": "2026-10-13",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Physical AI & Robotics Community",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://bc-ai.ca/communities/robotics",
+    "cadence": "irregular",
+    "lastEventDate": "2027-01-16",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "MAC Mind AI & Consciousness Room",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://mac.bc-ai.ca/",
+    "cadence": "irregular",
+    "lastEventDate": "2027-01-14",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "VAM! Vancouver AI Meetup",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://luma.com/vam",
+    "cadence": "irregular",
+    "lastEventDate": "2026-12-11",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "region": "metro-vancouver",
+    "url": "https://luma.com/vancouver-shipped",
+    "cadence": "monthly",
+    "lastEventDate": "2026-11-20",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "AInBC AI Network of British Columbia",
+    "city": "Vancouver",
+    "region": "online-bc",
+    "url": "https://www.ainbc.ai/events",
+    "cadence": "irregular",
+    "lastEventDate": "2026-12-16",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Vancouver AI Developer Group",
+    "city": "Vancouver",
+    "region": "online-bc",
+    "url": "https://www.meetup.com/vancouver-ai-tech-talk",
+    "cadence": "irregular",
+    "lastEventDate": "2026-12-01",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Vancouver AI Machine Learning & Computer Vision Meetup",
+    "city": "Vancouver",
+    "region": "online-bc",
+    "url": "https://www.meetup.com/vancouver-ai-machine-learning-and-computer-vision-meetup",
+    "cadence": "weekly",
+    "lastEventDate": "2026-12-08",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "AI Performance Engineering Vancouver",
+    "city": "Vancouver",
+    "region": "online-bc",
+    "url": "https://www.meetup.com/machinelearning",
+    "cadence": "weekly",
+    "lastEventDate": "2026-11-30",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "AI Share & Learn Meetup Chilliwack",
+    "city": "Chilliwack",
+    "region": "fraser-valley",
+    "url": "https://www.meetup.com/ai-share-learn-meetup-chilliwack",
+    "cadence": "irregular",
+    "lastEventDate": "2026-11-05",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Langley Technology & Society Meetup Group",
+    "city": "Langley",
+    "region": "fraser-valley",
+    "url": "https://www.meetup.com/langley-technology-society-meetup-group",
+    "cadence": "dormant",
+    "lastEventDate": "2026-12-11",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Surrey AI Community Meetup",
+    "city": "Surrey",
+    "region": "fraser-valley",
+    "url": "https://bc-ai.ca/communities/surrey",
+    "cadence": "dormant",
+    "lastEventDate": "2025-12-23",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "VIATEC AI Meetup",
+    "city": "Victoria",
+    "region": "vancouver-island",
+    "url": "https://members.viatec.ca/event-calendar",
+    "cadence": "irregular",
+    "lastEventDate": "2026-11-12",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Victoria Data Society",
+    "city": "Victoria",
+    "region": "vancouver-island",
+    "url": "https://www.meetup.com/victoria-data/",
+    "cadence": "monthly",
+    "lastEventDate": "2026-12-02",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "AI User Group West Coast",
+    "city": "Victoria",
+    "region": "vancouver-island",
+    "url": "https://www.meetup.com/westcoast-ai-user-group/",
+    "cadence": "weekly",
+    "lastEventDate": "2026-11-27",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Digital Okanagan Technology & Creative Community",
+    "city": "Kelowna",
+    "region": "okanagan",
+    "url": "https://www.meetup.com/digitalokanagan/",
+    "cadence": "irregular",
+    "lastEventDate": "2026-09-24",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Okanagan Game Developers Association",
+    "city": "Kelowna",
+    "region": "okanagan",
+    "url": "https://www.ogda.ca/",
+    "cadence": "biweekly",
+    "lastEventDate": "2026-11-05",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Okanagan Agile Community",
+    "city": "Kelowna",
+    "region": "okanagan",
+    "url": "https://okanaganagile.com/",
+    "cadence": "monthly",
+    "lastEventDate": "2026-10-22",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "South Okanagan Technology Professionals",
+    "city": "Okanagan Falls",
+    "region": "okanagan",
+    "url": "https://www.meetup.com/south-okanagan-technology-professionals/",
+    "cadence": "dormant",
+    "lastEventDate": "2026-02-12",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Kootenay AI Collective",
+    "city": "Nelson",
+    "region": "kootenays",
+    "url": "https://kast.com/events/nelson-meetups-kootenay-ai-collective",
+    "cadence": "dormant",
+    "lastEventDate": "2023-10-12",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Nelson Tech Meetup",
+    "city": "Nelson",
+    "region": "kootenays",
+    "url": "https://nelson.social/",
+    "cadence": "dormant",
+    "lastEventDate": "2026-04-22",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Squamish Technology Meetup",
+    "city": "Squamish",
+    "region": "sea-to-sky",
+    "url": "https://www.meetup.com/squamishtech",
+    "cadence": "irregular",
+    "lastEventDate": "2026-10-08",
+    "accessed": "2026-12-11"
+  }
+]
