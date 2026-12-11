@@ -240,3 +240,9 @@ test('creative tasks carry the creative track and tool labels', () => {
     assert.match(t.notOk.join(' '), /faces of real people/);
   }
 });
+
+test('leaderboard falls back to the PR title when the Task line is missing', () => {
+  const b = computeBoard([{ number: 9, author: 'dom', title: 'LEX-01: draft the Start Here collection', body: 'no disclosure', mergedAt: '2027-01-05T10:00:00Z' }], board);
+  assert.equal(b.people[0].login, 'dom');
+  assert.equal(b.people[0].points, 3);
+});
