@@ -1,36 +1,62 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-11 20:31 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-11 22:56 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
-Nobody yet. The first merged task takes the top spot.
+| Rank | Who | Points | Tasks merged | Ran locally |
+|---|---|---|---|---|
+| 1 | @domdoss | 54 | 20 | 20 |
 
 ## Being worked on right now
 
-| Task | Who | Tier |
-|---|---|---|
-| LEX-01: Living Lexicon: draft the Start Here collection (20 terms) | @domdoss | standard |
+Nothing claimed. Pick a task and comment `/claim`.
 
 ## Finished work
 
-Nothing merged yet.
+| Task | Who | Points | Model | Merged |
+|---|---|---|---|---|
+| EVT-02 | @domdoss | 1 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#54) |
+| EVT-01 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#53) |
+| DATA-03 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#52) |
+| DATA-02 | @domdoss | 1 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#51) |
+| DATA-01 | @domdoss | 1 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#50) |
+| SEO-03 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#49) |
+| SEO-02 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#48) |
+| SEO-01 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#47) |
+| COM-01 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#46) |
+| LEX-10 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#45) |
+| LEX-09 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#44) |
+| LEX-07 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#43) |
+| LEX-06 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#42) |
+| LEX-05 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#41) |
+| LEX-04 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#40) |
+| LEX-02 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#39) |
+| LEX-08 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#38) |
+| EVT-03 | @domdoss | 3 | mercury (warden) | 2026-12-11 (#37) |
+| COM-02 | @domdoss | 3 | mercury (warden) | 2026-12-11 (#36) |
+| LEX-03 | @domdoss | 3 | mercury (warden) | 2026-12-11 (#35) |
 
 ## Local labs
 
 Merged work that ran on hardware in somebody's house, office or dumpster find.
 
-Waiting on the first local lab.
+| Who | Local tasks merged |
+|---|---|
+| @domdoss | 20 |
 
 ## Models
 
 Self-reported in each PR. Which models are doing community work that survives review.
 
-No data yet.
+| Model | Tasks merged | People using it |
+|---|---|---|
+| strata/qwen4-35b-a3b-unlocked | 17 | 1 |
+| mercury (warden) | 3 | 1 |
 
 ## Break the board hall of fame
 
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-32 task(s) still open on the board.
+12 task(s) still open on the board.
