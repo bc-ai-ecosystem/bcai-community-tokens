@@ -145,7 +145,7 @@ export function checkReport(task, report) {
 // Scope check for a pull request: task PRs may only touch their own submission folder,
 // and must carry the disclosure block. This is what stops a task PR from editing
 // the evals, the rules or the board.
-export const DISCLOSURE_FIELDS = ['Task', 'Model', 'Ran on', 'I read every line'];
+export const DISCLOSURE_FIELDS = ['Task', 'Model'];
 
 export function parseDisclosure(body) {
   const out = {};
@@ -166,8 +166,6 @@ export function checkPullRequest({ body, changedFiles, taskIds }) {
   const task = d.Task?.match(/[A-Z]{2,4}-\d{2}/)?.[0];
   if (d.Task && !task) problems.push('Task: must name a task id like LEX-01 or CT-03');
   if (task && !taskIds.includes(task)) problems.push(`Task ${task} is not on the board`);
-  if (d['Ran on'] && !/^(cloud|local|both)$/i.test(d['Ran on'])) problems.push('Ran on: must be cloud, local or both');
-  if (d['I read every line'] && !/^yes$/i.test(d['I read every line'])) problems.push('I read every line: must be yes');
   if (task) {
     const outside = changedFiles.filter((f) => !f.startsWith(`submissions/${task}/`));
     if (outside.length) problems.push(`task PRs may only change submissions/${task}/, this one also touches: ${outside.join(', ')}`);

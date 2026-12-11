@@ -101,7 +101,7 @@ test('PR check enforces disclosure and keeps task PRs inside their folder', () =
   const text = lazy.problems.join('\n');
   assert.match(text, /missing "Model:"/);
   assert.match(text, /not on the board/);
-  assert.match(text, /cloud, local or both/);
+  assert.deepEqual(checkPullRequest({ body: 'Task: LEX-01 (the start here batch)\nModel: qwen\nRan on: my laptop\nI read every line: no', changedFiles: ['submissions/LEX-01/entries.json'], taskIds }).problems, []);
 
   assert.equal(parseDisclosure('- **Model:** granite-3b')['Model'], 'granite-3b');
 });
@@ -139,7 +139,7 @@ test('leaderboard ranks merged work, credits each task once, ignores tokens and 
   assert.match(md, /\| CT-06 \| @kk \| 3 \| claude-opus-5-5 \| 2027-01-06 \(#2\) \|/);
 });
 
-test('claims: one at a time, no stealing, cooldown after rejects, exact commands only', () => {
+test('claims: no stealing, many at once is fine, exact commands only', () => {
   const issue = { state: 'open', labels: ['community-task', 'tier:standard'], assignees: [] };
   const now = new Date('2027-01-05T10:00:00Z');
   const ok = decideClaim({ command: '/claim', commenter: 'dominic', issue, now });
@@ -149,8 +149,7 @@ test('claims: one at a time, no stealing, cooldown after rejects, exact commands
   assert.equal(decideClaim({ command: 'please /claim this for me', commenter: 'a', issue }).action, 'ignore');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: [] } }).action, 'ignore');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'refuse');
-  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, openClaims: 1 }).action, 'refuse');
-  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, rejectedRecently: 3 }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, openClaims: 3 }).action, 'assign');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: ['community-task', 'advisory-only'] } }).action, 'refuse');
   assert.equal(decideClaim({ command: '/unclaim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'ignore');
   assert.equal(decideClaim({ command: '/unclaim', commenter: 'dominic', issue: { ...issue, assignees: ['dominic'] } }).action, 'release');

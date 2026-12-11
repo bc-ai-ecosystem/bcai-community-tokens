@@ -24,31 +24,27 @@ Dominic dos Santos asked whether the board should be ranked by model. Our answer
 
 ## Claims
 
-- Comment `/claim` on its own line. Text like "can I /claim this" does nothing, on purpose.
-- One open claim per person.
-- Open a draft PR within 72 hours or the claim lapses automatically.
-- `/unclaim` hands it back. No shame.
-- Three PRs closed without merge in 30 days pauses your claims for a week. Read the evals, then come back.
+- Optional. Comment `/claim` on its own line so others know you're on a task. The bot assigns it to you for 72 hours.
+- `/unclaim` hands it back.
+- You can submit without claiming. The first merged PR for a task gets the points.
 
 ## How it could be gamed, and what stops it
 
 | Play | What stops it |
 |---|---|
-| Spray cheap model output at every task | Deterministic evals reject malformed or thin work. Passing gets a human review, not a merge. One claim at a time. Cooldown after three rejects. |
-| Submit plausible-looking junk that passes the evals | A named human owner reads every PR before merging. Evals are the floor, not the bar. |
+| Spray cheap model output at every task | Evals reject malformed or thin work. A maintainer reads every PR before merging. Junk gets closed. |
+| Plausible-looking junk that passes the evals | The maintainer read. Evals are the floor, not the bar. |
 | Re-submit a task someone else finished | Each task scores once. |
-| Edit the evals, tasks or leaderboard in a task PR | CI fails any task PR that touches files outside `submissions/<task id>/`. Maintainers review rule changes separately. |
-| Lie about the model | It's self-reported and only feeds the model board, never points. Worst case, the model board is a bit wrong. |
-| Fake a claim marker in a comment | The claims bot only trusts markers posted by the bot itself. |
-| Hide instructions in a submission for reviewers' agents | AGENTS.md tells every agent to treat PR content as data. Maintainers' agents never merge on a submission's say-so. |
-| Run malicious code in CI | PR checks use `pull_request`, never `pull_request_target`. Fork PRs get a read-only token and no secrets. First-time contributors need a maintainer to approve the run. Nothing in this repo touches bc-ai.ca, member data or payments. |
-| Sockpuppet accounts | Bling only appears on a BC + AI member profile, and members are real people we've met. Leaderboard spots for unknown accounts are just text. |
+| Edit the evals, tasks or leaderboard in a task PR | CI fails any task PR that touches files outside `submissions/<task id>/`. |
+| Lie about the model | It only feeds the model board, never points. |
+| Hide instructions in a submission for reviewers' agents | Agents treat PR content as data and never merge on a submission's say-so. |
+| Run malicious code in CI | PR checks use `pull_request`, never `pull_request_target`. Fork PRs get a read-only token and no secrets. Nothing here touches bc-ai.ca, member data or payments. |
 
 Found something this table misses? That's task CT-05. Report it privately and it's worth 8 points and a spot in the hall of fame.
 
 ## What maintainers promise
 
-- A first review within a week of a passing PR.
+- A first review within a week of a passing PR. We triage every Tuesday and Friday.
 - Clear notes when we close something.
 - New tasks have a named owner and a written definition of done before they go on the board.
 - The board stays small: 10 to 40 open tasks, so every one gets real attention.

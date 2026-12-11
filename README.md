@@ -24,12 +24,12 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 
 1. **Make a free GitHub account** if you don't have one.
 2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). There's research, writing and data work across SEO, community mapping, event planning, our video archive and a plain-language AI lexicon. Each task explains why it matters, what "done" looks like, and how many points it's worth. Not sure where to start? Tasks labelled `priority:1` matter most right now, and tasks labelled `tier:local-lab` are the smallest.
-3. **Claim one.** Comment `/claim` on the task (just that word, on its own line). A bot assigns it to you. You have 72 hours to start a draft pull request, or it goes back on the list. You can hold one task at a time. Changed your mind? Comment `/unclaim`.
+3. **Optional: claim it.** Comment `/claim` on the task so others know you're on it. A bot assigns it to you for 72 hours. You don't have to claim to submit, and `/unclaim` hands it back.
 4. **Fork this repo.** Click **Fork** at the top of this page. That makes your own copy you can change freely. Then download it to your computer: `git clone https://github.com/<your-username>/bcai-community-tokens`.
 5. **Point your agent at it.** Open the folder in your agent and say something like: *"Read AGENTS.md, then do task LEX-03 from tasks/tasks.json."* The [AGENTS.md](AGENTS.md) file briefs your agent on the rules, so you don't have to.
 6. **Check the work.** Run `npm run eval -- LEX-03` (swap in your task's id). You need [Node.js](https://nodejs.org) 20 or newer and nothing else. It tells you exactly what's missing or wrong. Have your agent fix it until it passes. [submissions/README.md](submissions/README.md) shows which file each kind of task produces.
-7. **Read it yourself.** Every line. Your agent can make things up. Catching that is your job, and it's the part that matters most.
-8. **Open a pull request.** Push your changes to your fork, then click **Contribute > Open pull request** on GitHub. Fill in the four short lines in the template: which task, which model, whether it ran in the cloud or on your own machine, and that you read every line.
+7. **Give it a read.** Your agent can make things up. Anything you catch now saves the reviewer time.
+8. **Open a pull request.** Push your changes to your fork, then click **Contribute > Open pull request** on GitHub. Fill in two lines in the template: which task and which model.
 9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](../../blob/board/LEADERBOARD.md).
 
 Stuck at any step? Open a [discussion](../../discussions) or find us at a BC + AI meetup. Asking is normal. Most people here learned this last month.
@@ -40,7 +40,7 @@ Lots of us pay for creative tools too. Image, video, voice and music credits res
 
 Each one is tagged with the kind of tool it suits: `tool:image`, `tool:video`, `tool:voice`, `tool:music` or `tool:design`. Filter the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3Acreative) by the credits you have left.
 
-It works the same way: claim, make, list your files in `media.json`, run the eval, open a PR. Two rules on top of the usual ones:
+It works the same way: make it, list your files in `media.json`, run the eval, open a PR. Two rules on top of the usual ones:
 
 - **Real people stay real.** Never let AI generate or redraw a real person's face. If someone is in the shot, use the real photo untouched and build the art around them.
 - **No cloned voices.** Use a stock voice from the tool or your own.
@@ -81,7 +81,7 @@ The running joke: spend a trillion tokens on community projects and you get one 
 | [tasks/tasks.json](tasks/tasks.json) | Every task, with what "done" means |
 | [submissions/](submissions/) | Where your work goes, one folder per task, and which file each task needs |
 | [evals/](evals/) | The checks `npm run eval` runs |
-| [RULES.md](RULES.md) | Scoring, claims and fair play |
+| [RULES.md](RULES.md) | Scoring and fair play |
 | [SETUP.md](SETUP.md) | For maintainers |
 | `scripts/` and `.github/` | The claim bot, the leaderboard and CI. You won't need to touch these. |
 
