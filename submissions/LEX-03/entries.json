@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ai-agent",
+    "term": "AI agent",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "An AI system that can perceive its environment, make decisions, and take actions to achieve a goal without continuous human direction. Unlike a chatbot that only responds, an agent can use tools, plan multi-step tasks, and adapt based on feedback.",
+    "whyItMatters": "Agents represent a shift from AI as a tool you query to AI as a system you delegate to. This changes how we think about responsibility, oversight, and what kinds of work can be automated.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "What is an AI agent?",
+        "url": "https://www.ibm.com/topics/ai-agents",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "agentic-ai",
+    "term": "Agentic AI",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A design pattern where AI systems are built to act autonomously toward goals, using reasoning, tool use, and feedback loops rather than following a fixed script. The term emphasizes the agent's ability to plan and adapt.",
+    "whyItMatters": "Agentic AI is the current framing for what makes modern AI systems feel proactive. It sets expectations: these systems are supposed to figure things out, not just answer questions.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Building effective agents",
+        "url": "https://www.anthropic.com/research/building-effective-agents",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-assistant",
+    "term": "AI assistant",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A conversational AI system designed to help users with tasks, answer questions, or provide information. Typically narrower in scope than an agent: assistants respond to prompts rather than pursuing independent goals.",
+    "whyItMatters": "The distinction between assistant and agent matters for setting expectations. An assistant waits for instructions; an agent decides what to do next.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "What is an AI assistant?",
+        "url": "https://www.techtarget.com/whatis/definition/AI-assistant",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "tool-use",
+    "term": "Tool use",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "The ability of an AI model to invoke external functions or APIs during a task. Instead of only generating text, a model with tool use can search the web, run code, read files, or control other software.",
+    "whyItMatters": "Tool use is what lets AI systems act in the world beyond text generation. It's the bridge between a language model and a system that can actually do things.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Tool use",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/tool-use",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "function-calling",
+    "term": "Function calling",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A structured way for a language model to request that external code be executed. The model outputs a JSON object specifying which function to call and with what arguments; the application runs that function and returns the result.",
+    "whyItMatters": "Function calling is the mechanism that makes tool use reliable. Instead of hoping the model formats a command correctly, the application gets a structured request it can validate.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Function calling",
+        "url": "https://platform.openai.com/docs/guides/function-calling",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "orchestration",
+    "term": "Orchestration",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "Coordinating multiple AI systems or tools to complete a complex task. Orchestration can mean routing different requests to different models, chaining multiple model calls together, or managing a team of agents.",
+    "whyItMatters": "Most real-world AI applications are not a single model call. Orchestration is where the complexity lives: deciding which model to use, when to escalate, how to combine outputs.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "LangGraph",
+        "url": "https://www.langchain.com/langgraph",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "multi-agent-system",
+    "term": "Multi-agent system",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A setup where multiple AI agents work together on a task, each with a different role or specialization. One agent might plan, another might execute, another might review.",
+    "whyItMatters": "Multi-agent systems are an attempt to solve the limits of a single model by dividing work. But coordination adds complexity, and agents can disagree, loop, or waste tokens arguing.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Agentic AI in depth",
+        "url": "https://www.deeplearning.ai/short-courses/agentic-ai-in-depth/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "workflow",
+    "term": "Workflow",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A predefined sequence of steps that an AI system follows to complete a task. Unlike an agent that decides its own path, a workflow has a fixed structure: step one, then step two, then step three.",
+    "whyItMatters": "Workflows are more predictable and easier to debug than agents. The tradeoff is flexibility: workflows can't adapt to unexpected situations the way an agent can.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Building effective agents",
+        "url": "https://www.anthropic.com/research/building-effective-agents",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "human-in-the-loop",
+    "term": "Human-in-the-loop",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A design where a human reviews and approves AI decisions before they are executed. The AI proposes, the human disposes. Used when the stakes are high enough that you don't want the AI acting alone.",
+    "whyItMatters": "Human-in-the-loop is the safeguard against AI mistakes with real consequences. But it's also a bottleneck: if every action needs approval, the system can't scale.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI principles",
+        "url": "https://ai.google/responsibility/principles/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "human-oversight",
+    "term": "Human oversight",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "The principle that humans should remain in control of AI systems and be able to intervene, correct, or stop them. Oversight can mean monitoring outputs, setting constraints, or having the ability to override decisions.",
+    "whyItMatters": "Human oversight is the counterweight to AI autonomy. The question is how much oversight is enough: too little and the AI goes off the rails, too much and you might as well not use AI at all.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "OECD AI principles",
+        "url": "https://oecd.ai/en/ai-principles",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "automation-drift",
+    "term": "Automation drift",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "The gradual shift in what an automated system actually does versus what it was designed to do. Often happens when a system is tuned, extended, or used in ways the original designers didn't anticipate.",
+    "whyItMatters": "Automation drift explains why systems that worked well at first can become problematic over time. The behavior changes, but the trust doesn't update automatically.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "The drift into unintended consequences",
+        "url": "https://www.ribbonfarm.com/2017/08/08/the-drift-into-unintended-consequences/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "reversibility",
+    "term": "Reversibility",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "The degree to which an AI system's actions can be undone. A reversible action can be rolled back; an irreversible action changes the world in a way that can't be undone.",
+    "whyItMatters": "Reversibility is a key factor in how much autonomy you should give an AI system. Sending an email is reversible. Deleting a file is not.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Reversibility",
+        "url": "https://ai.stanford.edu/blog/reversibility/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "agent-memory",
+    "term": "Agent memory",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A mechanism that allows an AI agent to retain information across interactions or task steps. Without memory, every action starts from scratch. With memory, the agent can build on previous work.",
+    "whyItMatters": "Memory is what lets agents handle long tasks. But it also means the agent can carry forward mistakes, biases, or outdated information without realizing it.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Agent memory",
+        "url": "https://langchain-ai.github.io/langgraph/concepts/agent_memory/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "planning",
+    "term": "Planning",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "The ability of an AI system to break down a goal into a sequence of steps and reason about how to achieve it. Planning can involve anticipating obstacles, considering alternative approaches, and adjusting as new information arrives.",
+    "whyItMatters": "Planning is what separates agents from simple chatbots. But LLM planning is often shallow: the model generates a plausible sequence of steps without actually understanding whether they will work.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Plan-and-solve prompting",
+        "url": "https://arxiv.org/abs/2305.14923",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "task-decomposition",
+    "term": "Task decomposition",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "Breaking a complex task into smaller, more manageable subtasks. Used in AI systems to make large goals tractable: solve each subtask in sequence, then combine the results.",
+    "whyItMatters": "Task decomposition is how agents handle problems too complex for a single step. But the decomposition itself can be wrong: the subtasks might not add up to the original goal.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Plan-and-solve prompting",
+        "url": "https://arxiv.org/abs/2305.14923",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "model-context-protocol",
+    "term": "Model Context Protocol",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "An open standard for connecting AI models to external tools and data sources. Think of it as a universal adapter: the same protocol lets a model access a file system, a database, or a web API without custom integration code.",
+    "whyItMatters": "MCP is an attempt to standardize how AI systems interact with the world. If it catches on, it could make tool use as simple as plugging in a USB device.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Model Context Protocol",
+        "url": "https://modelcontextprotocol.io/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "sandbox",
+    "term": "Sandbox",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "An isolated environment where an AI system can run code or take actions without affecting the real world. Sandboxes let you test what an agent would do before letting it do it for real.",
+    "whyItMatters": "Sandboxes are the safest way to experiment with AI agents. But they're also a crutch: an agent that works in a sandbox might fail in the real world where consequences are irreversible.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Claude overview",
+        "url": "https://docs.anthropic.com/en/docs/build-with-claude/overview",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "least-privilege",
+    "term": "Least privilege",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "The principle that an AI system should only be given the minimum access and permissions needed to complete its task. If a task only requires reading a file, the agent shouldn't have write access.",
+    "whyItMatters": "Least privilege limits the damage an AI system can do when it goes wrong. But it's hard to apply in practice: you often don't know what access the agent will need until it's already running.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Least privilege",
+        "url": "https://en.wikipedia.org/wiki/Least_privilege",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "approval-gate",
+    "term": "Approval gate",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "A checkpoint in an AI workflow where a human must review and approve the next step before the system can proceed. Used when the stakes are high enough that you don't want the AI acting without permission.",
+    "whyItMatters": "Approval gates are the practical implementation of human-in-the-loop. They force a pause: the AI can propose, but a human has to say yes before it acts.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Building effective agents",
+        "url": "https://www.anthropic.com/research/building-effective-agents",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "escalation",
+    "term": "Escalation",
+    "collection": "Agents and Workflows",
+    "definitionPlain": "The point at which an AI system hands a task back to a human because it can't complete it alone. Escalation can happen when the agent gets stuck, encounters an ambiguous situation, or reaches a decision boundary.",
+    "whyItMatters": "Escalation is the system admitting it doesn't know what to do. Done well, it's graceful: the AI explains what it tried and why it needs help. Done poorly, it fails silently or loops forever.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI principles",
+        "url": "https://ai.google/responsibility/principles/",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]
