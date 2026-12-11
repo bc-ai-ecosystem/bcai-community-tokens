@@ -174,3 +174,79 @@ export function checkPullRequest({ body, changedFiles, taskIds }) {
   }
   return { task, disclosure: d, problems };
 }
+
+// Creative track. media.json is an array of items, one per file. Files live in the
+// submission folder (small ones) or at an https link (big ones). The checks enforce
+// house rules a machine can see: right kind and size, credits, a transcript for audio,
+// alt text for images, no regenerated real faces and no cloned voices.
+export const MEDIA_KINDS = new Set(['image', 'video', 'audio']);
+export const MEDIA_PEOPLE = new Set(['none', 'real-photo-untouched']);
+export const MEDIA_VOICE = new Set(['none', 'stock', 'own']);
+export const MEDIA_MAX_BYTES = 10 * 1024 * 1024;
+
+export function checkMedia(task, items, { localFiles = new Map() } = {}) {
+  const spec = task.media;
+  const problems = [];
+  if (!Array.isArray(items)) return ['media.json must be a JSON array'];
+  if (items.length < spec.minItems) problems.push(`needs at least ${spec.minItems} items, found ${items.length}`);
+  const seenFiles = new Set();
+  const seenKeys = new Set();
+  items.forEach((m, i) => {
+    const at = `item ${i + 1} (${m?.title ?? 'no title'})`;
+    if (!m || typeof m !== 'object') return problems.push(`${at}: not an object`);
+    if (!isText(m.title)) problems.push(`${at}: title is missing`);
+    if (!spec.kinds.includes(m.kind)) problems.push(`${at}: kind must be ${spec.kinds.join(' or ')}`);
+    if (!isText(m.tool)) problems.push(`${at}: tool is missing (which app or model made it)`);
+    if (m.license !== 'CC BY 4.0') problems.push(`${at}: license must be "CC BY 4.0" so BC + AI can use it with credit`);
+    if (!MEDIA_PEOPLE.has(m.people)) {
+      problems.push(`${at}: people must be "none" or "real-photo-untouched" (never AI-generated or AI-redrawn real faces)`);
+    }
+    if (m.kind === 'audio' || m.kind === 'video') {
+      if (!MEDIA_VOICE.has(m.voice)) problems.push(`${at}: voice must be "none", "stock" or "own" (no cloned voices)`);
+    }
+
+    if (!isText(m.file)) {
+      problems.push(`${at}: file is missing`);
+    } else if (HTTPS.test(m.file)) {
+      // hosted file: fine, a reviewer opens it
+    } else if (m.file.includes('/') || m.file.includes('..')) {
+      problems.push(`${at}: file must be a plain file name in this folder or an https link`);
+    } else if (!localFiles.has(m.file)) {
+      problems.push(`${at}: file ${m.file} is not in the submission folder`);
+    } else if (localFiles.get(m.file) > MEDIA_MAX_BYTES) {
+      problems.push(`${at}: ${m.file} is over 10 MB. Host it (Drive, Dropbox, YouTube unlisted) and link it instead`);
+    }
+    if (seenFiles.has(m.file)) problems.push(`${at}: same file listed twice`);
+    seenFiles.add(m.file);
+
+    if (spec.sizes && m.kind !== 'audio' && !spec.sizes.includes(m.size)) {
+      problems.push(`${at}: size must be one of ${spec.sizes.join(', ')} (width x height, like 1080x1920)`);
+    }
+    if (spec.seconds && m.kind !== 'image') {
+      const [lo, hi] = spec.seconds;
+      if (typeof m.seconds !== 'number' || m.seconds < lo || m.seconds > hi) problems.push(`${at}: seconds must be a number from ${lo} to ${hi}`);
+    }
+    if (m.kind === 'image' && words(m.alt) < 8) problems.push(`${at}: alt needs a real description, 8 words or more`);
+    if (m.kind === 'audio' && !isText(m.transcript)) problems.push(`${at}: transcript is missing (write "instrumental" if there are no words)`);
+    if (m.kind === 'video' && !isText(m.captions)) problems.push(`${at}: captions is missing (a caption file name, or "no speech")`);
+
+    if (spec.sources === 'required') {
+      if (!Array.isArray(m.sources) || !m.sources.length || !m.sources.every((s) => HTTPS.test(s ?? ''))) {
+        problems.push(`${at}: sources must list the https link of every real image, poster or recording you started from`);
+      }
+    }
+    if (spec.keyField) {
+      const key = m[spec.keyField];
+      if (!spec.keys.includes(key)) problems.push(`${at}: ${spec.keyField} must be one of this task's list`);
+      if (seenKeys.has(key)) problems.push(`${at}: ${spec.keyField} ${key} appears twice`);
+      seenKeys.add(key);
+    }
+    for (const [f, v] of Object.entries(m)) {
+      if (typeof v === 'string' && EM_DASH.test(v)) problems.push(`${at}: ${f} uses an em dash (house style says no)`);
+    }
+  });
+  if (spec.keyField && spec.coverAll) {
+    for (const k of spec.keys) if (!seenKeys.has(k)) problems.push(`missing ${spec.keyField}: ${k}`);
+  }
+  return problems;
+}

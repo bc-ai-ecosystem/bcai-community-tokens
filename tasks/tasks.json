@@ -1182,6 +1182,329 @@
         "speaking for any community without a source",
         "generic filler: every item should be something a volunteer can actually do"
       ]
+    },
+    {
+      "tier": "standard",
+      "family": "creative",
+      "owner": "KK",
+      "eval": "media",
+      "id": "ART-01",
+      "priority": 1,
+      "tools": [
+        "image",
+        "design"
+      ],
+      "title": "Make 12 background plates for BC + AI event graphics",
+      "media": {
+        "minItems": 12,
+        "kinds": [
+          "image"
+        ],
+        "sizes": [
+          "1080x1350",
+          "1920x1080"
+        ]
+      },
+      "why": "Every meetup needs a poster, a Luma cover and social cards, and we make most of them the night before. A shelf of on-brand backgrounds with room for text saves hours every month.",
+      "done": [
+        "submissions/ART-01/media.json listing 12 images: 6 at 1080x1350 and 6 at 1920x1080",
+        "BC + AI look: deep navy and warm paper, lime only as a small accent. Check https://bc-ai.ca/press-kit",
+        "textures, landscapes, light, data-ish abstraction or BC places. Leave a clear area for a headline",
+        "no text, no logos and no people in the images. Alt text for each",
+        "npm run eval -- ART-01 passes"
+      ],
+      "notOk": [
+        "rainbow gradients, glowing brains, robot hands and other AI clichés",
+        "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
+        "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
+    },
+    {
+      "tier": "standard",
+      "family": "creative",
+      "owner": "KK",
+      "eval": "media",
+      "id": "ART-02",
+      "priority": 1,
+      "tools": [
+        "video"
+      ],
+      "title": "Turn three past Vancouver AI posters into 15-second vertical promo clips",
+      "media": {
+        "minItems": 3,
+        "kinds": [
+          "video"
+        ],
+        "sizes": [
+          "1080x1920"
+        ],
+        "seconds": [
+          10,
+          20
+        ],
+        "sources": "required"
+      },
+      "why": "Still posters get scrolled past. Short motion versions of artwork we already have give us reels and stories for every meetup without starting from scratch.",
+      "done": [
+        "submissions/ART-02/media.json listing 3 vertical clips, 10 to 20 seconds each, 1080x1920",
+        "each clip starts from a real Vancouver AI meetup poster on https://bc-ai.ca/communities/vancouver-ai, linked in sources",
+        "motion, parallax, light and particles are welcome. Event name, date and place stay readable and correct",
+        "ends on a plain card: \"vancouver ai · bc-ai.ca\"",
+        "npm run eval -- ART-02 passes"
+      ],
+      "notOk": [
+        "changing dates, venues or speaker names on the poster",
+        "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
+        "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
+    },
+    {
+      "tier": "standard",
+      "family": "creative",
+      "owner": "KK",
+      "eval": "media",
+      "id": "ART-03",
+      "priority": 2,
+      "tools": [
+        "music"
+      ],
+      "title": "Compose intro and outro stings for the BC + AI podcast and videos",
+      "media": {
+        "minItems": 5,
+        "kinds": [
+          "audio"
+        ],
+        "seconds": [
+          3,
+          90
+        ]
+      },
+      "why": "Our podcast and talk recordings start cold. A small family of sounds that belong together makes the archive feel like one thing. https://bc-ai.ca/podcast",
+      "done": [
+        "submissions/ART-03/media.json listing 5 audio files: 2 intros (5 to 10 seconds), 2 outros (5 to 15 seconds) and 1 bed (30 to 90 seconds) that loops",
+        "all five sound like one family: West Coast, warm, a bit curious, not corporate",
+        "the tool you used lets you license the output for a nonprofit to use. Say which plan in notes.md",
+        "npm run eval -- ART-03 passes"
+      ],
+      "notOk": [
+        "sounding like a specific famous theme or artist",
+        "stock \"tech startup\" synth swells",
+        "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
+        "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
+    },
+    {
+      "tier": "standard",
+      "family": "creative",
+      "owner": "KK",
+      "eval": "media",
+      "id": "ART-04",
+      "priority": 2,
+      "tools": [
+        "voice"
+      ],
+      "title": "Voice a 60 to 90 second audio explainer for Community Tokens",
+      "media": {
+        "minItems": 1,
+        "kinds": [
+          "audio"
+        ],
+        "seconds": [
+          60,
+          90
+        ]
+      },
+      "why": "Some people would rather listen than read a README. A short, friendly audio version helps us share the board at meetups and on social.",
+      "done": [
+        "submissions/ART-04/media.json listing one audio file, 60 to 90 seconds",
+        "the script comes from this repo's README and says only what it says. Put the full script in transcript",
+        "a stock voice from the tool, or your own voice. Light music under it is fine",
+        "npm run eval -- ART-04 passes"
+      ],
+      "notOk": [
+        "promising prizes, money or badges that the README does not promise",
+        "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
+        "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
+    },
+    {
+      "tier": "standard",
+      "family": "creative",
+      "owner": "KK",
+      "eval": "media",
+      "id": "ART-05",
+      "priority": 2,
+      "tools": [
+        "video",
+        "music"
+      ],
+      "title": "Make three short bumpers for BC + AI Film Club screenings",
+      "media": {
+        "minItems": 3,
+        "kinds": [
+          "video"
+        ],
+        "sizes": [
+          "1920x1080"
+        ],
+        "seconds": [
+          5,
+          12
+        ]
+      },
+      "why": "Film Club screens short films and AI-made work for a live crowd. Bumpers before, between and after the films make the night feel produced. https://bc-ai.ca/communities/film-club",
+      "done": [
+        "submissions/ART-05/media.json listing 3 clips, 5 to 12 seconds each, 1920x1080: \"welcome\", \"phones down, film up\" and \"thanks for coming\"",
+        "one visual family across all three, readable on a big screen in a dark room",
+        "ends with \"bc + ai film club\". Sound optional",
+        "npm run eval -- ART-05 passes"
+      ],
+      "notOk": [
+        "clips from other people's films or trailers",
+        "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
+        "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
+    },
+    {
+      "tier": "standard",
+      "family": "creative",
+      "owner": "KK",
+      "eval": "media",
+      "id": "ART-06",
+      "priority": 3,
+      "tools": [
+        "image"
+      ],
+      "title": "Illustrate the 20 Start Here terms in the Living Lexicon",
+      "terms": [
+        "Artificial intelligence",
+        "AI system",
+        "Algorithm",
+        "Model",
+        "Data",
+        "Training",
+        "Inference",
+        "Prediction",
+        "Automation",
+        "Machine learning",
+        "Deep learning",
+        "Neural network",
+        "Supervised learning",
+        "Unsupervised learning",
+        "Reinforcement learning",
+        "Classification",
+        "Regression",
+        "Computer vision",
+        "Natural language processing",
+        "AI product"
+      ],
+      "media": {
+        "minItems": 20,
+        "kinds": [
+          "image"
+        ],
+        "sizes": [
+          "1200x1200"
+        ],
+        "keyField": "term",
+        "keys": [
+          "Artificial intelligence",
+          "AI system",
+          "Algorithm",
+          "Model",
+          "Data",
+          "Training",
+          "Inference",
+          "Prediction",
+          "Automation",
+          "Machine learning",
+          "Deep learning",
+          "Neural network",
+          "Supervised learning",
+          "Unsupervised learning",
+          "Reinforcement learning",
+          "Classification",
+          "Regression",
+          "Computer vision",
+          "Natural language processing",
+          "AI product"
+        ],
+        "coverAll": true
+      },
+      "why": "The Living Lexicon explains AI terms in plain language. One quiet illustration per term makes the page friendlier and easier to scan.",
+      "done": [
+        "submissions/ART-06/media.json listing 20 square images (1200x1200), one per term, with a term field naming it",
+        "one consistent style across all 20: editorial, simple, BC + AI navy and paper with a little lime",
+        "each image is about the idea, not a literal robot. Alt text says what is shown",
+        "npm run eval -- ART-06 passes"
+      ],
+      "notOk": [
+        "text or letters in the images",
+        "glowing brains and robot hands",
+        "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
+        "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
+    },
+    {
+      "tier": "local-lab",
+      "family": "creative",
+      "owner": "KK",
+      "eval": "media",
+      "id": "ART-07",
+      "priority": 3,
+      "tools": [
+        "design"
+      ],
+      "title": "Design YouTube thumbnails for 10 BC + AI talks from real frames",
+      "videos": [
+        "V8oyXqBAuuc",
+        "QpFCGBJ5Jbs",
+        "mVVmf0_zfEc",
+        "dE8HdDaVvAM",
+        "kXsheUv7YC4",
+        "kcrL9HMupbE",
+        "GLKfNwB8mzE",
+        "Mk9hPwR3wCs",
+        "gzhzap5c_HQ",
+        "orK6Nnc5oEU"
+      ],
+      "media": {
+        "minItems": 10,
+        "kinds": [
+          "image"
+        ],
+        "sizes": [
+          "1280x720"
+        ],
+        "sources": "required",
+        "keyField": "videoId",
+        "keys": [
+          "V8oyXqBAuuc",
+          "QpFCGBJ5Jbs",
+          "mVVmf0_zfEc",
+          "dE8HdDaVvAM",
+          "kXsheUv7YC4",
+          "kcrL9HMupbE",
+          "GLKfNwB8mzE",
+          "Mk9hPwR3wCs",
+          "gzhzap5c_HQ",
+          "orK6Nnc5oEU"
+        ],
+        "coverAll": true
+      },
+      "why": "Many of our talk videos show YouTube's random frame as a thumbnail. A clear title and a real frame of the speaker get more people to watch.",
+      "done": [
+        "submissions/ART-07/media.json listing 10 thumbnails (1280x720) with videoId and the video link in sources",
+        "built on a real frame from that video. People stay exactly as filmed (people: real-photo-untouched)",
+        "a short readable title (under 6 words) and the BC + AI look",
+        "npm run eval -- ART-07 passes"
+      ],
+      "notOk": [
+        "clickbait faces, arrows or red circles",
+        "a title that claims more than the talk says",
+        "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
+        "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
     }
   ]
 }

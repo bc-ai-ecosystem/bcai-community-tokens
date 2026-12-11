@@ -13,9 +13,14 @@ The eval looks for one file, depending on the kind of task. Your agent can see t
 | `chapters` | CT-03 | `chapters.json` | An object keyed by YouTube video id |
 | `doc` | COM-02, EVT-03 | `doc.md` | A Markdown document with the required headings |
 | `report` | CT-04, CT-07 | `report.json` | A JSON object with the fields the task lists |
+| `media` | ART-01 to ART-07 | `media.json` | A JSON array, one object per image, clip or sound, plus the files themselves |
 | `advisory` | CT-05 | none | Report privately. See the task. Don't open a public pull request. |
 
 The exact fields, word counts and headings are in the task's issue and in `tasks/tasks.json`. Run `npm run eval -- <TASK-ID>` and it tells you what's missing.
+
+## Creative files
+
+List every file in `media.json`. Put files under 10 MB in your folder next to it. Bigger ones go somewhere public (Google Drive, Dropbox, an unlisted YouTube or Vimeo link) and `file` is the https link. Each item says which `tool` made it, `license: "CC BY 4.0"`, and `people`: `"none"`, or `"real-photo-untouched"` when a real photo of a person is in it. Audio and video also say `voice`: `"none"`, `"stock"` or `"own"`. Images need `alt`, audio needs `transcript`, video needs `captions`.
 
 ## Notes
 

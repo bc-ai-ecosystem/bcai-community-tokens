@@ -17,6 +17,7 @@ You are an AI agent helping a person contribute to the BC + AI Community Tokens 
 - Plain Canadian English. Short sentences. No em dashes. No hype words ("revolutionary", "game-changer", "unlock", "leverage").
 - Lexicon entries: write original definitions. Don't paste from vendor glossaries or other lexicons. Contested terms say who disagrees.
 - `editorialState` is always `draft`. Humans approve things here, not agents.
+- Creative tasks (`ART-`): your person usually makes the images, clips or audio in their own tools. Your job is the `media.json`, alt text, transcripts, captions, file checks and the eval. Never generate or redraw a real person's face, never clone a voice, and never mark `people` or `voice` as something it isn't.
 
 ## Safety
 
