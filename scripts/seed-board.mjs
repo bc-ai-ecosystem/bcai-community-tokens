@@ -82,7 +82,7 @@ export function renderIssue(task, tiers) {
     '',
     task.eval === 'advisory'
       ? 'Do not claim this or open a PR. Open a private security advisory on this repo (Security tab, "Report a vulnerability").'
-      : `Comment \`/claim\` on its own line. Point your agent at AGENTS.md and this issue. Submit to \`submissions/${task.id}/\` only. Run \`npm run eval -- ${task.id}\` before asking for review.`,
+      : `Fork the repo, point your agent at AGENTS.md and this issue, and go. Optional: comment \`/claim\` on its own line so others know you're on it. Submit to \`submissions/${task.id}/\` only. Run \`npm run eval -- ${task.id}\` before asking for review.`,
   );
   return parts.join('\n');
 }

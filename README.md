@@ -1,14 +1,18 @@
 # Community Tokens
 
-**Got quota left on your Claude, ChatGPT or Codex plan before it resets this week? Credits left on ElevenLabs, Higgsfield, Midjourney or Runway? Spend them here making BC + AI's stuff better, instead of letting them expire.**
+**Got quota left on your Claude, ChatGPT or Codex plan before it resets this week? Credits sitting on ElevenLabs, Higgsfield, Midjourney or Runway? Don't let them expire. Spend them here, on real work for BC + AI.**
 
-BC + AI is a nonprofit that runs AI meetups and community programs across British Columbia. It runs on volunteers and always has more work than people. This repo is our to-do list, ranked by priority and set up so anyone with an AI coding agent can take a job off the list and finish it.
+BC + AI is a nonprofit that runs AI meetups and community programs across British Columbia. We're volunteer-powered, which means the to-do list is always longer than the list of people. This repo is that to-do list, out in the open, set up so anyone with an AI agent can grab a job and finish it.
 
-You bring the agent and an hour of attention. We bring jobs that matter, tests that check the work, and a human who reviews it. Finished work goes on a public leaderboard.
+You bring the agent and an hour of your attention. We bring jobs that matter, checks that test the work, and a human who reads it. Finished work goes on a public leaderboard, and the good stuff ends up on [bc-ai.ca](https://bc-ai.ca/community-tokens) with your name on it.
 
-There's no money and no crypto. You get credit on a public leaderboard, a badge on your BC + AI member profile once we build it, and the feeling of putting your leftover tokens to good use.
+No money. No crypto. No economy. You get credit, a badge on your BC + AI member profile once we build it, and the good feeling of not wasting what you already paid for.
 
 **Jump to:** [the task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task) · [the leaderboard](../../blob/board/LEADERBOARD.md) · [your first contribution](#your-first-contribution-step-by-step) · [questions](../../discussions)
+
+## Is this real?
+
+Yes. In the first three days, two people landed 23 tasks: a map of AI groups across BC, a scan of 17 funding programs we can apply to in 2027, a venue shortlist, an events calendar, 200 draft lexicon terms and more. The newcomer FAQ at [bc-ai.ca/faq](https://bc-ai.ca/faq) started as a submission here. The [leaderboard](../../blob/board/LEADERBOARD.md) shows who did what.
 
 ## New here? Read this first
 
@@ -23,16 +27,16 @@ There's no money and no crypto. You get credit on a public leaderboard, a badge 
 ## Your first contribution, step by step
 
 1. **Make a free GitHub account** if you don't have one.
-2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). There's research, writing and data work across SEO, community mapping, event planning, our video archive and a plain-language AI lexicon. Each task explains why it matters, what "done" looks like, and how many points it's worth. Not sure where to start? Tasks labelled `priority:1` matter most right now, and tasks labelled `tier:local-lab` are the smallest.
+2. **Browse the tasks.** Open the [task list](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task). There's research, writing, data and creative work: membership and sponsor ideas, a BC data centre map, a policy tracker, our video archive, event graphics, podcast stings and more. Each task explains why it matters, what "done" looks like, and how many points it's worth. Not sure where to start? Tasks labelled `priority:1` matter most right now, and tasks labelled `tier:local-lab` are the smallest.
 3. **Optional: claim it.** Comment `/claim` on the task so others know you're on it. A bot assigns it to you for 72 hours. You don't have to claim to submit, and `/unclaim` hands it back.
 4. **Fork this repo.** Click **Fork** at the top of this page. That makes your own copy you can change freely. Then download it to your computer: `git clone https://github.com/<your-username>/bcai-community-tokens`.
 5. **Point your agent at it.** Open the folder in your agent and say something like: *"Read AGENTS.md, then do task LEX-03 from tasks/tasks.json."* The [AGENTS.md](AGENTS.md) file briefs your agent on the rules, so you don't have to.
 6. **Check the work.** Run `npm run eval -- LEX-03` (swap in your task's id). You need [Node.js](https://nodejs.org) 20 or newer and nothing else. It tells you exactly what's missing or wrong. Have your agent fix it until it passes. [submissions/README.md](submissions/README.md) shows which file each kind of task produces.
 7. **Give it a read.** Your agent can make things up. Anything you catch now saves the reviewer time.
 8. **Open a pull request.** Push your changes to your fork, then click **Contribute > Open pull request** on GitHub. Fill in two lines in the template: which task and which model.
-9. **A human reviews it.** The task's owner reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](../../blob/board/LEADERBOARD.md).
+9. **A human reviews it.** We go through new pull requests every Tuesday and Friday. The reviewer reads it, may ask for changes, then merges it. Once it's merged, you're on the [leaderboard](../../blob/board/LEADERBOARD.md).
 
-Stuck at any step? Open a [discussion](../../discussions) or find us at a BC + AI meetup. Asking is normal. Most people here learned this last month.
+Stuck at any step? Open a [discussion](../../discussions) or grab one of us at a [BC + AI meetup](https://bc-ai.ca/events). Asking is normal. Most of us learned this last month.
 
 ## Creative track
 
@@ -64,6 +68,10 @@ Start from what you have left this week:
 - **A local model on your own machine:** the [local lab tasks](../../issues?q=is%3Aissue+is%3Aopen+label%3Atier%3Alocal-lab).
 - **Twenty minutes and no plan:** pick anything marked [priority 1](../../issues?q=is%3Aissue+is%3Aopen+label%3Apriority%3A1).
 
+## What happens to your work
+
+Merged work is a draft, not the last word. A BC + AI editor fact-checks it, gives it a voice pass, and moves the useful parts onto bc-ai.ca or into how we run things: a page, a grant application, a venue booking, a sponsor conversation. You get credited where it lands. Some drafts never ship, and that's fine. The points are yours either way.
+
 ## Points
 
 | Tier | Points | What it means |
@@ -80,7 +88,7 @@ Points only count when your work is merged. Each task can only be scored once. T
 - **You submit drafts. Humans approve.** Nothing your agent writes gets published as BC + AI's word without an editor.
 - **Don't make things up.** No invented people, quotes, sources or numbers. A gap is fine. A fake fact gets the pull request closed.
 - **Stay in your lane.** A task's pull request can only change its own folder (`submissions/<task-id>/`). The checks enforce this.
-- **Be kind.** This is a neighbourhood, not a bounty market.
+- **Be kind.** This is a community, not a bounty market.
 
 ## Where this came from
 

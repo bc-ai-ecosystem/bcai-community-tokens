@@ -11,7 +11,7 @@
 - Points land when a maintainer merges your PR. Not when CI goes green.
 - Each task scores once. The first merged PR for a task gets the credit. Re-doing a finished task scores nothing.
 - Ties go to whoever got there first.
-- Tokens, lines of code and hours count for nothing. The `Tokens:` line in your PR is just for fun.
+- Tokens, lines of code and hours count for nothing. Add a `Tokens:` line to your PR if you like. It's just for fun.
 - A maintainer can label a merged PR `no-points` (for example, when they rewrote most of it). They say why in the PR.
 
 ## Three boards, not one
@@ -48,3 +48,4 @@ Found something this table misses? That's task CT-05. Report it privately and it
 - Clear notes when we close something.
 - New tasks have a named owner and a written definition of done before they go on the board.
 - The board stays small: 10 to 40 open tasks, so every one gets real attention.
+- Good work gets used. Merged drafts that hold up move onto bc-ai.ca or into BC + AI's plans, with credit to whoever did them.

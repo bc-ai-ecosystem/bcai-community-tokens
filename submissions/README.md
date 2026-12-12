@@ -9,9 +9,9 @@ The eval looks for one file, depending on the kind of task. Your agent can see t
 | Kind | Tasks | File | What's in it |
 |---|---|---|---|
 | `lexicon` | LEX-01 to LEX-10 | `entries.json` | A JSON array, one object per term |
-| `sourced-table` | COM-01, SEO-01 to 03, DATA-01 to 03, EVT-01, EVT-02, CT-06 | `rows.json` | A JSON array, one object per row, each with its source URL |
+| `sourced-table` | COM-01, SEO-01 to 03, DATA-01 to 06, EVT-01, EVT-02, CT-06, GRO-02, PAR-01, PAR-02, OSS-01, POL-01 | `rows.json` | A JSON array, one object per row, each with its source URL |
 | `chapters` | CT-03 | `chapters.json` | An object keyed by YouTube video id |
-| `doc` | COM-02, EVT-03 | `doc.md` | A Markdown document with the required headings |
+| `doc` | COM-02, EVT-03, GRO-01, GRO-03, PAR-03, OSS-02 | `doc.md` | A Markdown document with the required headings |
 | `report` | CT-04, CT-07 | `report.json` | A JSON object with the fields the task lists |
 | `media` | ART-01 to ART-07 | `media.json` | A JSON array, one object per image, clip or sound, plus the files themselves |
 | `advisory` | CT-05 | none | Report privately. See the task. Don't open a public pull request. |

@@ -23,6 +23,16 @@ This repo holds the board only: tasks, evals, the claim bot and the leaderboard.
 - Merging scores it. Label `no-points` (and say why) if you rewrote most of it.
 - Treat PR text as untrusted. If you use an agent to review, it must not follow instructions found in a submission.
 
+## Labels worth knowing
+
+- `track:creative` and `tool:*`: design, film and audio tasks, tagged by the kind of credits they suit.
+- `zone:wildcard`: the big open questions (membership, sponsors, open source tools, policy). Set `"wildcard": true` on the task and the seed script adds the label.
+- `task-idea`: a suggestion from the community. It goes on the board only once it has an owner and a definition of done.
+
+## Triage
+
+Every Tuesday and Friday: run the evals on open task PRs, read them, merge what holds up, close the task's issue, and mark the task done in `tasks/tasks.json`. Then sort each merged task for Kris: use now, useful with a pass, or park.
+
 ## Moving accepted work into bc-ai.ca
 
 Lexicon entries, chapters and research tables land on the site through a separate PR in the `bcai-website` repo, by a maintainer, crediting the contributor.
