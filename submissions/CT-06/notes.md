@@ -25,10 +25,9 @@ Each row has an extra `status` field so the "open or recurring" rule is easy to 
 
 ## Worth a manual check
 
-These sites refused automated fetches, so nothing from them is in the table:
+These sites block automated visitors (a Cloudflare bot check, also in a real browser), so nothing from them is in the table:
 
 - CIRA Net Good Grants (cira.ca/en/grants). Likely a strong fit if a 2027 intake is posted.
-- Vancity community grants.
 - City of Vancouver grants. Vancouver is BC + AI's home city, so this is the biggest gap.
 - City of Kelowna grants (no BC + AI chapter there yet).
 
@@ -45,6 +44,8 @@ Closed with no next intake posted: Canada Summer Jobs (2027 intake closed 2026-1
 
 Closed or not verifiable on recheck:
 
+- Vancity Community Branch Grants (https://www.vancity.com/about/impact/grants/branch): "now closed for 2026", no 2027 intake posted. Requests up to $10,000; not-for-profits are eligible. Worth watching for a 2027 round.
+- Vancity Systems Transformation Grants: "Proposals are by invitation only." Contact communitypartnerships@vancity.com if the work aligns.
 - Comox Valley Community Foundation Community Enrichment Grants: the 2026 window closed September 25, 2026 and no next intake is posted. It also needs a registered charity partner.
 - FortisBC Community Investment Program: the page body could not be read word for word and the request form returned an error, so amounts and eligibility are unconfirmed.
 
