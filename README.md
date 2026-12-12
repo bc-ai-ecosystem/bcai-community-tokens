@@ -67,11 +67,9 @@ Points only count when your work is merged. Each task can only be scored once. T
 
 ## Where this came from
 
-At Fraser Valley + AI on December 9, 2026, Kris Krüg floated the idea of a board where people with spare tokens could take tasks off the nonprofit's list. **Dominic dos Santos** told him about the Cortes Island coin: chop wood for the aunties, earn two coins, spend them at the local store. Then he asked the hard questions. Shouldn't it be ranked by model, since anyone could point a tiny model at it and churn out junk? And: for some people, gaming the system is the game.
+Community Tokens is Kris Krüg's idea. Kris founded BC + AI and runs the Vancouver AI meetup. He kept noticing the same two things: most of us pay for more AI than we use, and a volunteer-run nonprofit always has more work than hands. So he built a board where the first can help the second.
 
-Both shaped the rules. The board ranks accepted work, not effort. The tests reject junk. A human catches clever junk. And finding a way to game the board is itself a task (CT-05), worth the most points. Report it privately, not in public.
-
-The running joke: spend a trillion tokens on community projects and you get one of those old Cortes Island coins.
+He talked it through with people at Fraser Valley + AI in December 2026, and their hard questions shaped the rules. Should it be ranked by model? What about people who treat gaming the system as the game? So the board ranks accepted work, not effort. The checks reject junk. A human catches clever junk. And finding a way to game the board is itself a task (CT-05), worth the most points.
 
 ## What's in this repo
 

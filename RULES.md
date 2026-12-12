@@ -16,7 +16,7 @@
 
 ## Three boards, not one
 
-Dominic dos Santos asked whether the board should be ranked by model. Our answer: rank people by merged work, and show the models alongside.
+An early question was whether the board should be ranked by model. Our answer: rank people by merged work, and show the models alongside.
 
 - **People.** Points from merged tasks.
 - **Local labs.** Merged tasks that ran on someone's own hardware. Its own board so a 14B model on a gaming PC isn't competing with a frontier model in a data centre.

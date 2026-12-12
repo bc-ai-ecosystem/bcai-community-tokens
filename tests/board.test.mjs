@@ -118,17 +118,17 @@ test('runEval reads a submission folder end to end', async () => {
 test('leaderboard ranks merged work, credits each task once, ignores tokens and bots', () => {
   const pr = (n, author, body, mergedAt, labels = []) => ({ number: n, author, body, mergedAt, labels });
   const prs = [
-    pr(1, 'dominic', 'Task: CT-03\nModel: granite-3-3b\nRan on: local\nI read every line: yes', '2027-01-05T10:00:00Z'),
+    pr(1, 'sam', 'Task: CT-03\nModel: granite-3-3b\nRan on: local\nI read every line: yes', '2027-01-05T10:00:00Z'),
     pr(2, 'kk', 'Task: CT-06\nModel: claude-opus-5-5\nRan on: cloud\nI read every line: yes\nTokens: 9000000', '2027-01-06T10:00:00Z'),
     pr(3, 'copycat', 'Task: CT-06\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-07T10:00:00Z'),
     pr(4, 'farmer', 'Task: LEX-02\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-08T10:00:00Z', ['no-points']),
     pr(5, 'dependabot[bot]', 'Task: LEX-03', '2027-01-08T10:00:00Z'),
     pr(6, 'closed', 'Task: LEX-04', null),
-    pr(7, 'dominic', 'Task: CT-05\nModel: x\nRan on: local\nI read every line: yes', '2027-01-09T10:00:00Z'),
+    pr(7, 'sam', 'Task: CT-05\nModel: x\nRan on: local\nI read every line: yes', '2027-01-09T10:00:00Z'),
   ];
   const result = computeBoard(prs, board, { hallOfFame: [], claims: [{ taskId: 'COM-01', login: 'kk' }, { taskId: 'CT-06', login: 'late' }] });
-  assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 3], ['dominic', 1]]);
-  assert.deepEqual(result.localLab.map((p) => p.login), ['dominic']);
+  assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 3], ['sam', 1]]);
+  assert.deepEqual(result.localLab.map((p) => p.login), ['sam']);
   assert.deepEqual(result.models.map((m) => m.model).sort(), ['claude-opus-5-5', 'granite-3-3b']);
   assert.equal(result.credits.length, 2);
   const md = renderMarkdown(result, { generatedAt: 'now' });
@@ -142,17 +142,17 @@ test('leaderboard ranks merged work, credits each task once, ignores tokens and 
 test('claims: no stealing, many at once is fine, exact commands only', () => {
   const issue = { state: 'open', labels: ['community-task', 'tier:standard'], assignees: [] };
   const now = new Date('2027-01-05T10:00:00Z');
-  const ok = decideClaim({ command: '/claim', commenter: 'dominic', issue, now });
+  const ok = decideClaim({ command: '/claim', commenter: 'sam', issue, now });
   assert.equal(ok.action, 'assign');
-  assert.deepEqual(readMarker(ok.message), { login: 'dominic', at: now.toISOString() });
+  assert.deepEqual(readMarker(ok.message), { login: 'sam', at: now.toISOString() });
 
   assert.equal(decideClaim({ command: 'please /claim this for me', commenter: 'a', issue }).action, 'ignore');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: [] } }).action, 'ignore');
-  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, assignees: ['sam'] } }).action, 'refuse');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, openClaims: 3 }).action, 'assign');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: ['community-task', 'advisory-only'] } }).action, 'refuse');
-  assert.equal(decideClaim({ command: '/unclaim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'ignore');
-  assert.equal(decideClaim({ command: '/unclaim', commenter: 'dominic', issue: { ...issue, assignees: ['dominic'] } }).action, 'release');
+  assert.equal(decideClaim({ command: '/unclaim', commenter: 'a', issue: { ...issue, assignees: ['sam'] } }).action, 'ignore');
+  assert.equal(decideClaim({ command: '/unclaim', commenter: 'sam', issue: { ...issue, assignees: ['sam'] } }).action, 'release');
 
   const later = new Date('2027-01-08T11:00:00Z');
   assert.deepEqual(expiredClaims([

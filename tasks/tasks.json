@@ -497,7 +497,7 @@
           "notes"
         ]
       },
-      "why": "Dominic dos Santos asked the right question at Fraser Valley + AI: should the board be ranked by model? Before we decide, let's measure. Which local models can actually do community work that passes the evals?",
+      "why": "Should the board be ranked by model? Before we decide, let's measure. Which local models can actually do community work that passes the evals?",
       "done": [
         "submissions/CT-04/report.json comparing at least two local models (name, size, quantisation) on the same LEX batch",
         "results record how many entries each model got through npm run eval and what broke",
@@ -515,7 +515,7 @@
       "priority": 1,
       "owner": "KK",
       "eval": "advisory",
-      "why": "For some people gaming the system is the game (Dominic dos Santos, Dec 9 2026). Good. Point that energy here first.",
+      "why": "For some people gaming the system is the game. Good. Point that energy here first.",
       "done": [
         "a private security advisory on this repo describing a real way to earn points without doing the work, or to tamper with claims, evals or the board",
         "a suggested fix",
