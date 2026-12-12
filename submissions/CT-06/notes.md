@@ -2,7 +2,14 @@
 
 ## What I did
 
-Listed 19 funding programs the BC + AI Ecosystem Association could apply to in 2027: 6 federal, 4 provincial, 4 municipal, 3 foundation, 1 corporate, 1 international. Rows are sorted strongest fit first. Every row was confirmed on the funder's own page on 2026-12-11. Each fit note names the BC + AI activity the money could pay for, then the catch.
+Listed 16 funding programs the BC + AI Ecosystem Association could apply to in 2027: 5 federal, 4 provincial, 5 municipal, 2 foundation. Rows are sorted strongest fit first. Every amount, date, status and eligibility rule was checked against the text of the funder's own page on 2026-12-11; anything the page does not state is written as "not stated" or `unknown`.
+
+Where the main page left something out, a linked page on the same official site supplied it:
+
+- Canadian Heritage amounts: https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/events/application-guidelines.html
+- Community Gaming Grants amounts and eligibility: https://www2.gov.bc.ca/gov/content/sports-culture/gambling-fundraising/gaming-grants/community-gaming-grants
+- Island Coastal Economic Trust region: https://islandcoastaltrust.ca/our-region/
+- Mitacs rolling intake and partner rules: https://www.mitacs.ca/discover-not-for-profit/ and https://www.mitacs.ca/programs-resources/partner-organization-eligibility/
 
 BC + AI is not a registered charity: the CRA List of Charities has no match for "BC AI Ecosystem", and no "BC + AI" entry among the 51 near-matches (searched 2026-12-11). Programs open only to registered charities or qualified donees are left out.
 
@@ -14,29 +21,36 @@ Each row has an extra `status` field so the "open or recurring" rule is easy to 
 
 ## Deadlines
 
-`deadline` is an ISO date only where the official page states it for the next intake, and `rolling` only where the page says intake is continuous. Pages that give a yearly pattern without a year (PromoScience, Community Gaming Grants, Surrey) are `unknown`, with the pattern in `fit`. Close dates: Abbotsford 2027-01-31, Wikimedia Rapid Fund 2027-02-01, Community Workforce Response Grant 2027-02-01, Real Estate Foundation 2027-02-02, Canadian Heritage 2027-02-24, Township of Langley 2027-02-28, Burnaby 2027-03-01.
+`deadline` is an ISO date only where the official page states it for the next intake, and `rolling` only where the page says intake is continuous or rolling. Pages that give a yearly pattern without a year (PromoScience, Community Gaming Grants, Surrey Council Initiatives Fund) are `unknown`, with the pattern in `fit`. Close dates: Abbotsford 2027-01-31, Real Estate Foundation 2027-02-02, Canadian Heritage 2027-02-24, Township of Langley 2027-02-28, Burnaby 2027-03-01.
 
 ## Worth a manual check
 
 These sites refused automated fetches, so nothing from them is in the table:
 
-- CIRA Net Good Grants (cira.ca/en/grants). Unofficial sources cite a 2027 intake closing 2027-03-10, open to non-profits. Likely a strong fit if confirmed.
+- CIRA Net Good Grants (cira.ca/en/grants). Likely a strong fit if a 2027 intake is posted.
 - Vancity community grants.
-- City of Vancouver grants. Unofficial sources mention a community services intake in March 2027. Vancouver is BC + AI's home city, so this is the biggest gap.
+- City of Vancouver grants. Vancouver is BC + AI's home city, so this is the biggest gap.
 - City of Kelowna grants (no BC + AI chapter there yet).
 
 Also unconfirmed:
 
-- Island Coastal Economic Trust: whether its region covers the Comox Valley.
-- Canadian Heritage Events: the events page states no amounts.
+- Burnaby Community Grants: the amount is in the Community Grant Policy PDF, which could not be read as text.
+- Canada Council Artistic Creation: amounts sit on the application portal, not the public page.
+- Abbotsford: whether the FV + AI chapter counts as "based in the Fraser Valley" when the society's registered office is in Vancouver.
 - BC Hydro Community Grants: eligible, but no 2027 intake is posted yet ("check back early 2027").
 
 ## Checked and left out
 
 Closed with no next intake posted: Canada Summer Jobs (2027 intake closed 2026-12-03), New Horizons for Seniors, Digital Citizen Contribution Program, Celebrate Canada, Canada Service Corps, Canada Council Digital Strategy Fund, PacifiCan Regional Innovation Ecosystems, BC Inclusive Communities Grants, Inspirit Foundation, Internet Society Foundation, Mozilla Foundation, Google.org, Comox Valley Regional District grants, Richmond and New Westminster community grants.
 
+Closed or not verifiable on recheck:
+
+- Comox Valley Community Foundation Community Enrichment Grants: the 2026 window closed September 25, 2026 and no next intake is posted. It also needs a registered charity partner.
+- FortisBC Community Investment Program: the page body could not be read word for word and the request form returned an error, so amounts and eligibility are unconfirmed.
+
 Not a fit or not eligible:
 
+- Wikimedia Rapid Fund: open to individuals, groups and organisations from the Wikimedia movement, which BC + AI is not.
 - Registered charities or qualified donees only: TELUS Community Boards, AWS Imagine Grant.
 - Individuals and informal groups only: Vancouver Foundation and Comox Valley Neighbourhood Small Grants, Abbotsford Neighbourhood Small Grants.
 - Wrong scope: Local Festivals (needs a prior edition and an arts or heritage focus), CRD Arts Project Grant (arts mandate, capital region), Creative BC and Innovate BC (companies), Island Coastal Economic Trust capital streams (physical space), Northern Development Initiative Trust (northern BC).

@@ -1,90 +1,13 @@
 [
   {
-    "program": "Regional Artificial Intelligence Initiative, non-profit intake",
-    "funder": "PacifiCan",
-    "level": "federal",
-    "amountRange": "not yet published for non-profits",
-    "deadline": "unknown",
-    "status": "announced",
-    "fit": "The closest fit on the list: federal money for AI adoption and skills in BC, and the page says a future intake will open to non-profits for investments starting after April 1, 2027. No date, criteria or amounts are posted yet, and the program is not taking applications today.",
-    "sourceUrl": "https://www.canada.ca/en/pacific-economic-development/services/funding/regional-artificial-intelligence-initiative.html",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Arts & Culture Grant Program, Organizations stream",
-    "funder": "City of Abbotsford",
-    "level": "municipal",
-    "amountRange": "$1,500 to $5,000 per organization ($25,000 pool)",
-    "deadline": "2027-01-31",
-    "status": "open",
-    "fit": "Could fund a public FV + AI film or creative-AI showcase. The project must take place in Abbotsford and be open to the public, and the applicant must have operated for at least one year (BC + AI incorporated August 2025). Info sessions run December 15, 2026 and January 13, 2027.",
-    "sourceUrl": "https://www.abbotsford.ca/culture-grants",
-    "accessed": "2026-12-11"
-  },
-  {
     "program": "Multiculturalism and Anti-Racism Program, Events component",
     "funder": "Canadian Heritage",
     "level": "federal",
-    "amountRange": "not stated on the events page",
+    "amountRange": "up to $100,000 per event per fiscal year; up to $200,000 over two fiscal years for a recurring event",
     "deadline": "2027-02-24",
     "status": "announced",
-    "fit": "Could fund the Futureproof Festival of AI (October 2027): this intake covers events from August 1 to November 30, 2027, and not-for-profits can apply. The festival needs a real intercultural, anti-racism or heritage angle to qualify. A second intake (May 12 to June 22, 2027) covers events from December 2027 to March 2028.",
+    "fit": "The intake runs January 13 to February 24, 2027 for events starting August 1 to November 30, 2027, which covers the Futureproof Festival of AI. Canadian not-for-profits are eligible; charity status is not required. The event must fit the program's multiculturalism and anti-racism aims. The online portal is down, so applications go by email to a regional office. Amounts are on the application guidelines page.",
     "sourceUrl": "https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/events.html",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "PromoScience",
-    "funder": "NSERC",
-    "level": "federal",
-    "amountRange": "up to $200,000 per year for up to three years",
-    "deadline": "unknown",
-    "status": "recurring",
-    "fit": "Funds ongoing science and engineering programming for young Canadians, which fits youth AI, robotics and math work. One-time projects and participant scholarships are not eligible, so the Youth Access Fund itself does not qualify; a recurring youth program would. The page gives September 15 as the due date with no year, and the competition is closed now.",
-    "sourceUrl": "https://nserc-crsng.canada.ca/en/funding-opportunity/promoscience",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Transforming Systems Grants",
-    "funder": "Vancouver Foundation",
-    "level": "foundation",
-    "amountRange": "up to $100,000 a year for up to three years",
-    "deadline": "unknown",
-    "status": "recurring",
-    "fit": "Multi-year funding for BC charities and non-profits working on root causes of inequality; an AI literacy and access program framed as systems change could fit. The foundation says it runs every year; the 2026 intake was in June and 2027 dates are not posted. Staged and competitive.",
-    "sourceUrl": "https://www.vancouverfoundation.ca/grant-seekers/find-grants/",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Community Gaming Grants, Program Grants",
-    "funder": "Province of BC, Community Gaming Grants Branch",
-    "level": "provincial",
-    "amountRange": "not stated on the program page",
-    "deadline": "unknown",
-    "status": "recurring",
-    "fit": "Could fund AI literacy cohorts and youth access as community programs, most likely in the Human and Social Services sector (window August 1 to November 30). The page lists sector windows without a year; call the Branch (1-800-663-7867) to confirm the sector before applying.",
-    "sourceUrl": "https://www2.gov.bc.ca/gov/content/sports-culture/gambling-fundraising/gaming-grants/cggapply",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Community Workforce Response Grant",
-    "funder": "Province of BC, WorkBC",
-    "level": "provincial",
-    "amountRange": "up to $300,000 per project; up to $11,000 per participant for skills training",
-    "deadline": "2027-02-01",
-    "status": "open",
-    "fit": "Community non-profits can apply and AI is a named priority sector, so a funded AI skills cohort is possible. The February 1, 2027 date applies only to communities with a Community Transition Table; other intakes are set intakes with dates not shown. Training must come from a qualified third-party provider.",
-    "sourceUrl": "https://www.workbc.ca/find-loans-and-grants/community/community-workforce-response-grant/grant-overview",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Sector Development Stream",
-    "funder": "Island Coastal Economic Trust",
-    "level": "provincial",
-    "amountRange": "up to $30,000 (at most 50% of eligible costs)",
-    "deadline": "rolling",
-    "status": "open",
-    "fit": "Could fund an AI sector strategy or partnerships through the CV + AI chapter. The page says intake is continuous. Needs 50% matching funds and broader sector impact, and the project must sit in the Trust's region; confirm the Comox Valley is covered.",
-    "sourceUrl": "https://islandcoastaltrust.ca/sector-development-stream/",
     "accessed": "2026-12-11"
   },
   {
@@ -94,8 +17,118 @@
     "amountRange": "up to $2,750",
     "deadline": "2027-02-28",
     "status": "open",
-    "fit": "Could fund an FV + AI event or youth AI session in the Township. Needs at least 250 Township residents to benefit directly, and operating and capital costs are not covered.",
+    "fit": "Open from December 1, 2026 to February 28, 2027 to registered non-profit societies and registered charities serving the Township. Fits an FV + AI event or project held in the Township. Special events and projects need at least 250 Township residents to benefit directly.",
     "sourceUrl": "https://grants.tol.ca/prog/community_grant/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Regional Artificial Intelligence Initiative, future non-profit intake",
+    "funder": "PacifiCan",
+    "level": "federal",
+    "amountRange": "not stated for non-profits (business stream: $200,000 to $5 million, repayable)",
+    "deadline": "unknown",
+    "status": "announced",
+    "fit": "Federal AI adoption money for BC. The page says future intakes will be available for non-profits for investments starting after April 1, 2027. It is not accepting applications now and has published no non-profit dates, criteria or amounts.",
+    "sourceUrl": "https://www.canada.ca/en/pacific-economic-development/services/funding/regional-artificial-intelligence-initiative.html",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Arts & Culture Grant Program, organizations",
+    "funder": "City of Abbotsford",
+    "level": "municipal",
+    "amountRange": "$1,500 to $5,000 per organization ($25,000 total for 2027)",
+    "deadline": "2027-01-31",
+    "status": "open",
+    "fit": "Open November 1, 2026 to January 31, 2027 to registered and unregistered non-profits. Could fund an FV + AI creative-AI or film showcase. Applicants must be based in Abbotsford or the Fraser Valley and the project must take place in Abbotsford; BC + AI's registered office is in Vancouver, so ask the City whether the FV + AI chapter qualifies.",
+    "sourceUrl": "https://www.abbotsford.ca/culture-grants",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Community Gaming Grants, Program Grants",
+    "funder": "Province of BC, Community Gaming Grants Branch",
+    "level": "provincial",
+    "amountRange": "up to $125,000 a year (local organizations); up to $250,000 a year (regional or provincial)",
+    "deadline": "unknown",
+    "status": "recurring",
+    "fit": "Non-profits with open membership and a democratically chosen volunteer board that serve the broader community can apply. Intakes run by sector each year: Arts and Culture February 1 to April 30, Human and Social Services August 1 to November 30. The page gives no year. Which sector fits AI literacy work is not stated; ask the Branch.",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/sports-culture/gambling-fundraising/gaming-grants/cggapply",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Sector Development Stream",
+    "funder": "Island Coastal Economic Trust",
+    "level": "provincial",
+    "amountRange": "up to $30,000 (50% of project costs)",
+    "deadline": "rolling",
+    "status": "open",
+    "fit": "Continuous intake with no posted deadlines. Registered not-for-profits are eligible. The Trust serves Vancouver Island, the Sunshine Coast and nearby islands and inlets, which includes the Comox Valley, so this fits CV + AI sector-building work. BC + AI must fund the other half of the project.",
+    "sourceUrl": "https://islandcoastaltrust.ca/sector-development-stream/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Transforming Systems Grants",
+    "funder": "Vancouver Foundation",
+    "level": "foundation",
+    "amountRange": "up to $100,000 a year for up to three years",
+    "deadline": "unknown",
+    "status": "recurring",
+    "fit": "Open to charities and non-profits in BC working on root causes of inequality. The foundation says the program will continue to run every year. The current round's Stage 1 is closed and under review, and no next intake date is posted.",
+    "sourceUrl": "https://www.vancouverfoundation.ca/grant-seekers/find-grants/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "PromoScience",
+    "funder": "NSERC",
+    "level": "federal",
+    "amountRange": "up to $200,000 a year for three years",
+    "deadline": "unknown",
+    "status": "recurring",
+    "fit": "Funds registered non-profits that deliver ongoing science and engineering programming for young Canadians, which fits youth AI, robotics and math work. One-time projects are not eligible. The page gives a September 15 deadline without a year and shows the program as closed now.",
+    "sourceUrl": "https://nserc-crsng.canada.ca/en/funding-opportunity/promoscience",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Community Workforce Response Grant",
+    "funder": "Province of BC, WorkBC",
+    "level": "provincial",
+    "amountRange": "up to $300,000 per project",
+    "deadline": "unknown",
+    "status": "recurring",
+    "fit": "Non-profit organizations can apply to fund skills training for a community. Applications are taken during set intakes whose dates are not on the page. Communities with a Community Transition Table can apply any time until February 1, 2027. Applicants need a Business BCeID.",
+    "sourceUrl": "https://www.workbc.ca/find-loans-and-grants/community/community-workforce-response-grant/grant-overview",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Accelerate",
+    "funder": "Mitacs",
+    "level": "federal",
+    "amountRange": "$15,000 research award per 4 or 6 month internship; partner pays from $7,500",
+    "deadline": "rolling",
+    "status": "open",
+    "fit": "Incorporated not-for-profits can host a graduate intern, for example on BC Public Compute Project research. Mitacs says its programs are open on a rolling basis. Projects with a not-for-profit partner must show an economic or productivity angle, and BC + AI pays the partner share.",
+    "sourceUrl": "https://www.mitacs.ca/our-programs/accelerate/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "General Grants",
+    "funder": "Real Estate Foundation of BC",
+    "level": "foundation",
+    "amountRange": "typically $10,000 to $50,000 for small one-year projects",
+    "deadline": "2027-02-02",
+    "status": "announced",
+    "fit": "The intake opens January 5, 2027. Incorporated societies are eligible. Projects must relate to land use or real estate in BC, so only the BC Public Compute Project's data centre land and water questions fit.",
+    "sourceUrl": "https://refbc.ca/grants",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Community Grants",
+    "funder": "City of Burnaby",
+    "level": "municipal",
+    "amountRange": "not stated on the page",
+    "deadline": "2027-03-01",
+    "status": "announced",
+    "fit": "Two 2027 intakes: spring until March 1, 2027 and fall until September 1, 2027. Supports groups whose programs benefit Burnaby residents, and the number of Burnaby residents served is assessed. Fits only a BC + AI program run in Burnaby.",
+    "sourceUrl": "https://www.burnaby.ca/our-city/get-involved/grants/community-grants",
     "accessed": "2026-12-11"
   },
   {
@@ -105,63 +138,8 @@
     "amountRange": "up to $10,000 per application",
     "deadline": "unknown",
     "status": "recurring",
-    "fit": "Youth-focused projects and free public events are funded categories, which matches youth AI sessions and free meetups. Four intakes a year (January 31, April 30, July 31, October 31) are listed without a year; confirm 2027 with the City Clerk. Needs real Surrey activity, and FV + AI now meets in Langley.",
+    "fit": "Considered four times a year, with deadlines January 31, April 30, July 31 and October 31 (no year given). Categories include youth-focused projects and free public events. One request per year; groups receiving other City funding that year are not eligible.",
     "sourceUrl": "https://www.surrey.ca/about-surrey/community-initiatives/council-initiatives-fund-cif",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Community Grants, spring and fall intakes",
-    "funder": "City of Burnaby",
-    "level": "municipal",
-    "amountRange": "not stated on the page",
-    "deadline": "2027-03-01",
-    "status": "open",
-    "fit": "Funds non-profit programs and events that benefit Burnaby residents. Fits only if BC + AI runs something in Burnaby; the number of Burnaby residents served is scored. The fall intake closes 2027-09-01.",
-    "sourceUrl": "https://www.burnaby.ca/our-city/get-involved/grants/community-grants",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Community Grants",
-    "funder": "City of Surrey",
-    "level": "municipal",
-    "amountRange": "generally up to $5,000",
-    "deadline": "unknown",
-    "status": "recurring",
-    "fit": "Applications are due every September 30 for events the following year, so the next round funds 2028 events. Needs a volunteer-led board and a Surrey activity open to the public. The source is a City news release; confirm criteria on the grants portal.",
-    "sourceUrl": "https://www.surrey.ca/news-events/news/surrey-launches-simplified-online-portal-cultural-community-and-policing-grants",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Wikimedia Community Fund, Rapid Fund",
-    "funder": "Wikimedia Foundation",
-    "level": "international",
-    "amountRange": "USD 500 to 5,000 per project",
-    "deadline": "2027-02-01",
-    "status": "open",
-    "fit": "Rounds every two months (next deadlines February 1 and April 1, 2027). Fits only open-knowledge or public-record AI work tied to Wikimedia projects, such as follow-on work from the AI Builders Fellowship. Groups new to Wikimedia must involve Wikimedia community members.",
-    "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Community Enrichment Grants",
-    "funder": "Comox Valley Community Foundation",
-    "level": "foundation",
-    "amountRange": "up to $20,000, single year",
-    "deadline": "unknown",
-    "status": "announced",
-    "fit": "Could fund the CV + AI chapter or capacity building. The page announces 2027/28 single-year funding but no application dates; the 2026 window was August 10 to September 25. BC + AI is not a registered charity, so it must apply with a charity partner.",
-    "sourceUrl": "https://cvcfoundation.org/grant-seekers/community-enrichment-grants/",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Community Investment Program",
-    "funder": "FortisBC",
-    "level": "corporate",
-    "amountRange": "not stated on the page",
-    "deadline": "unknown",
-    "status": "open",
-    "fit": "Could support a youth AI or robotics session or a community event in FortisBC service areas, including the Fraser Valley and Vancouver Island. Priorities are safety, education, Indigenous initiatives and the environment. Requests go in at least four weeks before the event; amounts are small.",
-    "sourceUrl": "https://www.fortisbc.com/in-your-community/community-investment/community-investment-program",
     "accessed": "2026-12-11"
   },
   {
@@ -171,8 +149,19 @@
     "amountRange": "up to $5,000 per event",
     "deadline": "unknown",
     "status": "recurring",
-    "fit": "Could sponsor a CV + AI regional event. The event must serve the Trust's region, so the Vancouver festival does not qualify. The board approves sponsorships at three meetings a year; apply six months or more ahead.",
+    "fit": "Event sponsorship for registered not-for-profits. The board reviews applications at three meetings a year, and the Trust asks applicants to reach out about six months ahead. Fits a CV + AI event in the Comox Valley.",
     "sourceUrl": "https://islandcoastaltrust.ca/sponsorships/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Community Grants",
+    "funder": "City of Surrey",
+    "level": "municipal",
+    "amountRange": "up to $5,000 per application",
+    "deadline": "unknown",
+    "status": "announced",
+    "fit": "Applications for 2028 events open in summer 2027; the round for 2027 events closed September 30, 2026. Open to non-profit groups with a volunteer governing body and stable operating funding that serve the public in Surrey.",
+    "sourceUrl": "https://www.surrey.ca/about-surrey/community-initiatives/community-grants",
     "accessed": "2026-12-11"
   },
   {
@@ -182,30 +171,8 @@
     "amountRange": "not stated on the page",
     "deadline": "rolling",
     "status": "open",
-    "fit": "Could fund an AI Film Club or creative-group project framed as artistic practice; applications are accepted any time before the project starts. Assessed on artistic merit, and the page does not say whether an organization like BC + AI qualifies without an arts-organization profile.",
+    "fit": "Supports Canadian artists, groups and arts organizations to create and share artistic work; apply any time before the project starts. Could fund an AI Film Club project framed as artistic practice. Amounts are not on the public page.",
     "sourceUrl": "https://canadacouncil.ca/funding/grants/explore-and-create",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "Mitacs Accelerate, not-for-profit partners",
-    "funder": "Mitacs",
-    "level": "federal",
-    "amountRange": "not stated on the page",
-    "deadline": "rolling",
-    "status": "open",
-    "fit": "Could place a graduate intern on research such as the BC Public Compute Project. Programs are open on a rolling basis. Needs a university supervisor and a partner cash contribution, so it costs BC + AI money up front.",
-    "sourceUrl": "https://www.mitacs.ca/discover-not-for-profit/",
-    "accessed": "2026-12-11"
-  },
-  {
-    "program": "General Grants",
-    "funder": "Real Estate Foundation of BC",
-    "level": "foundation",
-    "amountRange": "about $10,000 to $50,000 for small projects",
-    "deadline": "2027-02-02",
-    "status": "announced",
-    "fit": "Incorporated societies can apply, but the focus is land use, fresh water and the built environment. Only the BC Public Compute Project's data centre siting and water questions fit; AI literacy does not. Intake opens January 5, 2027.",
-    "sourceUrl": "https://refbc.ca/grants",
     "accessed": "2026-12-11"
   }
 ]
