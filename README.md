@@ -73,6 +73,7 @@ Some tasks add up to something larger. We group those into [milestones](../../mi
 - **City hall watch.** What Vancouver's new council and other BC councils have promised and done on AI.
 - **BC + AI in more towns.** What it takes to start and fill a + AI night outside Vancouver.
 - **Open archive.** Chapters and thumbnails so 200-plus recorded talks are findable.
+- **Games + AI launch.** Art, music and a map of who in BC is making games with AI, for our newest group.
 
 Finish one task and you have moved the whole project forward. The milestone page shows how close each one is.
 
