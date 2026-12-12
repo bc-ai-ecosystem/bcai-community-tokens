@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-11 22:57 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-12 00:38 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -10,7 +10,9 @@ Updated 2026-12-11 22:57 UTC. Points come from merged tasks only: local lab 1, s
 
 ## Being worked on right now
 
-Nothing claimed. Pick a task and comment `/claim`.
+| Task | Who | Tier |
+|---|---|---|
+| CT-06: Scan 2027 funding programs a BC AI community nonprofit can apply to | @dev-dyoo | standard |
 
 ## Finished work
 
