@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-12 00:38 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-12 14:14 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -12,6 +12,7 @@ Updated 2026-12-12 00:38 UTC. Points come from merged tasks only: local lab 1, s
 
 | Task | Who | Tier |
 |---|---|---|
+| CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
 | CT-06: Scan 2027 funding programs a BC AI community nonprofit can apply to | @dev-dyoo | standard |
 
 ## Finished work
