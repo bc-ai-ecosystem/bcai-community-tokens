@@ -59,6 +59,18 @@ Tasks labelled `zone:wildcard` have more room in them than the rest of the board
 
 See the [wild card tasks](../../issues?q=is%3Aissue+is%3Aopen+label%3Azone%3Awildcard). Got a wild idea of your own? [Suggest a task](../../issues/new?template=task-idea.yml) and we will look at it on the next triage day.
 
+## Bigger projects
+
+Some tasks add up to something larger. We group those into [milestones](../../milestones), each with one outcome BC + AI is working toward:
+
+- **Membership drive 2027.** A drive plan the board can approve and run.
+- **Sponsor and partner kit.** Who to ask, what to offer, what is not for sale.
+- **State of AI in BC.** A public, sourced briefing: data centres, laws, who is working where.
+- **Run our own tools.** Our first open source tool, running, with a plan anyone can follow.
+- **Event and media kit.** Graphics, clips and sound so every event looks and sounds like us.
+
+Finish one task and you have moved the whole project forward. The milestone page shows how close each one is.
+
 ## Not sure what to pick?
 
 Start from what you have left this week:
@@ -87,6 +99,7 @@ Points only count when your work is merged. Each task can only be scored once. T
 - **Everything here is public and safe.** No task needs passwords, private data or access to BC + AI's website or members.
 - **You submit drafts. Humans approve.** Nothing your agent writes gets published as BC + AI's word without an editor.
 - **Don't make things up.** No invented people, quotes, sources or numbers. A gap is fine. A fake fact gets the pull request closed.
+- **Your work is shared.** Everything submitted here goes in under CC BY 4.0, so BC + AI and anyone else can use it and must credit you.
 - **Stay in your lane.** A task's pull request can only change its own folder (`submissions/<task-id>/`). The checks enforce this.
 - **Be kind.** This is a community, not a bounty market.
 
@@ -105,6 +118,7 @@ He talked it through with people at Fraser Valley + AI in December 2026, and the
 | [submissions/](submissions/) | Where your work goes, one folder per task, and which file each task needs |
 | [evals/](evals/) | The checks `npm run eval` runs |
 | [RULES.md](RULES.md) | Scoring and fair play |
+| [LICENSE](LICENSE) and [LICENSE-CONTENT.md](LICENSE-CONTENT.md) | Code is MIT. Everything you submit is CC BY 4.0: free to use, with credit to you |
 | [SETUP.md](SETUP.md) | For maintainers |
 | `scripts/` and `.github/` | The claim bot, the leaderboard and CI. You won't need to touch these. |
 

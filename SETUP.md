@@ -29,6 +29,10 @@ This repo holds the board only: tasks, evals, the claim bot and the leaderboard.
 - `zone:wildcard`: the big open questions (membership, sponsors, open source tools, policy). Set `"wildcard": true` on the task and the seed script adds the label.
 - `task-idea`: a suggestion from the community. It goes on the board only once it has an owner and a definition of done.
 
+## Milestones
+
+A milestone is a bigger project: several tasks that add up to one outcome. When you add a task that belongs to one, set the milestone on its issue. When every task in a milestone is merged, a maintainer pulls the pieces into one deliverable and closes it.
+
 ## Triage
 
 Every Tuesday and Friday: run the evals on open task PRs, read them, merge what holds up, close the task's issue, and mark the task done in `tasks/tasks.json`. Then sort each merged task for Kris: use now, useful with a pass, or park.
