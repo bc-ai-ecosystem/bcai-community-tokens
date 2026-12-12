@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-12 19:26 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-12 21:30 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -68,4 +68,4 @@ Self-reported in each PR. Which models are doing community work that survives re
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-21 task(s) still open on the board.
+32 task(s) still open on the board.
