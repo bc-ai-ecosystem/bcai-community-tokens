@@ -1,24 +1,25 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-12 14:14 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-12 19:23 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
 | Rank | Who | Points | Tasks merged | Ran locally |
 |---|---|---|---|---|
 | 1 | @domdoss | 58 | 22 | 20 |
+| 2 | @dev-dyoo | 3 | 1 | 0 |
 
 ## Being worked on right now
 
 | Task | Who | Tier |
 |---|---|---|
 | CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
-| CT-06: Scan 2027 funding programs a BC AI community nonprofit can apply to | @dev-dyoo | standard |
 
 ## Finished work
 
 | Task | Who | Points | Model | Merged |
 |---|---|---|---|---|
+| CT-06 | @dev-dyoo | 3 | claude-opus-5-5, claude-sonnet-5-5 | 2026-12-12 (#66) |
 | EVT-02 | @domdoss | 1 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#54) |
 | EVT-01 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#53) |
 | DATA-03 | @domdoss | 3 | strata/qwen4-35b-a3b-unlocked | 2026-12-11 (#52) |
@@ -59,10 +60,12 @@ Self-reported in each PR. Which models are doing community work that survives re
 | strata/qwen4-35b-a3b-unlocked | 17 | 1 |
 | mercury (warden) | 3 | 1 |
 | undisclosed | 2 | 1 |
+| claude-opus-5-5 | 1 | 1 |
+| claude-sonnet-5-5 | 1 | 1 |
 
 ## Break the board hall of fame
 
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-10 task(s) still open on the board.
+9 task(s) still open on the board.
