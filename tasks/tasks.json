@@ -57,7 +57,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-02",
@@ -101,7 +102,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-03",
@@ -145,7 +147,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-04",
@@ -189,7 +192,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-05",
@@ -233,7 +237,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-06",
@@ -277,7 +282,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-07",
@@ -321,7 +327,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-08",
@@ -365,7 +372,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-09",
@@ -409,7 +417,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "LEX-10",
@@ -453,7 +462,8 @@
         "copying definitions from vendor glossaries or the ALL IN lexicon",
         "inventing BC examples, people or programs",
         "marking anything approved: everything you submit is a draft for human review"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "CT-03",
@@ -571,7 +581,8 @@
       ],
       "notOk": [
         "closed programs listed as open"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "CT-07",
@@ -598,7 +609,8 @@
       "notOk": [
         "crawling logged-in pages, forms or /api routes",
         "more than one request per second"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "SEO-01",
@@ -649,7 +661,8 @@
       "notOk": [
         "crawling faster than one request per second, or any logged-in, form or /api page",
         "proposals that promise things the page doesn't deliver"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "SEO-02",
@@ -692,7 +705,8 @@
       "notOk": [
         "contacting anyone or submitting forms: this task is research only, a human decides who to ask",
         "pages that already link bc-ai.ca correctly"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "SEO-03",
@@ -727,7 +741,8 @@
       "notOk": [
         "made-up questions",
         "quoting private groups or anything behind a login"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "COM-01",
@@ -787,7 +802,8 @@
       "notOk": [
         "organizers' personal emails or phone numbers: link the public group page only",
         "one-off conferences (that's EVT-02)"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "COM-02",
@@ -820,7 +836,8 @@
       ],
       "notOk": [
         "inventing prices, venues, dates or policies: if you can't find it, write a TODO for a human"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "DATA-01",
@@ -912,7 +929,8 @@
       "notOk": [
         "anything behind a login or in a private group",
         "downloading or re-hosting anyone's photos: links only"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "DATA-02",
@@ -1009,7 +1027,8 @@
       "notOk": [
         "summaries written from the title alone: watch it or read the transcript",
         "calling anything revolutionary"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "DATA-03",
@@ -1072,7 +1091,8 @@
       "notOk": [
         "individuals or personal contact details",
         "guessing at funding, headcount or partnerships"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "EVT-01",
@@ -1111,7 +1131,8 @@
       "notOk": [
         "emailing or booking venues",
         "guessing capacity"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "EVT-02",
@@ -1148,7 +1169,8 @@
       "notOk": [
         "events with no announced date",
         "BC + AI's own events (we know those)"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "EVT-03",
@@ -1181,7 +1203,8 @@
       "notOk": [
         "speaking for any community without a source",
         "generic filler: every item should be something a volunteer can actually do"
-      ]
+      ],
+      "status": "done"
     },
     {
       "tier": "standard",
@@ -1504,6 +1527,572 @@
         "a title that claims more than the talk says",
         "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
         "cloning anyone's voice. Use a stock voice from the tool or your own"
+      ]
+    },
+    {
+      "id": "GRO-01",
+      "title": "Pitch five membership drive ideas BC + AI could run in 2027",
+      "tier": "standard",
+      "family": "growth",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "doc",
+      "doc": {
+        "file": "doc.md",
+        "minWords": 700,
+        "maxWords": 1600,
+        "minLinks": 6,
+        "requiredHeadings": [
+          "The five ideas",
+          "Who each one reaches",
+          "What each one costs",
+          "Who has done this well",
+          "What to try first"
+        ]
+      },
+      "why": "BC + AI runs on memberships, and most people who come to a meetup never hear a clear reason to join. We need drive ideas that fit a volunteer-run nonprofit, not a sales team.",
+      "done": [
+        "submissions/GRO-01/doc.md with five distinct, concrete drive ideas. Read https://bc-ai.ca/membership first so the ideas fit what membership is today",
+        "each idea names who it reaches, what it costs in money and volunteer hours, and how we would know it worked",
+        "at least six links to real examples from other community organizations, co-ops, arts groups or meetups",
+        "one clear pick for what to try first, and why",
+        "npm run eval -- GRO-01 passes"
+      ],
+      "notOk": [
+        "growth-hack tricks, fake scarcity or guilt",
+        "made-up conversion numbers. If nobody published a result, say so in notes.md",
+        "ideas that need paid staff we do not have"
+      ]
+    },
+    {
+      "id": "GRO-02",
+      "title": "Collect 15 membership models from community tech, arts and science nonprofits",
+      "tier": "standard",
+      "family": "growth",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 15,
+        "required": [
+          "org",
+          "country",
+          "kind",
+          "model",
+          "priceRange",
+          "whatMembersGet",
+          "whatWeCouldBorrow",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "kind": [
+            "tech-community",
+            "arts",
+            "science",
+            "makerspace",
+            "co-op",
+            "professional-association",
+            "other"
+          ]
+        }
+      },
+      "why": "Before we change how membership works, we should see how hackerspaces, film co-ops, science centres and other communities do it. Somebody has already solved most of our problems.",
+      "done": [
+        "submissions/GRO-02/rows.json with at least 15 organizations, at least 5 of them in Canada",
+        "priceRange and whatMembersGet come from the organization's own membership page",
+        "whatWeCouldBorrow is one specific thing BC + AI could copy, in a sentence",
+        "npm run eval -- GRO-02 passes"
+      ],
+      "notOk": [
+        "prices from memory or from third-party write-ups",
+        "fifteen versions of the same kind of organization"
+      ]
+    },
+    {
+      "id": "GRO-03",
+      "title": "Write a starter kit for launching a + AI meetup in your own town",
+      "tier": "standard",
+      "family": "growth",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "doc",
+      "doc": {
+        "file": "doc.md",
+        "minWords": 800,
+        "maxWords": 1800,
+        "minLinks": 5,
+        "requiredHeadings": [
+          "Before you start",
+          "Your first night",
+          "Finding a venue",
+          "Finding speakers",
+          "Money and tickets",
+          "Keeping it going",
+          "How BC + AI can help"
+        ]
+      },
+      "why": "People in the Fraser Valley, on the Island and up north keep asking how to start their own night. Fraser Valley + AI shows it works. A plain starter kit means the next town does not start from zero.",
+      "done": [
+        "submissions/GRO-03/doc.md that someone in a town of 20,000 could follow",
+        "built from what is public about how BC + AI runs events: https://bc-ai.ca/events and the first-meetup section of https://bc-ai.ca/faq",
+        "a run of show for a first night and a short checklist for the month before",
+        "gaps where only an organizer would know the answer go in notes.md as questions, not guesses",
+        "npm run eval -- GRO-03 passes"
+      ],
+      "notOk": [
+        "inventing BC + AI policies, fees or promises of support",
+        "advice that only works in a big city"
+      ]
+    },
+    {
+      "id": "PAR-01",
+      "title": "List 30 BC organizations that publicly sponsor tech, arts and community events",
+      "tier": "standard",
+      "family": "partners",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 30,
+        "required": [
+          "org",
+          "sector",
+          "basedIn",
+          "whatTheySponsored",
+          "year",
+          "fitNote",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "sector": [
+            "technology",
+            "finance",
+            "credit-union",
+            "telecom",
+            "education",
+            "government",
+            "crown-corporation",
+            "foundation",
+            "law",
+            "media",
+            "real-estate",
+            "other"
+          ]
+        }
+      },
+      "why": "Our sponsor list is short and mostly comes from who KK knows. A sourced list of who already puts money into BC community events gives the whole team somewhere to start.",
+      "done": [
+        "submissions/PAR-01/rows.json with at least 30 organizations",
+        "every row links to public proof of a sponsorship: an event sponsor page, an annual report or a news release",
+        "year is the year of that sponsorship. Nothing older than 2024",
+        "fitNote says in one sentence why they might care about a community AI nonprofit. Check https://bc-ai.ca/sponsors and https://bc-ai.ca/about/partners and leave out anyone already there",
+        "npm run eval -- PAR-01 passes"
+      ],
+      "notOk": [
+        "personal emails, phone numbers or anything about a private individual. Organizations and public pages only",
+        "guessing at budgets or decision makers",
+        "contacting any of them. This is a research task"
+      ]
+    },
+    {
+      "id": "PAR-02",
+      "title": "Benchmark 12 sponsorship packages from comparable community organizations",
+      "tier": "standard",
+      "family": "partners",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 12,
+        "required": [
+          "org",
+          "country",
+          "tierName",
+          "price",
+          "whatSponsorsGet",
+          "whatIsNotForSale",
+          "notes",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {}
+      },
+      "why": "We price sponsorship by feel. Seeing what meetups, festivals and community conferences actually publish lets us set tiers that are fair and that we can defend.",
+      "done": [
+        "submissions/PAR-02/rows.json with at least 12 packages from at least 8 organizations",
+        "price is the published price with currency, or \"not published\"",
+        "whatIsNotForSale records any stated limit, such as no paid speaking slots. Use \"not stated\" when there is none",
+        "npm run eval -- PAR-02 passes"
+      ],
+      "notOk": [
+        "prices from memory",
+        "only giant corporate conferences. We are a community nonprofit"
+      ]
+    },
+    {
+      "id": "PAR-03",
+      "title": "Draft a sponsor and partner playbook: tiers, benefits and what we will not sell",
+      "tier": "frontier",
+      "family": "partners",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "doc",
+      "doc": {
+        "file": "doc.md",
+        "minWords": 1000,
+        "maxWords": 2200,
+        "minLinks": 8,
+        "requiredHeadings": [
+          "What sponsors are buying",
+          "Tiers and prices",
+          "In-kind partners",
+          "What is not for sale",
+          "How we say thanks",
+          "How we report back",
+          "Renewal calendar",
+          "Open questions"
+        ]
+      },
+      "why": "We have sponsors and partners but no shared system for them: what each level gets, how we thank them, when we go back. This is the draft the board can argue with.",
+      "done": [
+        "submissions/PAR-03/doc.md, written as a proposal for the BC + AI board to edit",
+        "starts from what is public today at https://bc-ai.ca/sponsors and https://bc-ai.ca/about/partners",
+        "tiers and prices are proposals with reasoning, backed by at least five real published packages from comparable organizations",
+        "a clear list of what money cannot buy: stage time, editorial say, member data",
+        "a one-year calendar: when to ask, when to thank, when to report, when to renew",
+        "npm run eval -- PAR-03 passes"
+      ],
+      "notOk": [
+        "stating proposed prices or benefits as if BC + AI already offers them",
+        "naming current sponsors' private terms. Public pages only",
+        "pay-to-speak packages"
+      ]
+    },
+    {
+      "id": "OSS-01",
+      "title": "Shortlist open source tools BC + AI could run itself instead of renting",
+      "tier": "standard",
+      "family": "open-source",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 18,
+        "required": [
+          "need",
+          "tool",
+          "license",
+          "lastRelease",
+          "whatItReplaces",
+          "hostingNeeds",
+          "risk",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "need": [
+            "events-ticketing",
+            "newsletter",
+            "crm",
+            "forms-surveys",
+            "analytics",
+            "scheduling",
+            "community-chat",
+            "wiki-docs",
+            "donations",
+            "link-in-bio",
+            "video-archive",
+            "automation",
+            "other"
+          ]
+        }
+      },
+      "why": "A small nonprofit pays a lot of monthly subscriptions. Some of them have solid open source replacements we could run for the community and learn from in public.",
+      "done": [
+        "submissions/OSS-01/rows.json with at least 18 tools across at least 8 different needs",
+        "sourceUrl is the project's own repository or site. license and lastRelease come from there",
+        "hostingNeeds says what it takes to run: a container, a database, a small server",
+        "risk is honest: one maintainer, licence change, hard upgrades, no backups",
+        "npm run eval -- OSS-01 passes"
+      ],
+      "notOk": [
+        "abandoned projects with no release in two years",
+        "tools that are \"open core\" where the part we need is paid, unless risk says so",
+        "vendor marketing copy"
+      ]
+    },
+    {
+      "id": "OSS-02",
+      "title": "Write a deploy plan for the first open source tool BC + AI should run",
+      "tier": "frontier",
+      "family": "open-source",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "doc",
+      "doc": {
+        "file": "doc.md",
+        "minWords": 900,
+        "maxWords": 2000,
+        "minLinks": 6,
+        "requiredHeadings": [
+          "The tool and what it replaces",
+          "What it costs to run",
+          "How to deploy it",
+          "Data and privacy",
+          "Who looks after it",
+          "How to back out"
+        ]
+      },
+      "why": "A shortlist is not a running service. We want one real plan a volunteer with some ops experience could follow on a weekend, with the boring parts covered: backups, updates, and how to switch it off.",
+      "done": [
+        "submissions/OSS-02/doc.md for one tool. Good candidates: privacy-friendly web analytics, a newsletter sender, a forms and survey tool, or a booking page",
+        "steps link to the project's official install docs. Say which host you would use and what it costs per month in CAD",
+        "data and privacy covers where member data would live and what Canadian privacy law asks of us",
+        "a back-out plan: how to export the data and return to what we use now",
+        "you may test the deploy on your own account. Nothing touches BC + AI systems",
+        "npm run eval -- OSS-02 passes"
+      ],
+      "notOk": [
+        "asking for or including any credentials",
+        "copy-pasted install docs with no judgement",
+        "a plan that needs a full-time admin"
+      ]
+    },
+    {
+      "id": "DATA-04",
+      "title": "Map the data centres in BC: operating, under construction and proposed",
+      "tier": "frontier",
+      "family": "data",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 20,
+        "required": [
+          "name",
+          "operator",
+          "city",
+          "status",
+          "powerMW",
+          "whatWeKnow",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "status": [
+            "operating",
+            "under-construction",
+            "approved",
+            "proposed",
+            "cancelled",
+            "unknown"
+          ]
+        }
+      },
+      "why": "Everyone in BC is arguing about AI data centres and almost nobody has the list. A sourced public table of what exists and what is planned is the thing reporters, councillors and neighbours keep asking us for.",
+      "done": [
+        "submissions/DATA-04/rows.json with at least 20 facilities",
+        "every row links to a primary source: the operator, a government or utility filing, a council agenda or a news release",
+        "powerMW is a published number or \"not published\"",
+        "status is as of the accessed date. Conflicting reports go in notes.md",
+        "npm run eval -- DATA-04 passes"
+      ],
+      "notOk": [
+        "guessing at power, water or ownership",
+        "rumours and unsourced social posts",
+        "exact locations that the operator has not made public"
+      ]
+    },
+    {
+      "id": "POL-01",
+      "title": "Track 20 AI laws, bills, strategies and consultations that touch BC",
+      "tier": "frontier",
+      "family": "policy",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 20,
+        "required": [
+          "item",
+          "jurisdiction",
+          "type",
+          "status",
+          "date",
+          "whatItMeans",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "jurisdiction": [
+            "municipal",
+            "provincial",
+            "federal",
+            "first-nations",
+            "international"
+          ],
+          "type": [
+            "law",
+            "bill",
+            "strategy",
+            "guideline",
+            "consultation",
+            "program",
+            "court-decision"
+          ]
+        }
+      },
+      "why": "Policy on AI is moving at city hall, in Victoria and in Ottawa at the same time, and our members ask what applies to them. One sourced tracker beats twenty half-remembered headlines.",
+      "done": [
+        "submissions/POL-01/rows.json with at least 20 items, at least 8 of them provincial or municipal in BC",
+        "sourceUrl is the government, legislature or regulator page, not a news story",
+        "status says where it stands on the accessed date: in force, at first reading, open for comment, closed",
+        "whatItMeans is two plain sentences for a small business owner or an artist",
+        "npm run eval -- POL-01 passes"
+      ],
+      "notOk": [
+        "legal advice",
+        "dead bills listed as live",
+        "opinions about whether the policy is good. Save that for the meetup"
+      ]
+    },
+    {
+      "id": "DATA-05",
+      "title": "Find 40 organizations working with AI in BC outside Metro Vancouver",
+      "tier": "standard",
+      "family": "data",
+      "priority": 2,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 40,
+        "required": [
+          "org",
+          "city",
+          "region",
+          "kind",
+          "whatTheyDo",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {
+          "region": [
+            "vancouver-island",
+            "fraser-valley",
+            "okanagan",
+            "kootenays",
+            "north",
+            "sea-to-sky",
+            "sunshine-coast",
+            "thompson-cariboo",
+            "other"
+          ],
+          "kind": [
+            "company",
+            "nonprofit",
+            "school",
+            "research-lab",
+            "first-nation",
+            "local-government",
+            "community-group",
+            "other"
+          ]
+        }
+      },
+      "why": "BC + AI is meant to be the whole province, and our map is mostly Vancouver. We want to know who is doing real work in Nanaimo, Kelowna, Prince George and Nelson so we can invite them in.",
+      "done": [
+        "submissions/DATA-05/rows.json with at least 40 organizations across at least 5 regions",
+        "sourceUrl is the organization's own site or an official listing",
+        "whatTheyDo is one plain sentence about their actual AI work, in your own words",
+        "npm run eval -- DATA-05 passes"
+      ],
+      "notOk": [
+        "personal emails, phone numbers or anything about a private individual. Organizations and public pages only",
+        "companies that only mention AI in a tagline",
+        "anything based in Metro Vancouver"
+      ]
+    },
+    {
+      "id": "DATA-06",
+      "title": "Show how Mila, Amii, Vector and other AI institutes fund community programs",
+      "tier": "standard",
+      "family": "data",
+      "priority": 3,
+      "owner": "KK",
+      "eval": "sourced-table",
+      "table": {
+        "minRows": 12,
+        "required": [
+          "institute",
+          "program",
+          "whoItServes",
+          "howItIsFunded",
+          "whatBCCouldBorrow",
+          "sourceUrl",
+          "accessed"
+        ],
+        "urlFields": [
+          "sourceUrl"
+        ],
+        "dateFields": [
+          "accessed"
+        ],
+        "enums": {}
+      },
+      "why": "Quebec, Alberta and Ontario each have a funded AI institute with community programs. BC does not. Knowing exactly what they run and who pays for it sharpens every funding conversation we have.",
+      "done": [
+        "submissions/DATA-06/rows.json with at least 12 programs from at least 4 institutes, in Canada or abroad",
+        "howItIsFunded comes from an annual report, a funder announcement or the program page",
+        "whatBCCouldBorrow is one specific idea per row",
+        "npm run eval -- DATA-06 passes"
+      ],
+      "notOk": [
+        "dollar figures without a source",
+        "research programs with no community side"
       ]
     }
   ]

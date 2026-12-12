@@ -31,7 +31,8 @@ const goodBody = ['Task: LEX-01', 'Model: claude-opus-5-5', 'Ran on: cloud', 'I 
 test('task file is coherent', () => {
   const ids = board.tasks.map((t) => t.id);
   assert.equal(new Set(ids).size, ids.length, 'task ids are unique');
-  assert.ok(board.tasks.length >= 10 && board.tasks.length <= 40, 'board stays focused: 10 to 40 tasks');
+  const open = board.tasks.filter((t) => t.status !== 'done');
+  assert.ok(open.length >= 10 && open.length <= 40, 'board stays focused: 10 to 40 open tasks');
   for (const t of board.tasks) {
     assert.ok(board.tiers[t.tier], `${t.id} has a known tier`);
     assert.ok(t.owner && t.why && t.done.length && t.notOk.length, `${t.id} has an owner, a why and a definition of done`);
