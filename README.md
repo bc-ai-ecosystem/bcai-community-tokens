@@ -68,6 +68,11 @@ Some tasks add up to something larger. We group those into [milestones](../../mi
 - **State of AI in BC.** A public, sourced briefing: data centres, laws, who is working where.
 - **Run our own tools.** Our first open source tool, running, with a plan anyone can follow.
 - **Event and media kit.** Graphics, clips and sound so every event looks and sounds like us.
+- **Get people in BC paid.** Who is hiring, how to get in, and how an employer brings us a small paid job.
+- **2026 impact record.** The honest count of what this community did last year, sourced.
+- **City hall watch.** What Vancouver's new council and other BC councils have promised and done on AI.
+- **BC + AI in more towns.** What it takes to start and fill a + AI night outside Vancouver.
+- **Open archive.** Chapters and thumbnails so 200-plus recorded talks are findable.
 
 Finish one task and you have moved the whole project forward. The milestone page shows how close each one is.
 
