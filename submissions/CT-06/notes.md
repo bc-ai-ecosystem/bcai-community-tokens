@@ -2,7 +2,7 @@
 
 ## What I did
 
-Listed 16 funding programs the BC + AI Ecosystem Association could apply to in 2027: 5 federal, 4 provincial, 5 municipal, 2 foundation. Rows are sorted strongest fit first. Every amount, date, status and eligibility rule was checked against the text of the funder's own page on 2026-12-11; anything the page does not state is written as "not stated" or `unknown`.
+Listed 17 funding programs the BC + AI Ecosystem Association could apply to in 2027: 5 federal, 4 provincial, 5 municipal, 2 foundation, 1 corporate. Rows are sorted strongest fit first. Every amount, date, status and eligibility rule was checked against the text of the funder's own page on 2026-12-11; anything the page does not state is written as "not stated" or `unknown`.
 
 Where the main page left something out, a linked page on the same official site supplied it:
 
@@ -21,15 +21,16 @@ Each row has an extra `status` field so the "open or recurring" rule is easy to 
 
 ## Deadlines
 
-`deadline` is an ISO date only where the official page states it for the next intake, and `rolling` only where the page says intake is continuous or rolling. Pages that give a yearly pattern without a year (PromoScience, Community Gaming Grants, Surrey Council Initiatives Fund) are `unknown`, with the pattern in `fit`. Close dates: Abbotsford 2027-01-31, Real Estate Foundation 2027-02-02, Canadian Heritage 2027-02-24, Township of Langley 2027-02-28, Burnaby 2027-03-01.
+`deadline` is an ISO date only where the official page states it for the next intake, and `rolling` only where the page says intake is continuous or rolling. Pages that give a yearly pattern without a year (PromoScience, Community Gaming Grants, Surrey Council Initiatives Fund) are `unknown`, with the pattern in `fit`. Close dates: Abbotsford 2027-01-31, Real Estate Foundation 2027-02-02, Canadian Heritage 2027-02-24, Township of Langley 2027-02-28, Burnaby 2027-03-01, CIRA 2027-03-10.
 
 ## Worth a manual check
 
-These sites block automated visitors (a Cloudflare bot check, also in a real browser), so nothing from them is in the table:
+These sites block automated visitors (a Cloudflare bot check, also in a headless browser), so nothing from them is in the table:
 
-- CIRA Net Good Grants (cira.ca/en/grants). Likely a strong fit if a 2027 intake is posted.
 - City of Vancouver grants. Vancouver is BC + AI's home city, so this is the biggest gap.
 - City of Kelowna grants (no BC + AI chapter there yet).
+
+CIRA's site blocks automated visitors too; the CIRA row comes from its official pages read by hand in a browser on 2026-12-11 (https://www.cira.ca/en/grants/how-apply/ and https://www.cira.ca/en/what-we-fund/). Its FAQ adds that about 15% of applications are funded, late applications are not accepted, administration costs are capped at 15% of the request, and letters from the applicant's own staff or board do not count. The pages read do not state a grant amount.
 
 Also unconfirmed:
 
