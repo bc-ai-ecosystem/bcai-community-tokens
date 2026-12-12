@@ -27,7 +27,6 @@ Each row has an extra `status` field so the "open or recurring" rule is easy to 
 
 These sites block automated visitors (a Cloudflare bot check, also in a headless browser), so nothing from them is in the table:
 
-- City of Vancouver grants. Vancouver is BC + AI's home city, so this is the biggest gap.
 - City of Kelowna grants (no BC + AI chapter there yet).
 
 CIRA's site blocks automated visitors too; the CIRA row comes from its official pages read by hand in a browser on 2026-12-11 (https://www.cira.ca/en/grants/how-apply/ and https://www.cira.ca/en/what-we-fund/). Its FAQ adds that about 15% of applications are funded, late applications are not accepted, administration costs are capped at 15% of the request, and letters from the applicant's own staff or board do not count. The pages read do not state a grant amount.
@@ -45,6 +44,7 @@ Closed with no next intake posted: Canada Summer Jobs (2027 intake closed 2026-1
 
 Closed or not verifiable on recheck:
 
+- City of Vancouver Social Innovation Project Grants (https://vancouver.ca/people-programs/social-innovation-project-grants.aspx) and Social Responsibility Fund Community Grant Program (https://vancouver.ca/people-programs/social-responsibility-fund-community-grant-program.aspx): both closed when read by hand in a browser on 2026-12-11 (vancouver.ca blocks automated visitors). These are the two City community services grants that could fit BC + AI; the rest of the City's list covers childcare, housing, homelessness, food and capital. Worth watching for 2027 rounds.
 - Vancity Community Branch Grants (https://www.vancity.com/about/impact/grants/branch): "now closed for 2026", no 2027 intake posted. Requests up to $10,000; not-for-profits are eligible. Worth watching for a 2027 round.
 - Vancity Systems Transformation Grants: "Proposals are by invitation only." Contact communitypartnerships@vancity.com if the work aligns.
 - Comox Valley Community Foundation Community Enrichment Grants: the 2026 window closed September 25, 2026 and no next intake is posted. It also needs a registered charity partner.
