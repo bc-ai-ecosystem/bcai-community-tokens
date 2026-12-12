@@ -21,6 +21,7 @@ export const LABELS = [
   { name: 'no-points', color: 'eeeeee', description: 'Merged, but not scored' },
   { name: 'task-idea', color: 'c5e1a5', description: 'Suggested task, not on the board yet' },
   { name: 'track:creative', color: 'daf142', description: 'Creative track: design, film, audio and voice' },
+  { name: 'zone:wildcard', color: 'f06292', description: 'Wild card zone: big open questions about how BC + AI grows' },
   { name: 'tool:image', color: 'c3e6cf', description: 'Image credits: Midjourney, Firefly, Ideogram, Nano Banana and similar' },
   { name: 'tool:video', color: 'c3e6cf', description: 'Video credits: Runway, Higgsfield, Kling, Veo, Pika and similar' },
   { name: 'tool:voice', color: 'c3e6cf', description: 'Voice credits: ElevenLabs and similar (stock voices or your own)' },
@@ -90,6 +91,7 @@ export function issueLabels(task) {
   const labels = ['community-task', `tier:${task.tier}`, `priority:${task.priority}`];
   if (task.eval === 'advisory') labels.push('advisory-only');
   if (task.family === 'creative') labels.push('track:creative');
+  if (task.wildcard) labels.push('zone:wildcard');
   for (const t of task.tools ?? []) labels.push(`tool:${t}`);
   return labels;
 }

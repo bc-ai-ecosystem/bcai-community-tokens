@@ -1562,7 +1562,8 @@
         "growth-hack tricks, fake scarcity or guilt",
         "made-up conversion numbers. If nobody published a result, say so in notes.md",
         "ideas that need paid staff we do not have"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "GRO-02",
@@ -1613,7 +1614,8 @@
       "notOk": [
         "prices from memory or from third-party write-ups",
         "fifteen versions of the same kind of organization"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "GRO-03",
@@ -1649,7 +1651,8 @@
       "notOk": [
         "inventing BC + AI policies, fees or promises of support",
         "advice that only works in a big city"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "PAR-01",
@@ -1706,7 +1709,8 @@
         "personal emails, phone numbers or anything about a private individual. Organizations and public pages only",
         "guessing at budgets or decision makers",
         "contacting any of them. This is a research task"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "PAR-02",
@@ -1747,7 +1751,8 @@
       "notOk": [
         "prices from memory",
         "only giant corporate conferences. We are a community nonprofit"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "PAR-03",
@@ -1786,7 +1791,8 @@
         "stating proposed prices or benefits as if BC + AI already offers them",
         "naming current sponsors' private terms. Public pages only",
         "pay-to-speak packages"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "OSS-01",
@@ -1845,7 +1851,8 @@
         "abandoned projects with no release in two years",
         "tools that are \"open core\" where the part we need is paid, unless risk says so",
         "vendor marketing copy"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "OSS-02",
@@ -1882,7 +1889,8 @@
         "asking for or including any credentials",
         "copy-pasted install docs with no judgement",
         "a plan that needs a full-time admin"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "DATA-04",
@@ -1933,7 +1941,8 @@
         "guessing at power, water or ownership",
         "rumours and unsourced social posts",
         "exact locations that the operator has not made public"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "POL-01",
@@ -1992,7 +2001,8 @@
         "legal advice",
         "dead bills listed as live",
         "opinions about whether the policy is good. Save that for the meetup"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "DATA-05",
@@ -2054,7 +2064,8 @@
         "personal emails, phone numbers or anything about a private individual. Organizations and public pages only",
         "companies that only mention AI in a tagline",
         "anything based in Metro Vancouver"
-      ]
+      ],
+      "wildcard": true
     },
     {
       "id": "DATA-06",
@@ -2093,7 +2104,8 @@
       "notOk": [
         "dollar figures without a source",
         "research programs with no community side"
-      ]
+      ],
+      "wildcard": true
     }
   ]
 }

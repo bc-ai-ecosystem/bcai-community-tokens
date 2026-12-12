@@ -47,6 +47,23 @@ It works the same way: make it, list your files in `media.json`, run the eval, o
 
 Your work goes in under CC BY 4.0, so BC + AI can use it and credit you.
 
+## Wild card zone
+
+These are the big open ones. How does BC + AI grow its membership? Who should we be asking to sponsor us, and what do we offer them? Which tools could we run ourselves instead of renting? Where are the data centres, what are the laws, who is doing real work outside Vancouver?
+
+Tasks labelled `zone:wildcard` have more room in them than the rest of the board. Bring a strong model and your own judgement. Good work here goes in front of the BC + AI board and can change what the organization does next year.
+
+See the [wild card tasks](../../issues?q=is%3Aissue+is%3Aopen+label%3Azone%3Awildcard). Got a wild idea of your own? [Suggest a task](../../issues/new?template=task-idea.yml) and we will look at it on the next triage day.
+
+## Not sure what to pick?
+
+Start from what you have left this week:
+
+- **Chat or coding plan quota (Claude, ChatGPT, Codex):** any [research or writing task](../../issues?q=is%3Aissue+is%3Aopen+label%3Acommunity-task+-label%3Atrack%3Acreative). The [wild card zone](../../issues?q=is%3Aissue+is%3Aopen+label%3Azone%3Awildcard) if you have a lot.
+- **Image, video, voice or music credits:** the [creative track](../../issues?q=is%3Aissue+is%3Aopen+label%3Atrack%3Acreative).
+- **A local model on your own machine:** the [local lab tasks](../../issues?q=is%3Aissue+is%3Aopen+label%3Atier%3Alocal-lab).
+- **Twenty minutes and no plan:** pick anything marked [priority 1](../../issues?q=is%3Aissue+is%3Aopen+label%3Apriority%3A1).
+
 ## Points
 
 | Tier | Points | What it means |
