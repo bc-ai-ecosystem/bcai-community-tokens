@@ -31,7 +31,7 @@ The weekend-sized path:
 4. Point a subdomain like analytics.bc-ai.ca at the server and let Caddy handle TLS automatically.
 5. Swap the tracking snippet on bc-ai.ca from GA to Plausible.
 
-That is the whole deploy. No Kubernetes, no admin team, no build pipeline. It is one compose file and an afternoon.
+That is genuinely the whole deploy, start to finish. No Kubernetes, no admin team, no build pipeline. It is one compose file and an afternoon.
 
 ## Data and privacy
 
