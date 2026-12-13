@@ -1,0 +1,332 @@
+[
+  {
+    "id": "foundation-model",
+    "term": "Foundation model",
+    "collection": "Models and Generation",
+    "definitionPlain": "A foundation model is a large AI model trained on broad data so it can be adapted into many different systems. One trained model becomes the starting point for chatbots, search tools, and specialised apps.",
+    "whyItMatters": "The term shifted AI from one model per task to one base model for many tasks. It explains why companies reuse the same core model across products.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Foundation Models - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Foundation_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "large-language-model",
+    "term": "Large language model",
+    "collection": "Models and Generation",
+    "definitionPlain": "A large language model is a neural network trained on large amounts of text to predict and generate language. The same next-word pattern supports chat, translation, coding, and summarising.",
+    "whyItMatters": "It is the model behind most AI writing tools. Knowing that it predicts text helps explain both its fluency and its mistakes.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Large language model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_language_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "small-language-model",
+    "term": "Small language model",
+    "collection": "Models and Generation",
+    "definitionPlain": "A small language model is a compact language model built for lower compute and easier local use. There is no fixed size, but surveys usually treat it as far smaller than a frontier model.",
+    "whyItMatters": "Small language models matter because cheaper local models can change who gets to run AI and where the data goes.",
+    "status": "emerging",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "A Survey of Small Language Models - arXiv",
+        "url": "https://arxiv.org/abs/2410.20011",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "multimodal-model",
+    "term": "Multimodal model",
+    "collection": "Models and Generation",
+    "definitionPlain": "A multimodal model can work with more than one kind of input or output, such as text, images, or audio. The different inputs are combined in one model rather than handled by separate tools.",
+    "whyItMatters": "It shows how AI moved from one narrow input type to blended media understanding, which changes what users expect from a single assistant.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Multimodal model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Multimodal_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "generative-ai",
+    "term": "Generative AI",
+    "collection": "Models and Generation",
+    "definitionPlain": "Generative AI is AI that creates new text, images, audio, video, or other content. It is based on models that learn patterns from training data and then produce new samples.",
+    "whyItMatters": "Generative AI made AI feel creative rather than only analytical, which pushed the technology into mainstream use.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Generative AI - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "reasoning-model",
+    "term": "Reasoning model",
+    "collection": "Models and Generation",
+    "definitionPlain": "A reasoning model is an AI model tuned or prompted to spend more steps working through a problem before answering. It may show part of that process or use extra compute at answer time.",
+    "whyItMatters": "It is a current pitch for better answers on hard tasks, but the line between reasoning, planning, and simple next-token prediction is still disputed.",
+    "status": "contested",
+    "editorialState": "draft",
+    "competingDefinitions": [
+      {
+        "who": "Model vendors",
+        "definition": "Reasoning models use a distinct trained ability to plan, check, and solve multi-step problems."
+      },
+      {
+        "who": "Sceptics",
+        "definition": "Reasoning is often a prompting and test-time compute pattern around an ordinary language model, not a new kind of model."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Large language model reasoning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_language_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "token",
+    "term": "Token",
+    "collection": "Models and Generation",
+    "definitionPlain": "A token is a small piece of text that a language model uses as input or output. It can be a whole word, part of a word, or punctuation, depending on the model's tokenizer.",
+    "whyItMatters": "Tokens explain how language models read and write text, and they often decide how much context a model can handle.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Large language model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_language_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "context-window",
+    "term": "Context window",
+    "collection": "Models and Generation",
+    "definitionPlain": "A context window is the amount of text or other input a model can consider at once. When the input grows past that limit, some of it falls out of the model's immediate view.",
+    "whyItMatters": "Context window size affects what tasks a model can handle, from short replies to whole documents.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Large language model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_language_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "transformer",
+    "term": "Transformer",
+    "collection": "Models and Generation",
+    "definitionPlain": "A transformer is a neural network architecture built around attention. It became the standard design behind many modern language and image generation models.",
+    "whyItMatters": "Most people meet transformers indirectly through chatbots. The term names the architecture that made their language ability possible.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Transformer (deep learning architecture) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "attention-mechanism",
+    "term": "Attention mechanism",
+    "collection": "Models and Generation",
+    "definitionPlain": "Attention is the part of a transformer that helps the model weigh which earlier words or tokens matter most for the next output. It is a mechanism inside the architecture, not a separate model.",
+    "whyItMatters": "Attention explains why language models can connect distant parts of an input, though people often overdescribe it as human-like attention.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Attention (machine learning) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "diffusion-model",
+    "term": "Diffusion model",
+    "collection": "Models and Generation",
+    "definitionPlain": "A diffusion model generates content by learning how to turn noise into data. It is often used for images, video, and audio by reversing a process of gradually added noise.",
+    "whyItMatters": "Diffusion showed that generative models did not have to be language models, which widened the range of everyday creative tools.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Denoising Diffusion Probabilistic Models - arXiv",
+        "url": "https://arxiv.org/abs/2006.11239",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "autoregressive-model",
+    "term": "Autoregressive model",
+    "collection": "Models and Generation",
+    "definitionPlain": "An autoregressive model produces output one step at a time, using what it has already produced as the basis for the next step. Many language models use this pattern to generate text.",
+    "whyItMatters": "It explains why language generation is sequential. The model builds an answer piece by piece rather than writing it all at once.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Autoregressive model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Autoregressive_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "model-parameters",
+    "term": "Model parameters",
+    "collection": "Models and Generation",
+    "definitionPlain": "Model parameters are the adjustable numbers a neural network learns during training. In practice, their count is often used as a rough size label for a model.",
+    "whyItMatters": "Parameters are why people compare model sizes in billions. The number is easy to quote but does not fully capture quality.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Large language model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_language_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "prompt",
+    "term": "Prompt",
+    "collection": "Models and Generation",
+    "definitionPlain": "A prompt is the input given to a generative model to guide what it produces. It can be a question, an instruction, or part of a longer context that shapes the answer.",
+    "whyItMatters": "Prompts are how ordinary people talk to language models. Small wording changes can alter the output, which makes the word feel both simple and fussy.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Prompt engineering - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "prompt-engineering",
+    "term": "Prompt engineering",
+    "collection": "Models and Generation",
+    "definitionPlain": "Prompt engineering is the practice of shaping the input to a generative model to get a more useful output. It treats wording, examples, and context as part of the work, not decoration.",
+    "whyItMatters": "It turned prompt writing into a named skill, which matters for anyone using AI tools at work or in public services.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Prompt engineering - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prompt_engineering",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "temperature",
+    "term": "Temperature",
+    "collection": "Models and Generation",
+    "definitionPlain": "Temperature is a setting that changes how randomly a language model chooses its next token. Lower settings make the output more predictable; higher settings allow more variation.",
+    "whyItMatters": "Temperature is a simple control people can understand, and it shows that AI outputs are selected from probability, not copied from fixed answers.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "What is LLM temperature? - IBM",
+        "url": "https://www.ibm.com/think/topics/llm-temperature",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "sampling",
+    "term": "Sampling",
+    "collection": "Models and Generation",
+    "definitionPlain": "Sampling is the step where a language model chooses the next token from its probability distribution. The choice can depend on settings such as temperature, which affects how varied the text becomes.",
+    "whyItMatters": "Sampling explains why the same prompt can produce different answers, and why two settings can give very different results.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Large language model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Large_language_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "mixture-of-experts",
+    "term": "Mixture of experts",
+    "collection": "Models and Generation",
+    "definitionPlain": "Mixture of experts is a model design with several smaller submodels, where a gating network chooses which parts are used for each input. It aims to increase model capacity without using every part at once.",
+    "whyItMatters": "It is one way to make large models more efficient, but the design is often described in vague marketing language.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer - arXiv",
+        "url": "https://arxiv.org/abs/1701.06538",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "distillation",
+    "term": "Distillation",
+    "collection": "Models and Generation",
+    "definitionPlain": "Distillation is a technique where a smaller model is trained to imitate a larger one. The smaller model is not simply compressed; it is trained using the larger model's behaviour as a guide.",
+    "whyItMatters": "Distillation is one route to smaller, cheaper models, but it raises questions about what the smaller model inherits from the larger one.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Distillation and Deep Learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Knowledge_distillation",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "open-weight-model",
+    "term": "Open-weight model",
+    "collection": "Models and Generation",
+    "definitionPlain": "An open-weight model makes its trained parameters available for people to download and use. It is not automatically open source, because the training data and process may remain private.",
+    "whyItMatters": "The term sits between public access and real control. People can run the weights, but may not be able to reproduce how the model was made.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Open-weight model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Open-weight_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]

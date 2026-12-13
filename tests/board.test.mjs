@@ -4,7 +4,7 @@ import { readFile, mkdtemp, mkdir, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkLexicon, checkSourcedTable, checkChapters, checkPullRequest, parseDisclosure, checkDoc } from '../evals/checks.mjs';
+import { checkLexicon, checkSourcedTable, checkChapters, checkPullRequest, parseDisclosure, checkDoc, checkMedia } from '../evals/checks.mjs';
 import { runEval } from '../evals/run.mjs';
 import { computeBoard, renderMarkdown } from '../scripts/leaderboard.mjs';
 import { decideClaim, expiredClaims, readMarker } from '../scripts/claims.mjs';
@@ -31,7 +31,8 @@ const goodBody = ['Task: LEX-01', 'Model: claude-opus-5-5', 'Ran on: cloud', 'I 
 test('task file is coherent', () => {
   const ids = board.tasks.map((t) => t.id);
   assert.equal(new Set(ids).size, ids.length, 'task ids are unique');
-  assert.ok(board.tasks.length >= 10 && board.tasks.length <= 30, 'board stays focused: 10 to 30 tasks');
+  const open = board.tasks.filter((t) => t.status !== 'done');
+  assert.ok(open.length >= 10 && open.length <= 40, 'board stays focused: 10 to 40 open tasks');
   for (const t of board.tasks) {
     assert.ok(board.tiers[t.tier], `${t.id} has a known tier`);
     assert.ok(t.owner && t.why && t.done.length && t.notOk.length, `${t.id} has an owner, a why and a definition of done`);
@@ -101,7 +102,7 @@ test('PR check enforces disclosure and keeps task PRs inside their folder', () =
   const text = lazy.problems.join('\n');
   assert.match(text, /missing "Model:"/);
   assert.match(text, /not on the board/);
-  assert.match(text, /cloud, local or both/);
+  assert.deepEqual(checkPullRequest({ body: 'Task: LEX-01 (the start here batch)\nModel: qwen\nRan on: my laptop\nI read every line: no', changedFiles: ['submissions/LEX-01/entries.json'], taskIds }).problems, []);
 
   assert.equal(parseDisclosure('- **Model:** granite-3b')['Model'], 'granite-3b');
 });
@@ -118,17 +119,17 @@ test('runEval reads a submission folder end to end', async () => {
 test('leaderboard ranks merged work, credits each task once, ignores tokens and bots', () => {
   const pr = (n, author, body, mergedAt, labels = []) => ({ number: n, author, body, mergedAt, labels });
   const prs = [
-    pr(1, 'dominic', 'Task: CT-03\nModel: granite-3-3b\nRan on: local\nI read every line: yes', '2027-01-05T10:00:00Z'),
+    pr(1, 'sam', 'Task: CT-03\nModel: granite-3-3b\nRan on: local\nI read every line: yes', '2027-01-05T10:00:00Z'),
     pr(2, 'kk', 'Task: CT-06\nModel: claude-opus-5-5\nRan on: cloud\nI read every line: yes\nTokens: 9000000', '2027-01-06T10:00:00Z'),
     pr(3, 'copycat', 'Task: CT-06\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-07T10:00:00Z'),
     pr(4, 'farmer', 'Task: LEX-02\nModel: x\nRan on: cloud\nI read every line: yes', '2027-01-08T10:00:00Z', ['no-points']),
     pr(5, 'dependabot[bot]', 'Task: LEX-03', '2027-01-08T10:00:00Z'),
     pr(6, 'closed', 'Task: LEX-04', null),
-    pr(7, 'dominic', 'Task: CT-05\nModel: x\nRan on: local\nI read every line: yes', '2027-01-09T10:00:00Z'),
+    pr(7, 'sam', 'Task: CT-05\nModel: x\nRan on: local\nI read every line: yes', '2027-01-09T10:00:00Z'),
   ];
   const result = computeBoard(prs, board, { hallOfFame: [], claims: [{ taskId: 'COM-01', login: 'kk' }, { taskId: 'CT-06', login: 'late' }] });
-  assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 3], ['dominic', 1]]);
-  assert.deepEqual(result.localLab.map((p) => p.login), ['dominic']);
+  assert.deepEqual(result.people.map((p) => [p.login, p.points]), [['kk', 3], ['sam', 1]]);
+  assert.deepEqual(result.localLab.map((p) => p.login), ['sam']);
   assert.deepEqual(result.models.map((m) => m.model).sort(), ['claude-opus-5-5', 'granite-3-3b']);
   assert.equal(result.credits.length, 2);
   const md = renderMarkdown(result, { generatedAt: 'now' });
@@ -139,21 +140,20 @@ test('leaderboard ranks merged work, credits each task once, ignores tokens and 
   assert.match(md, /\| CT-06 \| @kk \| 3 \| claude-opus-5-5 \| 2027-01-06 \(#2\) \|/);
 });
 
-test('claims: one at a time, no stealing, cooldown after rejects, exact commands only', () => {
+test('claims: no stealing, many at once is fine, exact commands only', () => {
   const issue = { state: 'open', labels: ['community-task', 'tier:standard'], assignees: [] };
   const now = new Date('2027-01-05T10:00:00Z');
-  const ok = decideClaim({ command: '/claim', commenter: 'dominic', issue, now });
+  const ok = decideClaim({ command: '/claim', commenter: 'sam', issue, now });
   assert.equal(ok.action, 'assign');
-  assert.deepEqual(readMarker(ok.message), { login: 'dominic', at: now.toISOString() });
+  assert.deepEqual(readMarker(ok.message), { login: 'sam', at: now.toISOString() });
 
   assert.equal(decideClaim({ command: 'please /claim this for me', commenter: 'a', issue }).action, 'ignore');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: [] } }).action, 'ignore');
-  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'refuse');
-  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, openClaims: 1 }).action, 'refuse');
-  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, rejectedRecently: 3 }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, assignees: ['sam'] } }).action, 'refuse');
+  assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue, openClaims: 3 }).action, 'assign');
   assert.equal(decideClaim({ command: '/claim', commenter: 'a', issue: { ...issue, labels: ['community-task', 'advisory-only'] } }).action, 'refuse');
-  assert.equal(decideClaim({ command: '/unclaim', commenter: 'a', issue: { ...issue, assignees: ['dominic'] } }).action, 'ignore');
-  assert.equal(decideClaim({ command: '/unclaim', commenter: 'dominic', issue: { ...issue, assignees: ['dominic'] } }).action, 'release');
+  assert.equal(decideClaim({ command: '/unclaim', commenter: 'a', issue: { ...issue, assignees: ['sam'] } }).action, 'ignore');
+  assert.equal(decideClaim({ command: '/unclaim', commenter: 'sam', issue: { ...issue, assignees: ['sam'] } }).action, 'release');
 
   const later = new Date('2027-01-08T11:00:00Z');
   assert.deepEqual(expiredClaims([
@@ -193,4 +193,57 @@ test('table extras: allowed lists, word ranges and em dashes', () => {
   assert.match(text, /videoId must be one of/);
   assert.match(text, /summary is 4 words, needs 30 to 70/);
   assert.match(text, /em dash/);
+});
+
+test('media eval: kinds, sizes, lengths, credits, faces, voices and file sizes', () => {
+  const t = task('ART-02');
+  const clip = (i, extra = {}) => ({
+    title: `Clip ${i}`, file: `clip-${i}.mp4`, kind: 'video', tool: 'Runway Gen-4', license: 'CC BY 4.0',
+    people: 'none', voice: 'none', size: '1080x1920', seconds: 15, captions: 'no speech',
+    sources: ['https://bc-ai.ca/communities/vancouver-ai'], ...extra,
+  });
+  const files = new Map([['clip-1.mp4', 1e6], ['clip-2.mp4', 2e6], ['clip-3.mp4', 3e6], ['huge.mp4', 50e6]]);
+  assert.deepEqual(checkMedia(t, [clip(1), clip(2), clip(3)], { localFiles: files }), []);
+  const bad = checkMedia(t, [
+    clip(1, { people: 'ai-generated', voice: 'cloned', license: 'all rights reserved' }),
+    clip(2, { size: '1080x1080', seconds: 45, sources: [] }),
+    clip(3, { file: 'huge.mp4' }),
+    clip(4, { file: '../evals/run.mjs' }),
+  ], { localFiles: files }).join('\n');
+  for (const want of ['people must be', 'voice must be', 'license must be', 'size must be', 'seconds must be', 'sources must list', 'over 10 MB', 'plain file name']) {
+    assert.match(bad, new RegExp(want), want);
+  }
+  assert.deepEqual(checkMedia(t, [clip(1, { file: 'https://example.org/clip.mp4' }), clip(2), clip(3)], { localFiles: files }), []);
+
+  const art = task('ART-06');
+  const img = (term) => ({ title: term, term, file: `https://example.org/${encodeURIComponent(term)}.png`, kind: 'image', tool: 'Firefly',
+    license: 'CC BY 4.0', people: 'none', size: '1200x1200', alt: 'A quiet navy field with a single lime line crossing it.' });
+  assert.deepEqual(checkMedia(art, art.terms.map(img)), []);
+  const gaps = checkMedia(art, [img(art.terms[0]), { ...img('Vibes'), alt: 'pic' }]).join('\n');
+  assert.match(gaps, /missing term/);
+  assert.match(gaps, /alt needs/);
+  assert.match(gaps, /term must be one of/);
+
+  const audio = task('ART-04');
+  const noTranscript = checkMedia(audio, [{ title: 'Explainer', file: 'https://example.org/a.mp3', kind: 'audio', tool: 'ElevenLabs',
+    license: 'CC BY 4.0', people: 'none', voice: 'stock', seconds: 75 }]).join('\n');
+  assert.match(noTranscript, /transcript is missing/);
+});
+
+test('creative tasks carry the creative track and tool labels', () => {
+  for (const t of board.tasks.filter((x) => x.family === 'creative')) {
+    assert.equal(t.eval, 'media', `${t.id} uses the media eval`);
+    assert.ok(t.tools?.length, `${t.id} names its tools`);
+    const labels = issueLabels(t);
+    assert.ok(labels.includes('track:creative'));
+    for (const tool of t.tools) assert.ok(labels.includes(`tool:${tool}`));
+    assert.match(renderIssue(t, board.tiers), /## Deliverables/);
+    assert.match(t.notOk.join(' '), /faces of real people/);
+  }
+});
+
+test('leaderboard falls back to the PR title when the Task line is missing', () => {
+  const b = computeBoard([{ number: 9, author: 'dom', title: 'LEX-01: draft the Start Here collection', body: 'no disclosure', mergedAt: '2027-01-05T10:00:00Z' }], board);
+  assert.equal(b.people[0].login, 'dom');
+  assert.equal(b.people[0].points, 3);
 });

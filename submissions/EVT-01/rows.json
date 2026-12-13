@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Vancouver Lookout",
+    "neighbourhood": "Coal Harbour",
+    "capacity": "200",
+    "accessibility": "elevator access; accessibility not listed on page",
+    "transit": "Waterfront Station (SkyTrain/SeaBus) nearby",
+    "priceInfo": "not listed",
+    "sourceUrl": "https://vancouverlookout.com/event",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Chateau Granville - Granville Room",
+    "neighbourhood": "Shaugnessy",
+    "capacity": "250 standing, 200 theatre",
+    "accessibility": "step-free entry; accessible washrooms not listed",
+    "transit": "Yaletown-Roundhouse Canada Line station (5-minute walk)",
+    "priceInfo": "not listed on main page",
+    "sourceUrl": "https://www.chateaugranville.com/meetings-events",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "BCIT Downtown Campus - The Atrium",
+    "neighbourhood": "Downtown",
+    "capacity": "150 reception, 100 theatre",
+    "accessibility": "accessible washrooms available",
+    "transit": "Multiple bus routes; near Main St-Science World",
+    "priceInfo": "$900 full day, $675 half day",
+    "sourceUrl": "https://www.bcit.ca/facility-rentals/downtown-campus-rentals",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Vancouver Art Gallery - Lobby, Forecourt & Rotunda",
+    "neighbourhood": "Downtown",
+    "capacity": "340 standing (LFR), 200 standing (Lobby)",
+    "accessibility": "elevator access; step-free entry",
+    "transit": "Multiple bus routes; water front nearby",
+    "priceInfo": "not listed on rental page",
+    "sourceUrl": "https://www.vanartgallery.bc.ca/event-rentals/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "J Lounge",
+    "neighbourhood": "Downtown",
+    "capacity": "250 standing, 150 seated",
+    "accessibility": "wheelchair accessible main room",
+    "transit": "Waterfront Station (SkyTrain/SeaBus) nearby",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://www.jlounge.ca/the-venue",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Library Square Conference Centre - Alice MacKay Room",
+    "neighbourhood": "Downtown",
+    "capacity": "150",
+    "accessibility": "accessible by elevator; accessibility details not listed",
+    "transit": "Vancouver Central Library, multiple transit options",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://www.vpl.ca/rentals",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "SFU Harbour Centre - Segal Centre A-D",
+    "neighbourhood": "Downtown",
+    "capacity": "250",
+    "accessibility": "accessibility not listed on page",
+    "transit": "Waterfront Station (SkyTrain/SeaBus) directly outside",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://www.sfu.ca/mecs/venues/vancouver/harbour-centre.html",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Annacis Research and Event Centre",
+    "neighbourhood": "Annacis Island (Burnaby)",
+    "capacity": "175",
+    "accessibility": "accessibility not listed on page",
+    "transit": "4515 Central Boulevard, Burnaby; ample free parking",
+    "priceInfo": "see rental brochure on site",
+    "sourceUrl": "https://metrovancouver.org/services/liquid-waste/annacis-research-and-event-centre/venue-rentals",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Villa Amato Ballroom",
+    "neighbourhood": "False Creek",
+    "capacity": "560 standing, 400 seated",
+    "accessibility": "step-free access to venue",
+    "transit": "5 minutes from downtown; multiple bus routes nearby",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://www.villaamato.com/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Platform 4",
+    "neighbourhood": "Gastown",
+    "capacity": "250 standing, 150 seated",
+    "accessibility": "elevator access; step-free entry",
+    "transit": "Multiple bus routes; near Waterfront Station",
+    "priceInfo": "$1,500 hire fee per day",
+    "sourceUrl": "https://www.tagvenue.com/ca/venues/vancouver/57393/platform-4",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "PERSPOLIS",
+    "neighbourhood": "Gastown",
+    "capacity": "250 standing",
+    "accessibility": "accessibility not listed on page",
+    "transit": "Multiple bus routes; near Waterfront Station",
+    "priceInfo": "$2,000 hire fee per day",
+    "sourceUrl": "https://www.tagvenue.com/ca/venues/vancouver/62645/perspolis",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "The Permanent",
+    "neighbourhood": "Downtown",
+    "capacity": "250 standing, 130 seated",
+    "accessibility": "accessibility not listed on page",
+    "transit": "Downtown core; multiple bus routes nearby",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://www.thepermanent.ca/venue-rental",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Heritage Hall",
+    "neighbourhood": "Mount Pleasant",
+    "capacity": "200 standing",
+    "accessibility": "wheelchair accessible",
+    "transit": "Multiple bus routes; near 41st Avenue Station",
+    "priceInfo": "$2,410-$3,750 depending on day",
+    "sourceUrl": "https://heritagehallvancouver.ca/rent-the-hall-2/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Peretz Centre - Gallia & Ben Chud Auditorium",
+    "neighbourhood": "South Vancouver",
+    "capacity": "300 standing, 200 seated",
+    "accessibility": "wheelchair accessible; underground parking",
+    "transit": "Near Oakridge Mall; one block west of Canada Line",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://www.peretz-centre.org/rental-inquiry",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Russian Community Centre of Vancouver",
+    "neighbourhood": "West Side",
+    "capacity": "282 standing",
+    "accessibility": "accessibility not listed on page",
+    "transit": "Multiple bus routes nearby",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://www.rccvancouver.com/en/Rent",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "False Creek Community Centre - Lind Hall",
+    "neighbourhood": "False Creek South",
+    "capacity": "200",
+    "accessibility": "step-free access",
+    "transit": "Granville Street; multiple bus routes nearby",
+    "priceInfo": "$115.00/hr regular, $84.53/hr society",
+    "sourceUrl": "https://falsecreekcc.ca/room-descriptions/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "West Vancouver Community Centre - Music Hall",
+    "neighbourhood": "West Vancouver",
+    "capacity": "278",
+    "accessibility": "accessible washrooms available",
+    "transit": "Multiple bus routes; near 21st Street",
+    "priceInfo": "refer to PDF for rates",
+    "sourceUrl": "https://westvancouver.ca/sites/default/files/media/documents/Community%20Spaces%20Asset%20Database%20-%20August%202025.pdf",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Vancouver Unitarians (VanU) - Sanctuary",
+    "neighbourhood": "South Vancouver",
+    "capacity": "250+ standing",
+    "accessibility": "accessible washrooms available",
+    "transit": "49th and Oak; multiple bus routes nearby",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://vanu.ca/rentals",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "Vancouver Japanese School - Japanese Hall",
+    "neighbourhood": "Gastown",
+    "capacity": "530 standing, 420 seated",
+    "accessibility": "accessible washrooms available",
+    "transit": "487 Alexander Street; multiple bus routes nearby",
+    "priceInfo": "not listed on page",
+    "sourceUrl": "https://vjls-jh.com/venue-rental",
+    "accessed": "2026-12-11"
+  },
+  {
+    "name": "The Beaumont Studios - Main Hall",
+    "neighbourhood": "Mount Pleasant",
+    "capacity": "225 standing, 130 seated",
+    "accessibility": "step-free entry; accessible washrooms available",
+    "transit": "Multiple bus routes; near Main St-Science World",
+    "priceInfo": "$150/hr for events",
+    "sourceUrl": "https://thebeaumontstudios.com/venue/",
+    "accessed": "2026-12-11"
+  }
+]

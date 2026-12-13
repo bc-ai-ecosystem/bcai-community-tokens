@@ -1,0 +1,322 @@
+[
+  {
+    "id": "use-case",
+    "term": "Use case",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "A use case is a specific situation where a system is used to solve a problem. In AI it is the practical question of what the model is actually for.",
+    "whyItMatters": "Use case is the business language that turns AI from a research topic into a product decision, and it is where people argue about whether AI is worth the cost.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Use case - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Use_case",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-readiness",
+    "term": "AI Readiness",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "AI Readiness is whether an organisation has the data, infrastructure, and people needed to use AI effectively. It is a checklist before adoption.",
+    "whyItMatters": "AI Readiness is the honest question of whether a company is actually set up for AI, or just buying tools without a plan.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI Readiness - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_industry_in_Singapore",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-procurement",
+    "term": "AI Procurement",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "AI Procurement is the process of buying or licensing an AI system. It covers cost, terms, and whether the vendor fits the organisation's needs.",
+    "whyItMatters": "AI Procurement is where the abstract idea of AI becomes a contract, and it is where people realise that buying AI is not the same as building it.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Procurement - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Procurement",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "augmentation",
+    "term": "Augmentation",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Augmentation is when AI helps a person do a task rather than replacing them. The human stays in the loop; the model assists.",
+    "whyItMatters": "Augmentation is the optimistic framing of AI at work, and it is often used to counter the job displacement narrative.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Augmented intelligence - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Augmented_intelligence",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "job-displacement",
+    "term": "Job displacement",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Job displacement is when AI or automation replaces a human role. The work still needs to happen, but a person is no longer doing it.",
+    "whyItMatters": "Job displacement is the fear people have about AI at work, and it is the economic question that drives most of the public debate.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Technological unemployment - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Technological_unemployment",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "algorithmic-management",
+    "term": "Algorithmic management",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Algorithmic management is when a system makes decisions about people's work. It can assign tasks, score performance, or decide who gets hired.",
+    "whyItMatters": "Algorithmic management is where AI touches HR directly, and it is the reason people worry about being managed by a system they do not understand.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Algorithmic management - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Algorithmic_management",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "productivity",
+    "term": "Productivity",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Productivity is how much output a system or person produces per unit of time or effort. In AI it is often the promised benefit.",
+    "whyItMatters": "Productivity is the economic argument for AI adoption, and it is where people ask whether the time saved is worth the cost.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Productivity - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Productivity",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "return-on-investment",
+    "term": "Return on investment",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Return on investment is the financial gain relative to the cost. In AI it is the calculation people use to justify buying or building a system.",
+    "whyItMatters": "Return on investment is the business case for AI, and it is often the metric that decides whether a project continues or gets cut.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Return on investment - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Return_on_investment",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "vendor-lock-in",
+    "term": "Vendor lock-in",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Vendor lock-in is when a company becomes dependent on a particular supplier. In AI it can mean the cost of switching is too high.",
+    "whyItMatters": "Vendor lock-in is the reason companies worry about owning their AI stack, because the practical cost of leaving a vendor can be larger than the purchase price.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Vendor lock-in - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vendor_lock-in",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "total-cost-of-ownership",
+    "term": "Total cost of ownership",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Total cost of ownership is the full price of a system over its life, not just the purchase price. It includes maintenance, training, and switching costs.",
+    "whyItMatters": "Total cost of ownership is the honest version of pricing, and it is where companies realise that AI is expensive to run, not just to buy.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Total cost of ownership - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Total_cost_of_ownership",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "proof-of-concept",
+    "term": "Proof of concept",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "A proof of concept is a small test to see whether an idea works. In AI it is often a quick experiment to show a model can do something useful.",
+    "whyItMatters": "Proof of concept is the cheap first step, and it is where people decide whether to spend real money on AI.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Proof of concept - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Proof_of_concept",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "pilot",
+    "term": "Pilot",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "A pilot is a small-scale trial of a system before full deployment. It is a real test with real users, but limited in scope.",
+    "whyItMatters": "A pilot is the step between proof of concept and production, and it is where people find out whether the idea survives contact with reality.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Pilot project - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pilot_project",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "deployment",
+    "term": "Deployment",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Deployment is putting a system into real use. It is the moment a model stops being a prototype and starts serving users.",
+    "whyItMatters": "Deployment is where the theory meets practice, and it is often where people realise that building the model was the easy part.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Deployment - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deployment",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-adoption",
+    "term": "AI Adoption",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "AI Adoption is the process of an organisation starting to use AI systems. It covers the decision to buy, build, or integrate.",
+    "whyItMatters": "AI Adoption is the organisational side of AI, and it is where the technical work becomes a business decision.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Technology adoption life cycle - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Technology_adoption_life_cycle",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "change-management",
+    "term": "Change management",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Change management is the process of helping people adapt to a new system. In AI it is the human side of adoption.",
+    "whyItMatters": "Change management is the part of AI adoption that is not technical, and it is often where projects succeed or fail.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Change management - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Change_management",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "mlops",
+    "term": "MLOps",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "MLOps is the practice of running machine learning models in production. It covers deployment, monitoring, and maintenance.",
+    "whyItMatters": "MLOps is the engineering discipline that makes AI systems work at scale, and it is where the model becomes a product.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "MLOps - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MLOps",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "llmops",
+    "term": "LLMOps",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "LLMOps is the practice of running large language models in production. It is a specialised version of MLOps for language models.",
+    "whyItMatters": "LLMOps is the current framing of AI engineering, and it is where people realise that language models need their own tooling and practices.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "LLMOps - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/MLOps",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-platform",
+    "term": "AI Platform",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "An AI Platform is a hosted service that provides tools for building, training, or running AI models. It is the infrastructure layer.",
+    "whyItMatters": "AI Platform is where companies go when they want to use AI without building everything from scratch, and it is the commercial form of MLOps.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI Platform - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amazon_SageMaker",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "interoperability",
+    "term": "Interoperability",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Interoperability is the ability of different systems to work together. In AI it means models and tools can exchange data or function as parts of a larger system.",
+    "whyItMatters": "Interoperability is the promise that AI systems will not be silos, and it is often the reason companies choose open standards over proprietary ones.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Interoperability - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interoperability",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "build-versus-buy",
+    "term": "Build versus buy",
+    "collection": "Work, Adoption and Economics",
+    "definitionPlain": "Build versus buy is the decision of whether to create a system internally or license it from a vendor. In AI it is a common early question.",
+    "whyItMatters": "Build versus buy is the strategic fork that shapes whether a company owns its AI or rents it, and it often comes down to cost and control.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Build-versus-buy decision - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Standardization",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]

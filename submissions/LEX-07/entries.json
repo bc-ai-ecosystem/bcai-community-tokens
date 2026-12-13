@@ -1,0 +1,332 @@
+[
+  {
+    "id": "responsible-ai",
+    "term": "Responsible AI",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Responsible AI is a label companies use to say they are building AI carefully. It covers fairness, transparency, and accountability, but there is no agreed definition.",
+    "whyItMatters": "Responsible AI is the word people use when they want to sound ethical without committing to a standard, so the term is often criticized as vague.",
+    "status": "contested",
+    "editorialState": "draft",
+    "competingDefinitions": [
+      {
+        "who": "Industry advocates",
+        "definition": "Responsible AI is a practical commitment to building AI systems that work well and do not harm people."
+      },
+      {
+        "who": "Critics",
+        "definition": "Responsible AI is a marketing term that lets companies claim ethics without external accountability."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Responsible AI - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-ethics",
+    "term": "AI Ethics",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "AI Ethics is the study of moral questions raised by AI systems. It covers fairness, bias, privacy, and who is responsible when AI goes wrong.",
+    "whyItMatters": "AI Ethics is the academic and public framing of AI problems, and it is where people first started asking whether AI should be built at all.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Ethics of artificial intelligence - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ethics_of_artificial_intelligence",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-governance",
+    "term": "AI Governance",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "AI Governance is the framework of rules, institutions, and processes that shape how AI is developed and used. It sits between ethics and regulation.",
+    "whyItMatters": "AI Governance is the middle ground where companies try to self-regulate before governments step in, and it is where much of the current debate happens.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI Governance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AI_safety_governance",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-compliance",
+    "term": "AI Compliance",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "AI Compliance is meeting external requirements, whether legal or contractual. It is the checklist version of responsible AI.",
+    "whyItMatters": "AI Compliance is where companies admit that ethics alone is not enough, and they need to prove they followed the rules.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI Compliance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AI_safety_governance",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-regulation",
+    "term": "AI Regulation",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "AI Regulation is the law or formal rules that govern AI systems. It is the external constraint that companies must follow.",
+    "whyItMatters": "AI Regulation is the hard boundary people debate when they ask whether AI should be allowed at all, or under what conditions.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Regulation of artificial intelligence - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "accountability",
+    "term": "Accountability",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Accountability is the obligation to answer for outcomes. In AI it means someone is responsible when the system works or fails.",
+    "whyItMatters": "Accountability is the word people use when they want to know who to blame, and it is often missing from AI discussions.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Accountability - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Accountability",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "auditability",
+    "term": "Auditability",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Auditability is the ability to check what a system did and why. It means the decisions can be reconstructed from records.",
+    "whyItMatters": "Auditability is the practical side of accountability, and it is what people mean when they say they want to see how AI reached a conclusion.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Auditability - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Auditability",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "algorithmic-impact-assessment",
+    "term": "Algorithmic impact assessment",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "An algorithmic impact assessment is a structured review of what an algorithmic system does and who it affects. It is often required before deployment.",
+    "whyItMatters": "Algorithmic impact assessment is the formal version of asking whether an AI system is a good idea, and it is where governance becomes a process.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Algorithmic impact assessment - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/EU_Artificial_Intelligence_Act",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "contestability",
+    "term": "Contestability",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Contestability is the right to challenge a decision. In AI it means a person can dispute an algorithmic outcome.",
+    "whyItMatters": "Contestability is the user's side of accountability, and it is often missing from systems that are fast but opaque.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Contestability - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Contestability",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "transparency",
+    "term": "Transparency",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Transparency is the quality of being open about what a system is doing. In AI it often means explaining how a model works or what data it used.",
+    "whyItMatters": "Transparency is what people want when they say they do not trust AI, and it is often impossible to achieve fully with complex models.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Transparency (behavioral) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Algorithmic_transparency",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "explainability",
+    "term": "Explainability",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Explainability is the ability to describe why a model made a particular decision. It is often promised but rarely fully delivered.",
+    "whyItMatters": "Explainability is the technical side of transparency, and it is where people try to make black-box models less black-box.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Explainable AI - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Explainable_AI",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "interpretability",
+    "term": "Interpretability",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Interpretability is the degree to which a person can understand how a model works. It is stricter than explainability, because it requires internal understanding.",
+    "whyItMatters": "Interpretability is the harder version of explainability, and it is where researchers try to reverse-engineer what models actually learned.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Interpretability (machine learning) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Interpretability_(machine_learning)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "risk-assessment",
+    "term": "Risk assessment",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Risk assessment is the process of identifying and estimating potential problems. In AI it means asking what could go wrong before deployment.",
+    "whyItMatters": "Risk assessment is the engineering version of thinking ahead, and it is where AI governance becomes a checklist.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Risk assessment - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Risk_assessment",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "model-card",
+    "term": "Model card",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "A model card is a document that describes what a model does, how it was trained, and what its limits are. It is a standard format for transparency.",
+    "whyItMatters": "Model cards are the attempt to make AI documentation consistent, and they are where companies try to show responsibility without revealing everything.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Model card - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Open_weights",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "system-card",
+    "term": "System card",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "A system card is a document that describes the whole system, not just the model. It covers how the model is used, what guards are in place, and what the system is for.",
+    "whyItMatters": "System cards are the broader version of model cards, and they try to describe the product rather than just the AI part.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "System card - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/System_card",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "algorithmic-bias",
+    "term": "Algorithmic bias",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Algorithmic bias is when a system produces unfairly different outcomes for different groups. It often comes from biased training data.",
+    "whyItMatters": "Algorithmic bias is the reason people worry that AI will repeat historical discrimination, and it is the most visible fairness problem.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Algorithmic bias - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Algorithmic_bias",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "discrimination",
+    "term": "Discrimination",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Discrimination in AI is when a system treats people differently based on a protected characteristic. It is the legal version of algorithmic bias.",
+    "whyItMatters": "Discrimination is where algorithmic bias becomes a legal problem, and it is why companies worry about lawsuits as much as bad press.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Discrimination - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Discrimination",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "cumulative-harm",
+    "term": "Cumulative harm",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "Cumulative harm is the total burden a group experiences from many small negative interactions. In AI it is often discussed in terms of representation.",
+    "whyItMatters": "Cumulative harm is the reason people argue about AI beyond one-off failures, because the pattern over time matters as much as any single output.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Cumulative harm - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Microaggression",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-assurance",
+    "term": "AI Assurance",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "AI Assurance is the process of checking that an AI system meets a standard. It is the verification step in governance.",
+    "whyItMatters": "AI Assurance is the part of governance that tries to be rigorous, and it is where companies try to prove their systems work as claimed.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI Assurance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AI_auditing",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "ai-standard",
+    "term": "AI Standard",
+    "collection": "Governance, Rights and Accountability",
+    "definitionPlain": "An AI Standard is a formal specification that a system must meet. It is the concrete rule behind the abstract idea of responsible AI.",
+    "whyItMatters": "AI Standards are the attempt to turn ethics into a checklist, and they are where governance becomes something a company can actually follow.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI Standard - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/ISO/IEC_JTC_1/SC_42",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ai-safety",
+    "term": "AI Safety",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "AI Safety is the field that tries to make AI systems behave as intended and avoid harm. It covers reliability, alignment, and preventing bad outcomes from capable systems.",
+    "whyItMatters": "AI Safety is the umbrella term people use when they worry AI might do something wrong, and it shapes how companies talk about risk.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "AI Safety - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/AI_safety",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "prompt-injection",
+    "term": "Prompt injection",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Prompt injection is when someone adds hidden instructions to an input to change how a model behaves. The model treats the injection as part of the prompt.",
+    "whyItMatters": "Prompt injection shows that language models are not just text processors; they can be tricked into ignoring the original task.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Prompt injection - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prompt_injection",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "indirect-prompt-injection",
+    "term": "Indirect prompt injection",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Indirect prompt injection is when the hidden instructions come from external content the model reads, such as a document or web page. The model does not know the instructions are not from the user.",
+    "whyItMatters": "Indirect injection is harder to spot because the bad instructions are buried in content the model is supposed to process.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Prompt injection - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Prompt_injection",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "jailbreak",
+    "term": "Jailbreak",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "A jailbreak is a prompt or technique that makes a model ignore its usual restrictions. It often gets the model to say things it was trained not to say.",
+    "whyItMatters": "Jailbreaks show that restrictions are not hard walls; they can be bypassed, which is why people argue about how much control is real.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Jailbreak (machine learning) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Jailbreak_(computer_science)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "adversarial-attack",
+    "term": "Adversarial attack",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "An adversarial attack is a small change to the input that makes a model behave incorrectly. The change is often invisible to people but large enough to fool the model.",
+    "whyItMatters": "Adversarial attacks show that models can be confident and wrong, and that the input matters as much as the training.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Adversarial machine learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Adversarial_machine_learning",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-leakage",
+    "term": "Data leakage",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Data leakage is when sensitive information from training data ends up in the model's output. It can happen through memorisation or through prompts.",
+    "whyItMatters": "Data leakage is the privacy risk people worry about when a model might repeat back something it saw during training.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data leakage (machine learning) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Leakage_(machine_learning)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "de-identification",
+    "term": "De-identification",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "De-identification is removing information that could identify a person from a dataset. It is often used before sharing data for research or training.",
+    "whyItMatters": "De-identification is the standard fix for privacy, but people argue about whether it is enough, especially with large datasets.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "De-identification - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/De-identification",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "privacy",
+    "term": "Privacy",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Privacy is the right to control personal information. In AI it often means deciding what data is collected, used, or shared.",
+    "whyItMatters": "Privacy is the reason people object to AI systems that collect too much data, and it is a legal concept as much as a technical one.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Privacy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Privacy",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "confidentiality",
+    "term": "Confidentiality",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Confidentiality is the obligation to keep information secret. In AI it often means protecting training data or user inputs from exposure.",
+    "whyItMatters": "Confidentiality is the contractual side of privacy, and it matters when companies promise not to share what they see.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Confidentiality - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Confidentiality",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "information-security",
+    "term": "Information security",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Information security is the practice of protecting data from unauthorised access or loss. In AI it covers training data, model weights, and user inputs.",
+    "whyItMatters": "Information security is the broader discipline that privacy and confidentiality sit inside, and it is why AI systems need more than just good intentions.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Information security - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Information_security",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "access-control",
+    "term": "Access control",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Access control is the system that decides who can see or use something. In AI it can mean who gets to query a model or access training data.",
+    "whyItMatters": "Access control is the practical mechanism behind privacy promises, and it is often the difference between a public demo and a private system.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Access control - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Access_control",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-minimization",
+    "term": "Data minimization",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Data minimization is the principle that a system should only collect what it actually needs. It is a rule against hoarding data just in case.",
+    "whyItMatters": "Data minimization is the counter to the idea that more data is always better, and it is a legal principle in some jurisdictions.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data minimization - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_minimization",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "differential-privacy",
+    "term": "Differential privacy",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Differential privacy is a mathematical technique that adds noise to data so individual records are hard to identify. It allows aggregate analysis without exposing people.",
+    "whyItMatters": "Differential privacy is the rigorous version of de-identification, and it is the standard when people want a provable privacy guarantee.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Differential privacy - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Differential_privacy",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "model-poisoning",
+    "term": "Model poisoning",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Model poisoning is when bad data is added to the training set to make the model behave incorrectly. The model learns the poisoned pattern as if it were real.",
+    "whyItMatters": "Model poisoning shows that training data quality matters, and it is a reason people worry about crowdsourced or scraped data.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Model poisoning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Backdoor_(computing)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "model-extraction",
+    "term": "Model extraction",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Model extraction is when someone reconstructs a model's behaviour by querying it many times. The goal is to approximate the model without having the weights.",
+    "whyItMatters": "Model extraction is the reason companies worry about their API being cloned, and it is a practical limit on how much value a public model provides.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Model extraction - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Model_extraction",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "supply-chain-security",
+    "term": "Supply chain security",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Supply chain security is the practice of checking that third-party components, data, or models are safe to use. It covers where things come from and whether they have been tampered with.",
+    "whyItMatters": "Supply chain security matters because AI systems are often built from many pieces, and a weak link can break the whole thing.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Supply chain security - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Supply_chain_security",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "threat-modelling",
+    "term": "Threat modelling",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Threat modelling is the process of identifying what could go wrong and how. It is a structured way to think about risks before they happen.",
+    "whyItMatters": "Threat modelling is the engineering discipline behind AI risk, and it is why some teams talk about failure modes in advance.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Threat model - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Threat_model",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "digital-replica",
+    "term": "Digital replica",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "A digital replica is a model trained to mimic a specific person, often from their voice or text. It can generate new content in their style.",
+    "whyItMatters": "Digital replicas raise consent questions, because the model behaves like a person who may not have agreed to it.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Digital replica - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/No_Fakes_Act",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "content-authenticity",
+    "term": "Content authenticity",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Content authenticity is the question of whether a piece of media is real or generated. It matters when people need to know if something was made by a person or a model.",
+    "whyItMatters": "Content authenticity is the core problem behind deepfakes, and it is why provenance and labelling are being discussed.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Deepfake - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Deepfake",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "incident-response",
+    "term": "Incident response",
+    "collection": "Safety, Security and Privacy",
+    "definitionPlain": "Incident response is the process for handling a failure after it happens. In AI it can mean debugging a bad output, fixing a leak, or explaining what went wrong.",
+    "whyItMatters": "Incident response is the part of AI reliability that happens after the fact, and it is often where teams learn the most.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Incident response - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Incident_response",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]

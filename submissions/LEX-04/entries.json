@@ -1,0 +1,322 @@
+[
+  {
+    "id": "training-data",
+    "term": "Training data",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Training data is the set of examples a model learns from before it is used. For language models, that usually means large amounts of text, sometimes paired with labels or filters.",
+    "whyItMatters": "Training data is where bias, gaps, and representation problems often start, because the model's habits are shaped by what it saw.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Training data - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Training_data",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "dataset",
+    "term": "Dataset",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "A dataset is an organised collection of data used to train, test, or evaluate a model. It can be text, images, audio, or another kind of material packaged for machine learning.",
+    "whyItMatters": "Datasets make AI work repeatable and comparable. People argue about datasets as much as models because the data shapes the result.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Dataset - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dataset",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-annotation",
+    "term": "Data annotation",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Data annotation is the work of adding labels or structured notes to raw data so a model can learn from it. It can mean tagging images, marking text, or scoring outputs.",
+    "whyItMatters": "Annotation is often invisible in the final product, but it decides a lot of what the model learns and who gets paid for that work.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data annotation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_annotation",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-quality",
+    "term": "Data quality",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Data quality is how fit for purpose the training or evaluation data is. It covers accuracy, completeness, representativeness, and whether the data matches the task.",
+    "whyItMatters": "The saying that garbage in, garbage out still applies. Better data can beat a bigger model, which is why quality gets debated.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data quality - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_quality",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "embedding",
+    "term": "Embedding",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "An embedding is a numeric representation of meaning that puts similar items close together. Language models use embeddings to compare words, phrases, and documents by position in a vector space.",
+    "whyItMatters": "Embeddings are how AI systems represent meaning mathematically, and they power search and recommendation behaviour people take for granted.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Embedding (word embedding) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Word_embedding",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "vector-database",
+    "term": "Vector database",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "A vector database stores embeddings and lets applications search them by similarity. It is built for retrieval by meaning rather than by keyword match.",
+    "whyItMatters": "Vector databases made meaning-based search practical at scale, and they sit behind many retrieval-augmented systems.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Vector database - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Vector_database",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "retrieval-augmented-generation",
+    "term": "Retrieval-augmented generation",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Retrieval-augmented generation is a technique where a model first fetches relevant information from external sources and then uses it to ground its answer. The model is not relying only on what it was trained on.",
+    "whyItMatters": "RAG is a common way to reduce hallucinations and add current information without retraining the model, though it adds moving parts.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks - arXiv",
+        "url": "https://arxiv.org/abs/2005.11401",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "fine-tuning",
+    "term": "Fine-tuning",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Fine-tuning is further training a pre-trained model on a narrower dataset so it behaves better for a specific task or style. It adjusts the model's weights rather than starting from scratch.",
+    "whyItMatters": "Fine-tuning is how people adapt a general model to a specific job, and it is a key point where proprietary data enters the system.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Fine-tuning (machine learning) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Fine-tuning_(machine_learning)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "synthetic-data",
+    "term": "Synthetic data",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Synthetic data is data generated by a computer rather than collected from the world. It is often used to add examples, fill gaps, or avoid privacy problems with real data.",
+    "whyItMatters": "Synthetic data raises the question of whether AI can train on AI-made data without quality slowly sliding, a debate reviewers will want to see handled honestly.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Synthetic data - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Synthetic_data",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "knowledge-graph",
+    "term": "Knowledge graph",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "A knowledge graph is a structured network of facts and the relationships between them. It stores knowledge as connected nodes and edges rather than as unstructured text.",
+    "whyItMatters": "Knowledge graphs offer a symbolic way to represent knowledge that contrasts with neural embeddings, and the contrast is part of the AI debate.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Knowledge graph - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-provenance",
+    "term": "Data provenance",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Data provenance is the record of where data came from and how it changed over time. It covers origin, ownership, and the chain of handling.",
+    "whyItMatters": "Provenance matters because people want to know whether the data behind AI was collected fairly and legally.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data provenance - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_provenance",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-lineage",
+    "term": "Data lineage",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Data lineage is the path data takes from its source through transformations to its current form. It tracks movement and processing steps.",
+    "whyItMatters": "Lineage is the practical cousin of provenance, and it helps teams explain what happened to data inside a pipeline.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data lineage - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_lineage",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "grounding",
+    "term": "Grounding",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Grounding means tying a model's answer to real evidence, such as a retrieved document or an observed fact. It is often used when a system wants to check a claim against a source.",
+    "whyItMatters": "Grounding is the fix people reach for when a model sounds confident but has no basis, and it is central to reliability talk.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "How Well Do Large Language Models Truly Ground? - arXiv",
+        "url": "https://arxiv.org/abs/2311.09069",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "semantic-search",
+    "term": "Semantic search",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Semantic search finds results by meaning rather than exact words. It uses embeddings to match intent, so a query can return relevant items even when the wording differs.",
+    "whyItMatters": "Semantic search changed expectations for search tools, and it is a plain-language window into how embeddings are used.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Semantic search - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Semantic_search",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "chunking",
+    "term": "Chunking",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Chunking is splitting text into smaller pieces before retrieval or training. The way the split is done can affect what a retrieval system finds.",
+    "whyItMatters": "Chunking sounds minor but it often decides whether a retrieval system works well, which surprises people who expect AI to read whole documents.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Retrieval-augmented generation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "retrieval",
+    "term": "Retrieval",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Retrieval is the step where a system fetches relevant information from an external store before producing an answer. It is the search half of a retrieval-augmented system.",
+    "whyItMatters": "Retrieval separates systems that only recall training from systems that can look something up, and that difference shapes trust.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Retrieval-augmented generation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "reranking",
+    "term": "Reranking",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Reranking is a second pass over retrieved results that scores them more carefully and changes the order. It is used to improve the best match after an initial retrieval.",
+    "whyItMatters": "Reranking shows that search quality often comes from layered steps, not one clever model, which changes how people judge AI search.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Learning to rank - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Learning_to_rank",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-pipeline",
+    "term": "Data pipeline",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "A data pipeline is the series of steps that moves and processes raw data into a usable form. It can include cleaning, labelling, and loading for training or analysis.",
+    "whyItMatters": "The pipeline is where a lot of the unglamorous work happens, and it often decides model quality more than the model itself.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Data pipeline - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Data_pipeline",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "transfer-learning",
+    "term": "Transfer learning",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Transfer learning is reusing what a model learned on one task to help it on a related task. Instead of training from zero, the model starts from an existing base.",
+    "whyItMatters": "Transfer learning explains why modern AI often starts from a general model and then specialises, which changes the cost and the data story.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Transfer learning - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Transfer_learning",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-contamination",
+    "term": "Data contamination",
+    "collection": "Data and Knowledge",
+    "definitionPlain": "Data contamination happens when test material leaks into training data, so a model may have already seen the evaluation. It makes benchmarks look better than they really are.",
+    "whyItMatters": "Contamination is why people distrust some AI benchmarks, and it is a simple way to explain why evaluation needs care.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Language model benchmark - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Language_model_benchmark",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]

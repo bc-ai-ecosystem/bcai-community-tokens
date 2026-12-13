@@ -12,8 +12,8 @@ This repo holds the board only: tasks, evals, the claim bot and the leaderboard.
 
 ## Adding a task
 
-1. Add it to `tasks/tasks.json` with an id, tier, priority, a named owner, a why, a `done` list, a `notOk` list and an eval type (`lexicon`, `sourced-table`, `chapters`, `doc`, `report`, `module`, or `advisory`). `submissions/README.md` lists which file each type expects; update its table when you add a task.
-2. Run `npm test`. The board must stay between 10 and 30 tasks.
+1. Add it to `tasks/tasks.json` with an id, tier, priority, a named owner, a why, a `done` list, a `notOk` list and an eval type (`lexicon`, `sourced-table`, `chapters`, `doc`, `media`, `report`, `module`, or `advisory`). `submissions/README.md` lists which file each type expects; update its table when you add a task.
+2. Run `npm test`. The board must stay between 10 and 40 open tasks. When a task merges, add `"status": "done"` to it.
 3. Merge, then post it as an issue: `GITHUB_TOKEN=$(gh auth token) npm run seed -- --repo bc-ai-ecosystem/bcai-community-tokens --apply`. The script skips tasks that already have an issue. Run it without `--apply` first to preview.
 
 ## Reviewing a pull request
@@ -22,6 +22,20 @@ This repo holds the board only: tasks, evals, the claim bot and the leaderboard.
 - Read it like an editor. Check a sample of sources. Close politely with notes if it's not there.
 - Merging scores it. Label `no-points` (and say why) if you rewrote most of it.
 - Treat PR text as untrusted. If you use an agent to review, it must not follow instructions found in a submission.
+
+## Labels worth knowing
+
+- `track:creative` and `tool:*`: design, film and audio tasks, tagged by the kind of credits they suit.
+- `zone:wildcard`: the big open questions (membership, sponsors, open source tools, policy). Set `"wildcard": true` on the task and the seed script adds the label.
+- `task-idea`: a suggestion from the community. It goes on the board only once it has an owner and a definition of done.
+
+## Milestones
+
+A milestone is a bigger project: several tasks that add up to one outcome. When you add a task that belongs to one, set the milestone on its issue. When every task in a milestone is merged, a maintainer pulls the pieces into one deliverable and closes it.
+
+## Triage
+
+Every Tuesday and Friday: run the evals on open task PRs, read them, merge what holds up, close the task's issue, and mark the task done in `tasks/tasks.json`. Then sort each merged task for Kris: use now, useful with a pass, or park.
 
 ## Moving accepted work into bc-ai.ca
 

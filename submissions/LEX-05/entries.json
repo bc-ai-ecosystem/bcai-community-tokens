@@ -1,0 +1,322 @@
+[
+  {
+    "id": "evaluation",
+    "term": "Evaluation",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Evaluation is the process of measuring how well a model performs on a task. It can mean a benchmark score, a human review, or a test against specific criteria.",
+    "whyItMatters": "Evaluation is how people decide whether an AI system is good enough, but the method changes the answer, so the word covers a lot of ground.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Model evaluation - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Model_evaluation",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "benchmark",
+    "term": "Benchmark",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "A benchmark is a standard test used to compare model performance. It gives a number people can use to say one model is better than another on a defined task.",
+    "whyItMatters": "Benchmarks drive AI rankings, but they also drive the argument about what people actually measure, because a benchmark score is not the same as real-world usefulness.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Language model benchmark - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Language_model_benchmark",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "validation",
+    "term": "Validation",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Validation is checking a model against data it was not trained on, to see how it generalises. It sits between training and final testing.",
+    "whyItMatters": "Validation is the step that catches overfitting, but people often blur it with testing, which makes the boundary hard to explain plainly.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Training, validation, and test data sets - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Training,_validation,_and_test_data_sets",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "test-set",
+    "term": "Test set",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "A test set is a held-out set of examples used to score a model after training. It is supposed to stay separate from the training data.",
+    "whyItMatters": "The test set is the basis of benchmark numbers, but contamination can blur the line between training and test, which is why people argue about the scores.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Language model benchmark - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Language_model_benchmark",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "hallucination",
+    "term": "Hallucination",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "A hallucination is when a model produces information that is false or made up but presented confidently. It is a common failure mode of language models.",
+    "whyItMatters": "Hallucination is the word people use when AI sounds right but is wrong, and it is the main reason reliability gets discussed outside research circles.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Hallucination (artificial intelligence) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Hallucination_(artificial_intelligence)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "model-drift",
+    "term": "Model drift",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Model drift is when a model's performance changes over time because the world changed. The model itself is fixed; the data around it moved.",
+    "whyItMatters": "Drift explains why models that worked well can slowly fail, and it is a reason people talk about monitoring rather than one-time testing.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Concept drift - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Concept_drift",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "data-drift",
+    "term": "Data drift",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Data drift is when the input data a model sees changes from what it was trained on. The shift can be gradual or sudden.",
+    "whyItMatters": "Data drift is the measurable cause behind model drift, and it is why teams track input distributions rather than only output quality.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Dataset shift - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Dataset_shift",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "red-teaming",
+    "term": "Red teaming",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Red teaming is testing a model by trying to break it on purpose. People probe for failures, bad behaviour, and unsafe outputs before release.",
+    "whyItMatters": "Red teaming turns evaluation into an active search for problems, which is different from scoring a model on a fixed test.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Red team - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_team",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "robustness",
+    "term": "Robustness",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Robustness is how well a model holds up when the input changes slightly or unexpectedly. A robust model does not fail just because the wording or setting shifts.",
+    "whyItMatters": "Robustness is the opposite of brittleness, and it is a simple way to talk about whether a model can be trusted outside a controlled test.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Robustness (computer science) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Robustness_(computer_science)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "guardrail",
+    "term": "Guardrail",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "A guardrail is a rule or filter added to a system to block bad or unsafe output. It is a control layered around a model rather than a change to the model itself.",
+    "whyItMatters": "Guardrails are how products try to make models behave, and they show that the final system is often more than the raw model.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Guardrail (AI) - IBM",
+        "url": "https://www.ibm.com/think/topics/ai-guardrails",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "observability",
+    "term": "Observability",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Observability is the ability to see what a system is doing in production. It means tracking inputs, outputs, and failures rather than assuming the model still works.",
+    "whyItMatters": "Observability shifts the focus from a one-time score to ongoing monitoring, which matters once a model is live.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Observability - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Observability",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "calibration",
+    "term": "Calibration",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Calibration is how well a model's confidence matches its actual accuracy. A calibrated model is right about 70 percent of the time when it says 70 percent.",
+    "whyItMatters": "Calibration is the honest version of confidence, and it is often missing from models that sound certain but are not.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Calibration (statistics) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Calibration_(statistics)",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "precision",
+    "term": "Precision",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Precision is the share of positive predictions that were actually correct. High precision means few false alarms.",
+    "whyItMatters": "Precision matters when a false alarm is costly, and it is one half of the tradeoff people discuss when they say a model is too cautious or too loose.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Precision and recall - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "recall",
+    "term": "Recall",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Recall is the share of actual positive cases the model found. High recall means few misses.",
+    "whyItMatters": "Recall matters when a miss is costly, and it is the other half of the precision tradeoff that shapes how a model is tuned.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Precision and recall - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Precision_and_recall",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "false-positive",
+    "term": "False positive",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "A false positive is when a model says yes but the answer should be no. It is a correct negative incorrectly flagged as positive.",
+    "whyItMatters": "False positives are the errors people notice first, and they shape how often a tool feels annoying or trustworthy.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Signal detection theory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Signal_detection_theory",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "false-negative",
+    "term": "False negative",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "A false negative is when a model says no but the answer should be yes. It is a real positive the model missed.",
+    "whyItMatters": "False negatives are quieter errors, and they matter most when missing something is worse than a false alarm.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Signal detection theory - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Signal_detection_theory",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "accuracy",
+    "term": "Accuracy",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Accuracy is the share of predictions a model got right. It is simple to state but can hide problems when the classes are uneven.",
+    "whyItMatters": "Accuracy is the number people quote, and it is also the number that misleads when the test data is imbalanced.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Accuracy and precision - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Accuracy_and_precision",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "reliability",
+    "term": "Reliability",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Reliability is how consistently a model behaves the same way on similar inputs. It is about predictability, not just one good answer.",
+    "whyItMatters": "Reliability is what people mean when they say an AI tool is not ready for real use, and it is the summary word for the whole collection.",
+    "status": "evolving",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Reliability engineering - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Reliability_engineering",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "regression-testing",
+    "term": "Regression testing",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Regression testing is re-running old tests after a change to make sure nothing broke. In AI it can mean checking that a new model version did not get worse.",
+    "whyItMatters": "Regression testing borrows a software idea, and it shows that AI reliability is partly an engineering discipline, not only a research one.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Regression testing - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Regression_testing",
+        "accessed": "2026-12-11"
+      }
+    ]
+  },
+  {
+    "id": "uncertainty",
+    "term": "Uncertainty",
+    "collection": "Evaluation and Reliability",
+    "definitionPlain": "Uncertainty is how much a model is unsure about its own answer. It is often expressed as a probability or a confidence score.",
+    "whyItMatters": "Uncertainty is the honest signal that a model does not know, and people often want it even when the model sounds certain.",
+    "status": "stable",
+    "editorialState": "draft",
+    "sources": [
+      {
+        "title": "Uncertainty quantification - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Uncertainty_quantification",
+        "accessed": "2026-12-11"
+      }
+    ]
+  }
+]

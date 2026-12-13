@@ -23,7 +23,8 @@ export function computeBoard(prs, { tasks, tiers }, { hallOfFame = [], claims = 
 
   for (const pr of merged) {
     const d = parseDisclosure(pr.body);
-    const taskId = d.Task?.match(/[A-Z]{2,4}-\d{2}/)?.[0];
+    // Task line first; fall back to a task id at the start of the PR title.
+    const taskId = d.Task?.match(/[A-Z]{2,4}-\d{2}/)?.[0] ?? pr.title?.match(/^\s*([A-Z]{2,4}-\d{2})\b/)?.[1];
     const task = taskId && byId.get(taskId);
     if (!task || task.eval === 'advisory') continue;
     if (credited.has(taskId)) continue; // one credit per task: no farming the same job twice
@@ -45,7 +46,7 @@ export function computeBoard(prs, { tasks, tiers }, { hallOfFame = [], claims = 
     const p = people.get(c.author) ?? { login: c.author, points: 0, tasks: 0, local: 0, lastMerged: '' };
     p.points += c.points;
     p.tasks += 1;
-    if (c.ranOn === 'local' || c.ranOn === 'both') p.local += 1;
+    if (/local|both/.test(c.ranOn)) p.local += 1;
     p.lastMerged = c.mergedAt > p.lastMerged ? c.mergedAt : p.lastMerged;
     people.set(c.author, p);
 
@@ -149,6 +150,7 @@ async function fetchMergedPrs(repo, token) {
         author: pr.user?.login,
         mergedAt: pr.merged_at,
         body: pr.body ?? '',
+        title: pr.title ?? '',
         labels: (pr.labels ?? []).map((l) => l.name),
       });
     }

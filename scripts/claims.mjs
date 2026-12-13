@@ -2,7 +2,6 @@
 // The GitHub workflow (github/workflows/claims.yml) feeds these real data and acts on the answer.
 
 export const CLAIM_HOURS = 72;
-export const COOLDOWN = { rejected: 3, days: 30, pauseDays: 7 };
 const MARKER = /<!-- claim:([A-Za-z0-9-]+):(\d{4}-\d{2}-\d{2}T[\d:.]+Z) -->/;
 
 export function claimMarker(login, at) {
@@ -16,7 +15,7 @@ export function readMarker(text) {
 
 // command: the first line of the comment, trimmed. Only exact commands count,
 // so text pasted into a comment by someone's agent can't trigger anything.
-export function decideClaim({ command, commenter, issue, openClaims = 0, rejectedRecently = 0, now = new Date() }) {
+export function decideClaim({ command, commenter, issue, now = new Date() }) {
   const labels = new Set(issue.labels ?? []);
   if (!['/claim', '/unclaim'].includes(command)) return { action: 'ignore' };
   if (issue.state !== 'open' || !labels.has('community-task')) return { action: 'ignore' };
@@ -31,15 +30,6 @@ export function decideClaim({ command, commenter, issue, openClaims = 0, rejecte
   }
   if ((issue.assignees ?? []).length) {
     return { action: 'refuse', message: `Already claimed by @${issue.assignees[0]}. Claims lapse after ${CLAIM_HOURS} hours with no draft PR, so check back.` };
-  }
-  if (openClaims > 0) {
-    return { action: 'refuse', message: `@${commenter} you already hold a claim. One at a time: finish it or /unclaim it first.` };
-  }
-  if (rejectedRecently >= COOLDOWN.rejected) {
-    return {
-      action: 'refuse',
-      message: `@${commenter} ${rejectedRecently} of your PRs closed unmerged in the last ${COOLDOWN.days} days, so claims are paused for ${COOLDOWN.pauseDays} days. Use the time to read the evals.`,
-    };
   }
   const at = now.toISOString();
   const due = new Date(now.getTime() + CLAIM_HOURS * 3600 * 1000).toISOString().slice(0, 16).replace('T', ' ');

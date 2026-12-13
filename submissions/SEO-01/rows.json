@@ -1,0 +1,142 @@
+[
+  {
+    "url": "https://bc-ai.ca",
+    "issue": "description-too-long",
+    "current": "BC + AI Ecosystem Association is British Columbia's member-powered nonprofit AI community, connecting 300+ members through events and hands-on programs.",
+    "proposed": "BC + AI is a member-powered nonprofit AI community in British Columbia. We run meetups and hands-on programs across Vancouver and the Fraser Valley.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/resources",
+    "issue": "description-too-long",
+    "current": "A free local AI book, practical guides, reading lists, tools, archives, and positions from the BC + AI community. Find a project, a source, or a place to start.",
+    "proposed": "Free AI guides, reading lists and tools from the BC + AI community. Find a project, a source, or a place to start learning.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/fellowship",
+    "issue": "description-too-short",
+    "current": "Explore Jacob Ortiz's Archive Argues With Itself and Daniel Shavit's Tale of a City, two open-source projects from BC + AI and Internet Archive Canada.",
+    "proposed": "BC + AI Fellowship: open-source AI projects by Jacob Ortiz and Daniel Shavit, made with Internet Archive Canada. Explore the code and what they teach.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/podcast",
+    "issue": "description-too-short",
+    "current": "Recordings from Vancouver AI meetups and other BC + AI community nights, hosted by Kris Kr\u00fcg.",
+    "proposed": "Listen to recordings from Vancouver AI meetups and other BC + AI community nights, hosted by Kris Kr\u00fcg. Full evenings and individual talks.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/contact",
+    "issue": "description-too-short",
+    "current": "How to reach the BC + AI Ecosystem Association for partnerships, sponsorship, press, access, and community questions.",
+    "proposed": "Contact the BC + AI Ecosystem Association for partnership, sponsorship, press, access, and community questions. Find the right contact here.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/faq",
+    "issue": "description-too-short",
+    "current": "Quick answers about why BC + AI exists, membership, events, certification programs, and organization structure.",
+    "proposed": "Quick answers about BC + AI: why we exist, how membership works, what events and certification programs are on offer, and how the organization is run.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/news",
+    "issue": "description-too-short",
+    "current": "Evergreen analysis, long-form essays, event recaps, program news, and from the BC + AI Ecosystem.",
+    "proposed": "Read evergreen analysis, long-form essays, event recaps, program news, and community responses from the BC + AI Ecosystem Association.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/volunteer",
+    "issue": "description-too-short",
+    "current": "Help make the BC + AI gatherings happen: check-in, room setup, A/V, photos, socials, speaker support. A couple of hours a month and a front-row seat.",
+    "proposed": "Volunteer at BC + AI events: help with check-in, room setup, A/V, photos, socials, or speaker support. A couple of hours a month and a front-row seat.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/affiliations",
+    "issue": "description-too-short",
+    "current": "BC + AI is a member of VIATEC and the Victoria Data Society, two technology and community networks on Vancouver Island.",
+    "proposed": "BC + AI is a member of VIATEC and the Victoria Data Society, two technology and community networks on Vancouver Island. See how we connect.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/tip-line",
+    "issue": "description-too-short",
+    "current": "Send BC + AI a news lead or story idea about how AI is being built, used, or governed in British Columbia.",
+    "proposed": "Send BC + AI a news lead or story idea about how AI is being built, used, or governed in British Columbia. Share what you know.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/youth-access-fund",
+    "issue": "description-too-short",
+    "current": "BC + AI's Youth Access Fund helps young people access robotics, math, AI and creative technology programs.",
+    "proposed": "BC + AI's Youth Access Fund helps young people access robotics, math, AI, and creative technology programs they might not otherwise reach.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/certification/local-ai-fundamentals",
+    "issue": "description-too-short",
+    "current": "Build a local AI agent in six weeks. Run a model offline, give it memory and tools, and shape it to sound like you.",
+    "proposed": "Build a local AI agent in six weeks. Run a model offline, give it memory and tools, and shape it to your work. No cloud needed.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/certification/animation-accelerator",
+    "issue": "description-too-short",
+    "current": "Finish an AI-assisted animated short with live direction and critique, online or in a one-day Vancouver intensive.",
+    "proposed": "Finish an AI-assisted animated short with live direction and critique. Study online or join a one-day Vancouver intensive with a working crew.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/events/build-night",
+    "issue": "description-too-short",
+    "current": "One local problem. One evening. One working demo. A builder-first, open Vancouver AI pilot from BC + AI.",
+    "proposed": "One local problem, one evening, one working demo. A builder-first open pilot from BC + AI. Bring a laptop and an idea you want to test.",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/certification",
+    "issue": "title-too-long",
+    "current": "AI courses and certification in Vancouver and B.C. \u00b7 BC + AI",
+    "proposed": "AI Certification Courses in BC \u00b7 BC + AI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/resources/training-your-own-models",
+    "issue": "title-too-long",
+    "current": "Train Your Own AI Models: Free Book by Jeremy Bayley \u00b7 BC + AI",
+    "proposed": "Train Your Own AI Models: Free Book \u00b7 BC + AI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/design-guidelines",
+    "issue": "title-too-long",
+    "current": "Design Guidelines \u00b7 Building on the BC + AI System \u00b7 BC + AI",
+    "proposed": "Design Guidelines \u00b7 BC + AI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/press-kit",
+    "issue": "title-too-long",
+    "current": "Press Kit \u00b7 Brand and Media Guide \u00b7 BC + AI",
+    "proposed": "Press Kit \u00b7 BC + AI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/resources/ai-ethics-reading-list",
+    "issue": "title-too-long",
+    "current": "AI ethics reading list. \u00b7 BC + AI",
+    "proposed": "AI Ethics Reading List \u00b7 BC + AI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "url": "https://bc-ai.ca/resources/animation-accelerator",
+    "issue": "title-too-long",
+    "current": "AI Animation Accelerator field guide. \u00b7 BC + AI",
+    "proposed": "AI Animation Field Guide \u00b7 BC + AI",
+    "accessed": "2026-12-11"
+  }
+]

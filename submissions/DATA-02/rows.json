@@ -1,0 +1,142 @@
+[
+  {
+    "videoId": "V8oyXqBAuuc",
+    "summary": "Kevin Friel and Kris Krug discuss AI video production tools at CloudSummit Vancouver. Friel explains how DaVinci Resolve's free tier now includes features that used to cost $1,700, and how AI can fix audio mistakes like music bleeding over speech. They argue the tech should bring joy, not just seriousness.",
+    "primaryTopic": "film",
+    "sourceUrl": "https://www.youtube.com/watch?v=V8oyXqBAuuc",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "QpFCGBJ5Jbs",
+    "summary": "Philippe Pasquier from SFU's Metacreation Lab explains participatory design in AI music generation. He argues artists should be involved from the start, not just at the end. The lab works with companies like Steinberg and Teenage Engineering, and Pasquier believes AI should augment artists, not replace them.",
+    "primaryTopic": "mind",
+    "sourceUrl": "https://www.youtube.com/watch?v=QpFCGBJ5Jbs",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "mVVmf0_zfEc",
+    "summary": "Gabriel George Sr. of the Slayamish Nation gives a welcome at Vancouver AI meetup #16. He shares Indigenous teachings about prophecy: a web covering the world (the internet), and people rising again when the eagle landed on the moon. He connects colonization, language loss, and community resilience.",
+    "primaryTopic": "ethics",
+    "sourceUrl": "https://www.youtube.com/watch?v=mVVmf0_zfEc",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "dE8HdDaVvAM",
+    "summary": "Patrick Penfold presents grassroots AI research published with UBC's Cedar cluster. He argues community is essential: we are not lone wolves, and values must be shared. Kris Krug adds that this kind of work helps legitimize and fund the community's creative industries accelerator ambitions.",
+    "primaryTopic": "meetups",
+    "sourceUrl": "https://www.youtube.com/watch?v=dE8HdDaVvAM",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "kXsheUv7YC4",
+    "summary": "Community announcements at Vancouver AI meetup. Riv and Matthew Schwarzman present their Surrey AI meetup spin-off, now at the Legion building. They emphasize circle-time conversation over panels. The group also marks a tragic Filipino festival with a moment of silence.",
+    "primaryTopic": "meetups",
+    "sourceUrl": "https://www.youtube.com/watch?v=kXsheUv7YC4",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "kcrL9HMupbE",
+    "summary": "A montage from Vancouver AI meetup #16: Indigenous welcome by Gabriel George Sr., a song of thanksgiving, and Kris Krug arguing Vancouver has builder talent. He asks whether a sandwich needs ingredients to qualify, using it as a metaphor for community boundaries.",
+    "primaryTopic": "meetups",
+    "sourceUrl": "https://www.youtube.com/watch?v=kcrL9HMupbE",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "GLKfNwB8mzE",
+    "summary": "A data storytelling project uses three AI agents to explore whether a hot dog is a sandwich. The pipeline runs quantitative analysis, natural language understanding, and visualization. The verdict: a hot dog is not a sandwich, but it remains highly controversial. Users can classify their own food images.",
+    "primaryTopic": "data",
+    "sourceUrl": "https://www.youtube.com/watch?v=GLKfNwB8mzE",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "Mk9hPwR3wCs",
+    "summary": "A demo of AI-powered data storytelling apps built with Flask. The presenter shows how survey data becomes interactive web apps with agent-driven analysis. Characters from The Hitchhiker's Guide to the Galaxy are generated, and users can ask questions about demographics and get on-the-fly analysis.",
+    "primaryTopic": "data",
+    "sourceUrl": "https://www.youtube.com/watch?v=Mk9hPwR3wCs",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "gzhzap5c_HQ",
+    "summary": "Steve Jones walks through his AI hackathon process: using ChatGPT to categorize survey responses, Midjourney for images, and multiple video generation tools (Kling, Sora, Google Veo, Runway). He shows how each tool has strengths and weaknesses for different scenes.",
+    "primaryTopic": "film",
+    "sourceUrl": "https://www.youtube.com/watch?v=gzhzap5c_HQ",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "orK6Nnc5oEU",
+    "summary": "Analysis of a lunch combo survey produces four AI-generated personas: the Structural Absolutist, the Broad Inclusionist, the Contextual Pragmatist, and the Intentionalist. The presenter argues these synthetic personas model how people reason and frame the world, useful for product teams.",
+    "primaryTopic": "data",
+    "sourceUrl": "https://www.youtube.com/watch?v=orK6Nnc5oEU",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "szFaO-_saYw",
+    "summary": "Swati Raika's hackathon entry turns 500+ survey responses about hot dogs into a comic storyboard. The pipeline takes a CSV file and generates comic strips automatically. Characters are derived from survey participants, and the story follows a trial where a hot dog argues it is a sandwich.",
+    "primaryTopic": "data",
+    "sourceUrl": "https://www.youtube.com/watch?v=szFaO-_saYw",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "xMtP4b9s3OI",
+    "summary": "A quick demo of an interactive choice-driven chart. Users make choices about food classification, and the chart updates to show popular views versus traditional views. The presenter notes a hover bug caused by grid layout but says the interaction works.",
+    "primaryTopic": "data",
+    "sourceUrl": "https://www.youtube.com/watch?v=xMtP4b9s3OI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "DvH_-WE0Gx8",
+    "summary": "A Vancouver AI foodie debates hackathon presentation on food categorization. 29% say hot dogs are sandwiches, but that climbs to 44% if the bun is torn. 64% argue a taco is never a sandwich. The data shows consistency matters more than ingredients when classifying food.",
+    "primaryTopic": "data",
+    "sourceUrl": "https://www.youtube.com/watch?v=DvH_-WE0Gx8",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "4RB_YT26dOM",
+    "summary": "Lionel Ringenbach, an experimental software artist, explains how he left a 15-year software engineering career to pursue creative coding. His project Microlog uses photogrammetry to create 3D mushroom models. He now builds interactive AI applications like CompoVision, which generates images from hand gestures without words.",
+    "primaryTopic": "film",
+    "sourceUrl": "https://www.youtube.com/watch?v=4RB_YT26dOM",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "9tgbeJBGKwY",
+    "summary": "Peter-Lucas Jones from Aoteaearoa (New Zealand) discusses Māori language preservation. His community started a tribal radio station in 1990, developed the first Indigenous language speech recognition by 2018, and created a data license for sovereignty. He argues language is the carrier of culture and worldview.",
+    "primaryTopic": "ethics",
+    "sourceUrl": "https://www.youtube.com/watch?v=9tgbeJBGKwY",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "axVFBjvLEQw",
+    "summary": "A March 2025 Vancouver AI meetup recap: multiple speakers cover AI consciousness, emotions, and the trade-off between convenience and privacy. Ethan Mollis argues the future of communication is video and the future of video is AI co-intelligence. The group formed a Mind AI and Consciousness working group.",
+    "primaryTopic": "meetups",
+    "sourceUrl": "https://www.youtube.com/watch?v=axVFBjvLEQw",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "QVV6mFE4woo",
+    "summary": "Kris Krug and Andrew Reed discuss a data storytelling hackathon. Reed is in market research and sees the Vancouver AI community as a diverse group of creators. They agree to run the hackathon four times, using proprietary survey data about hot dogs and sandwiches as the challenge.",
+    "primaryTopic": "data",
+    "sourceUrl": "https://www.youtube.com/watch?v=QVV6mFE4woo",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "R10Zmi3r5vI",
+    "summary": "Brittney Smaila explores the teleportation paradox: if a machine scans and recreates you on Mars, are you the original or the copy? She uses a thought experiment about a malfunctioning machine that creates a duplicate without destroying the original, then asks which one is really you.",
+    "primaryTopic": "mind",
+    "sourceUrl": "https://www.youtube.com/watch?v=R10Zmi3r5vI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "vMeFDUGIlUI",
+    "summary": "Sissi Wang presents her consulting practice Exponential Studio. She argues organizations should unleash human potential, not suppress it. She identifies two megatrends: exponential technology (AI, nanotech, quantum) and consciousness awakening. She spent 16 years in corporate before this shift.",
+    "primaryTopic": "startups",
+    "sourceUrl": "https://www.youtube.com/watch?v=vMeFDUGIlUI",
+    "accessed": "2026-12-11"
+  },
+  {
+    "videoId": "0_Bz1Zk-MSk",
+    "summary": "A Vancouver AI meetup exploring consciousness and creativity. Speakers discuss control vectors, exponential technology, and what it means to be human in the age of AI. The tone is philosophical, with brief segments on brain cells, behavior, and why we do what we do.",
+    "primaryTopic": "mind",
+    "sourceUrl": "https://www.youtube.com/watch?v=0_Bz1Zk-MSk",
+    "accessed": "2026-12-11"
+  }
+]
