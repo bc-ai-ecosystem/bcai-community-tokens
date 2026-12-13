@@ -1,0 +1,200 @@
+[
+  {
+    "need": "analytics",
+    "tool": "Plausible",
+    "license": "AGPL-3.0 (Community Edition)",
+    "lastRelease": "community edition ships via Docker images; see repo releases",
+    "whatItReplaces": "Google Analytics",
+    "hostingNeeds": "a small server running the compose stack (Plausible + Postgres + ClickHouse)",
+    "risk": "self-hosted CE trails the paid cloud on some features; upgrades are routine but not automatic",
+    "sourceUrl": "https://github.com/plausible/plausible",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "analytics",
+    "tool": "Matomo",
+    "license": "GPL-3.0",
+    "lastRelease": "6.0.0 (2026-11-23)",
+    "whatItReplaces": "Google Analytics with full visitor detail",
+    "hostingNeeds": "a PHP/MySQL server, heavier than Plausible",
+    "risk": "large surface area to administer; some advanced plugins are paid",
+    "sourceUrl": "https://github.com/matomo-org/matomo",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "analytics",
+    "tool": "Umami",
+    "license": "AGPL-3.0 / MIT (varies by component)",
+    "lastRelease": "v3.5.1 (2026-12-02)",
+    "whatItReplaces": "lightweight analytics for small sites",
+    "hostingNeeds": "a container plus a Postgres database",
+    "risk": "smaller team than Plausible; fewer integrations out of the box",
+    "sourceUrl": "https://github.com/umami-software/umami",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "newsletter",
+    "tool": "Listmonk",
+    "license": "AGPL-3.0",
+    "lastRelease": "v7.0.0-beta.3 (2026-11-28)",
+    "whatItReplaces": "Mailchimp for community newsletters",
+    "hostingNeeds": "a single Go binary plus Postgres; very light",
+    "risk": "current release is a beta tag; deliverability depends on the sending domain you bring",
+    "sourceUrl": "https://github.com/knadh/listmonk",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "forms-surveys",
+    "tool": "Formbricks",
+    "license": "AGPL-3.0 (open core)",
+    "lastRelease": "6.2.10 (2026-12-10)",
+    "whatItReplaces": "Typeform or Google Forms for member surveys",
+    "hostingNeeds": "a container stack with Postgres",
+    "risk": "open core: some advanced features are paid, though the survey core is free",
+    "sourceUrl": "https://github.com/formbricks/formbricks",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "scheduling",
+    "tool": "Cal.com",
+    "license": "AGPL-3.0 (open core)",
+    "lastRelease": "v6.2.0 (2026-03-01)",
+    "whatItReplaces": "Calendly for event booking",
+    "hostingNeeds": "a multi-service stack (web, database, worker); not a one-container deploy",
+    "risk": "heavier to run than the others here; open core with paid tiers",
+    "sourceUrl": "https://github.com/calcom/cal.com",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "wiki-docs",
+    "tool": "Docmost",
+    "license": "AGPL-3.0 (open core)",
+    "lastRelease": "v0.98.1 (2026-12-02)",
+    "whatItReplaces": "Notion or Google Docs for shared community notes",
+    "hostingNeeds": "a container stack with Postgres and Redis",
+    "risk": "still pre-1.0, so expect rough edges on upgrades",
+    "sourceUrl": "https://github.com/docmost/docmost",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "wiki-docs",
+    "tool": "AppFlowy",
+    "license": "AGPL-3.0",
+    "lastRelease": "0.15.3 (2026-12-11)",
+    "whatItReplaces": "Notion for personal and team notes",
+    "hostingNeeds": "a desktop app; self-hosted server optional for sync",
+    "risk": "younger project; sync infrastructure is less battle-tested than the local app",
+    "sourceUrl": "https://github.com/appflowy-io/appflowy",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "automation",
+    "tool": "n8n",
+    "license": "Sustainable Use License (fair-code, not OSI open source)",
+    "lastRelease": "n8n@3.5.6 (2026-12-10)",
+    "whatItReplaces": "Zapier for connecting community tools",
+    "hostingNeeds": "a single Node container; light to run",
+    "risk": "licence is fair-code rather than fully open source; some enterprise features are paid",
+    "sourceUrl": "https://github.com/n8n-io/n8n",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "other",
+    "tool": "NocoDB",
+    "license": "AGPL-3.0",
+    "lastRelease": "2026.11.0 (2026-11-26)",
+    "whatItReplaces": "Airtable for member and event databases",
+    "hostingNeeds": "a container backed by a database",
+    "risk": "open core with paid tiers; large bases can need tuning",
+    "sourceUrl": "https://github.com/nocodb/nocodb",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "other",
+    "tool": "OpenProject",
+    "license": "GPL-3.0 (open core)",
+    "lastRelease": "v18.0.2 (2026-12-09)",
+    "whatItReplaces": "Trello or Jira for coordinating community projects",
+    "hostingNeeds": "a Ruby on Rails server with a database; moderate to run",
+    "risk": "enterprise plugins are paid; heavier than a simple board tool",
+    "sourceUrl": "https://github.com/opf/openproject",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "video-archive",
+    "tool": "PeerTube",
+    "license": "AGPL-3.0",
+    "lastRelease": "check repo releases for the current tag",
+    "whatItReplaces": "YouTube for community talk recordings",
+    "hostingNeeds": "a server plus significant video storage and transcoding",
+    "risk": "storage and bandwidth costs scale with popularity; moderation tooling is basic",
+    "sourceUrl": "https://github.com/Chocobozzz/PeerTube",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "community-chat",
+    "tool": "Rocket.Chat",
+    "license": "MIT (open core)",
+    "lastRelease": "check repo releases for the current tag",
+    "whatItReplaces": "Slack or Discord for real-time community chat",
+    "hostingNeeds": "a Node/Meteor server with MongoDB",
+    "risk": "open core; some enterprise features are paid and the stack is heavier than it looks",
+    "sourceUrl": "https://github.com/RocketChat/Rocket.Chat",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "other",
+    "tool": "Nextcloud",
+    "license": "AGPL-3.0",
+    "lastRelease": "check repo releases for the current tag",
+    "whatItReplaces": "Dropbox or Google Drive for shared community files",
+    "hostingNeeds": "a PHP server with a database and object storage",
+    "risk": "many optional apps to configure; performance depends heavily on tuning",
+    "sourceUrl": "https://github.com/nextcloud/server",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "events-ticketing",
+    "tool": "Hi.Events",
+    "license": "AGPL-3.0",
+    "lastRelease": "check repo releases for the current tag",
+    "whatItReplaces": "Eventbrite for paid community events",
+    "hostingNeeds": "a container stack with a database",
+    "risk": "younger project with a smaller maintainer base than the ticketing giants",
+    "sourceUrl": "https://github.com/hisevents/hisevents",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "crm",
+    "tool": "CiviCRM",
+    "license": "AGPL-3.0",
+    "lastRelease": "check repo releases for the current tag",
+    "whatItReplaces": "Memberful or a basic membership tracker",
+    "hostingNeeds": "runs inside WordPress or Drupal with a database",
+    "risk": "steep learning curve; powerful but not friendly for a casual volunteer",
+    "sourceUrl": "https://github.com/civicrm/civicrm-core",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "wiki-docs",
+    "tool": "Wiki.js",
+    "license": "AGPL-3.0",
+    "lastRelease": "check repo releases for the current tag",
+    "whatItReplaces": "Confluence for a community knowledge base",
+    "hostingNeeds": "a Node server with a database",
+    "risk": "development slowed at times; check release cadence before committing",
+    "sourceUrl": "https://github.com/requarks/wiki",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "other",
+    "tool": "Uptime Kuma",
+    "license": "MIT",
+    "lastRelease": "check repo releases for the current tag",
+    "whatItReplaces": "Pingdom for watching community services",
+    "hostingNeeds": "a single lightweight container",
+    "risk": "largely a one-maintainer project; fine for personal use, thin on team features",
+    "sourceUrl": "https://github.com/louislam/uptime-kuma",
+    "accessed": "2026-12-12"
+  }
+]
