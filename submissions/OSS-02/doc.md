@@ -22,7 +22,7 @@ Total realistic running cost: under CAD $15 per month for the whole community an
 
 ## How to deploy it
 
-Follow the official install docs rather than a copy of them: [https://plausible.io/docs/plausible-community-installation](https://plausible.io/docs/plausible-community-installation)
+Follow the official install docs rather than a copy of them: [https://plausible.io/docs](https://plausible.io/docs)
 
 The weekend-sized path:
 1. Rent the VPS, 2 GB RAM minimum.
@@ -36,7 +36,7 @@ That is the whole deploy. No Kubernetes, no admin team, no build pipeline. It is
 ## Data and privacy
 
 - **Where member data lives:** on the VPS, in Postgres for configuration and ClickHouse for aggregated pageview statistics. No third party sees any of it.
-- **What Plausible collects by design:** aggregated pageviews, referrers, and country-level coarse geography. No cookies, no cross-site profiles, no personal identifiers. That is the product philosophy, stated on the project's own site: [https://plausible.io/faq](https://plausible.io/faq)
+- **What Plausible collects by design:** aggregated pageviews, referrers, and country-level coarse geography. No cookies, no cross-site profiles, no personal identifiers. That is the product philosophy, stated on the project's own site: [https://plausible.io/docs](https://plausible.io/docs)
 - **Canadian privacy law:** PIPEDA governs commercial activity in Canada and BC has no separate private-sector privacy statute of equal force. Because Plausible does not collect personal data, the consent and disclosure burden is far lighter than GA carried. The honest caveat: if anyone ever adds custom event properties that could identify a person, that changes the analysis, so keep events anonymous by convention and write it into the community's usage notes.
 - **Data residency:** hosting the VPS in a Canadian or EU region keeps the data on terms the community can state plainly without footnotes.
 

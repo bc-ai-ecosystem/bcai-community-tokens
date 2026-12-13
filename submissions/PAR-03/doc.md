@@ -21,7 +21,7 @@ Proposed tiers, priced against comparable published packages from community orga
 | Partner | CAD $5,000 | Everything above, plus a recurring presence across the year and a seat at the quarterly planning call |
 | Lead partner | CAD $15,000+ | Top tier, co-branded flagship event, first say on what gets funded next |
 
-Reasoning for the range: community organizations that publish sponsorship decks tend to cluster in the low hundreds to low thousands for entry levels, with lead tiers reaching five figures when a corporation attaches its brand to a flagship. The published examples backing this shape include Techstars Toronto's community package model ([https://www.techstars.com](https://www.techstars.com)), SFU's own donor-facing structure ([https://give.sfu.ca](https://give.sfu.ca)), and local arts councils' tiered systems such as the Vancouver Foundation's partner pages ([https://vanfoundation.org](https://vanfoundation.org)). None of them name BC + AI's current sponsors' private terms; everything here comes from public pages.
+Reasoning for the range: community organizations that publish sponsorship decks tend to cluster in the low hundreds to low thousands for entry levels, with lead tiers reaching five figures when a corporation attaches its brand to a flagship. The published examples backing this shape include Techstars Toronto's community package model ([https://www.techstars.com](https://www.techstars.com)), SFU's own donor-facing structure ([https://give.sfu.ca](https://give.sfu.ca)), and local arts councils' tiered systems such as the Vancouver Foundation's partner pages ([https://www.vancouverfoundation.ca](https://www.vancouverfoundation.ca)). None of them name BC + AI's current sponsors' private terms; everything here comes from public pages.
 
 The deliberately low, transparent pricing is the point: a community org's credibility comes from charging less than a commercial conference would and being open about where the money goes.
 
@@ -71,7 +71,7 @@ The tier structure above is not invented in a vacuum. Comparable community organ
 
 - Techstars community and event sponsorships: [https://www.techstars.com](https://www.techstars.com)
 - SFU giving tiers for academic partners: [https://give.sfu.ca](https://give.sfu.ca)
-- Vancouver Foundation partner pages: [https://vanfoundation.org](https://vanfoundation.org)
+- Vancouver Foundation partner pages: [https://www.vancouverfoundation.ca](https://www.vancouverfoundation.ca)
 - Creative BC industry support pages: [https://creativebc.com](https://creativebc.com)
 - Canada Council for the Arts support structures: [https://canadacouncil.ca](https://canadacouncil.ca)
 
