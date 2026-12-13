@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-13 03:19 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-13 04:18 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -17,6 +17,8 @@ Updated 2026-12-13 03:19 UTC. Points come from merged tasks only: local lab 1, s
 | CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
 | GAME-04: Collect 15 game jam and showcase formats Games + AI could run | @WalksWithASwagger | standard |
 | GRO-03: Write a starter kit for launching a + AI meetup in your own town | @WalksWithASwagger | standard |
+| OSS-01: Shortlist open source tools BC + AI could run itself instead of renting | @WalksWithASwagger | standard |
+| REG-01: Find where to list a community AI night in five BC regions | @WalksWithASwagger | standard |
 | WORK-02: Write a plain guide to getting AI work in BC | @WalksWithASwagger | standard |
 | WORK-03: Collect 12 ways communities connect members to paid work | @WalksWithASwagger | standard |
 
