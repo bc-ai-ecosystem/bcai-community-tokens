@@ -1,13 +1,13 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-14 02:54 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-14 16:06 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
 | Rank | Who | Points | Tasks merged | Ran locally |
 |---|---|---|---|---|
 | 1 | @domdoss | 58 | 22 | 20 |
-| 2 | @WalksWithASwagger | 4 | 2 | 2 |
+| 2 | @WalksWithASwagger | 12 | 3 | 2 |
 | 3 | @dev-dyoo | 3 | 1 | 0 |
 
 ## Being worked on right now
@@ -28,6 +28,7 @@ Updated 2026-12-14 02:54 UTC. Points come from merged tasks only: local lab 1, s
 
 | Task | Who | Points | Model | Merged |
 |---|---|---|---|---|
+| IMP-03 | @WalksWithASwagger | 8 | gpt-6 (codex) | 2026-12-14 (#134) |
 | GRO-01 | @WalksWithASwagger | 3 | qwen4:35b-a3b | 2026-12-13 (#109) |
 | WORK-04 | @WalksWithASwagger | 1 | qwen4:35b-a3b | 2026-12-13 (#108) |
 | CT-06 | @dev-dyoo | 3 | claude-opus-5-5, claude-sonnet-5-5 | 2026-12-12 (#66) |
@@ -75,10 +76,11 @@ Self-reported in each PR. Which models are doing community work that survives re
 | undisclosed | 2 | 1 |
 | claude-opus-5-5 | 1 | 1 |
 | claude-sonnet-5-5 | 1 | 1 |
+| gpt-6 (codex) | 1 | 1 |
 
 ## Break the board hall of fame
 
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-36 task(s) still open on the board.
+35 task(s) still open on the board.
