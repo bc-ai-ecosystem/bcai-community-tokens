@@ -1,0 +1,211 @@
+[
+  {
+    "need": "events-ticketing",
+    "tool": "indiehosters/events",
+    "license": "AGPL-3.0",
+    "lastRelease": "active development, no tagged release (pushed 2026)",
+    "whatItReplaces": "Eventbrite / Luma ticketing and event pages",
+    "hostingNeeds": "a small server with a database; runs as a container alongside other indie-hosters apps",
+    "risk": "young project, few contributors; no formal releases yet means upgrades can be rough",
+    "sourceUrl": "https://github.com/indiehosters/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "events-ticketing",
+    "tool": "pretalx",
+    "license": "Apache-2.0",
+    "lastRelease": "v2026.2.1 (2026-07-08)",
+    "whatItReplaces": "conference CFP and session scheduling SaaS for community events",
+    "hostingNeeds": "a small server running a Python/Django app with Postgres",
+    "risk": "small core team; fine to run but no big-company backing if maintainers burn out",
+    "sourceUrl": "https://github.com/pretalx/pretalx",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "newsletter",
+    "tool": "listmonk",
+    "license": "AGPL-3.0",
+    "lastRelease": "v7.0.0-beta.3 (2026-11-28)",
+    "whatItReplaces": "Mailchimp / Buttondown for the community newsletter",
+    "hostingNeeds": "a single Go binary plus Postgres; one small server is enough",
+    "risk": "mostly a one-maintainer project (knadh); currently in v7 beta, upgrades between majors can be manual",
+    "sourceUrl": "https://github.com/knadh/listmonk",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "newsletter",
+    "tool": "NewsBlur",
+    "license": "BUSL-1.1 (source-available)",
+    "lastRelease": "v0.2.2 (2026-08-11)",
+    "whatItReplaces": "RSS reading layer feeding a community-curated digest",
+    "hostingNeeds": "a server running Python + PostgreSQL with Celery workers",
+    "risk": "license change to BUSL means it is not strictly open source; one lead maintainer (samuelclay)",
+    "sourceUrl": "https://github.com/samuelclay/NewsBlur",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "crm",
+    "tool": "Monica",
+    "license": "AGPL-3.0",
+    "lastRelease": "v4.1.2 (2024-05-04)",
+    "whatItReplaces": "a lightweight donor/member CRM (relationship tracking, not fundraising)",
+    "hostingNeeds": "a PHP/Laravel app with MySQL; a small VPS container",
+    "risk": "last tagged release is over 18 months old; solo maintainer energy varies",
+    "sourceUrl": "https://github.com/monicahq/monica",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "crm",
+    "tool": "Maybe Finance",
+    "license": "AGPL-3.0",
+    "lastRelease": "v0.6.0 (2025-07-24)",
+    "whatItReplaces": "personal/membership finance tracking for the community's own books",
+    "hostingNeeds": "a Rails app plus Postgres; runs as containers",
+    "risk": "company pivoted away from hosted product; self-hosted repo is in maintenance posture, expect stalled development",
+    "sourceUrl": "https://github.com/maybe-finance/maybe",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "forms-surveys",
+    "tool": "formbricks",
+    "license": "MIT (core) with paid enterprise features",
+    "lastRelease": "6.2.11 (2026-12-14)",
+    "whatItReplaces": "Typeform / survey SaaS for community feedback",
+    "hostingNeeds": "a Next.js app with Postgres; a small server or container host",
+    "risk": "open-core: some advanced features are paid cloud/enterprise, core forms and surveys are free",
+    "sourceUrl": "https://github.com/formbricks/formbricks",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "forms-surveys",
+    "tool": "LimeSurvey",
+    "license": "GPL-2.0+",
+    "lastRelease": "active release line (5.x/6.x), shipped regularly",
+    "whatItReplaces": "Google Forms / SurveyMonkey for surveys and registration forms",
+    "hostingNeeds": "a PHP app with MySQL/MariaDB; a small shared host can run it",
+    "risk": "long-lived but community-driven; UI feels dated next to commercial tools",
+    "sourceUrl": "https://github.com/LimeSurvey/LimeSurvey",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "analytics",
+    "tool": "Plausible",
+    "license": "AGPL-3.0 (Elastic License v2 for some editions)",
+    "lastRelease": "v3.2.2 (2026-11-23)",
+    "whatItReplaces": "Google Analytics / Fathom for site analytics",
+    "hostingNeeds": "an Elixir/Phoenix app plus ClickHouse and Postgres; the heaviest stack on this list",
+    "risk": "company-backed open source; self-hosted community edition trails the cloud product",
+    "sourceUrl": "https://github.com/plausible/analytics",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "analytics",
+    "tool": "Umami",
+    "license": "MIT (core)",
+    "lastRelease": "v3.5.1 (2026-12-02)",
+    "whatItReplaces": "Google Analytics with a lighter self-hosted stack",
+    "hostingNeeds": "a Node.js app plus Postgres/MySQL; one small container host is plenty",
+    "risk": "open-core: Umami Cloud and some pro features are paid; core analytics is MIT",
+    "sourceUrl": "https://github.com/umami-software/umami",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "scheduling",
+    "tool": "Cal.com",
+    "license": "AGPL-3.0",
+    "lastRelease": "rolling releases (continuous delivery, no single stable tag)",
+    "whatItReplaces": "Calendly / SavvyCal scheduling for community calls and workshops",
+    "hostingNeeds": "a Node/Next.js monorepo with Postgres; needs real DevOps attention to self-host",
+    "risk": "large open-core company; self-hosted feature set lags cloud, upgrades are frequent",
+    "sourceUrl": "https://github.com/calcom/cal.com",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "community-chat",
+    "tool": "Mattermost",
+    "license": "MIT (core, source-available build)",
+    "lastRelease": "v12.1.1 (2026-12-01)",
+    "whatItReplaces": "Slack / Discord for the community server",
+    "hostingNeeds": "a Go server plus Postgres; a medium-small VPS handles a community fine",
+    "risk": "open-core: many integrations and compliance features are paid; self-host admin surface is big",
+    "sourceUrl": "https://github.com/mattermost/mattermost",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "community-chat",
+    "tool": "Zulip",
+    "license": "MIT / Apache-2.0 (server components)",
+    "lastRelease": "13.5 (2026-12-11)",
+    "whatItReplaces": "Slack threads-style chat for an open community",
+    "hostingNeeds": "a Django app with Postgres/Elasticsearch and a few workers; moderate server sizing",
+    "risk": "company-backed but small team; search depends on Elasticsearch which adds ops weight",
+    "sourceUrl": "https://github.com/zulip/zulip",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "wiki-docs",
+    "tool": "BookStack",
+    "license": "MIT",
+    "lastRelease": "v26.12 (2026-12-08)",
+    "whatItReplaces": "Notion/Confluence-style documentation for community knowledge",
+    "hostingNeeds": "a PHP/Laravel app with MySQL; trivially runs on a small VPS",
+    "risk": "lead-maintainer driven (Dan Brown); very active but single-point-of-bus risk",
+    "sourceUrl": "https://github.com/bookstackapp/bookstack",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "wiki-docs",
+    "tool": "XWiki",
+    "license": "LGPL-2.1",
+    "lastRelease": "xwiki-platform-18.4.9 (2026-12-03)",
+    "whatItReplaces": "a structured, extensible wiki for community docs and apps",
+    "hostingNeeds": "a Java/Tomcat server with a database; wants more RAM than the others here",
+    "risk": "heavy Java stack means slower upgrades; smaller English-speaking contributor pool",
+    "sourceUrl": "https://github.com/xwiki/xwiki-platform",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "donations",
+    "tool": "Open Collective (platform + open source software)",
+    "license": "various OSS across its components (see repo)",
+    "lastRelease": "active development across repos; hosted platform is free for open collectives",
+    "whatItReplaces": "fiscal-hosted donations and transparent budgeting for the community fund",
+    "hostingNeeds": "mostly used hosted; self-hosting the full stack is possible but multi-service (PHP + Postgres + workers)",
+    "risk": "platform dependency: fiscal hosting is a service, not just software; leaving means migrating books",
+    "sourceUrl": "https://github.com/opencollective/opencollective",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "link-in-bio",
+    "tool": "LinkStack",
+    "license": "AGPL-3.0",
+    "lastRelease": "v4.8.8 (2026-10-22)",
+    "whatItReplaces": "Linktree for the community's bio page",
+    "hostingNeeds": "a PHP app with MySQL; runs on a tiny container host",
+    "risk": "small maintainer team; plugin ecosystem is young",
+    "sourceUrl": "https://github.com/LinkStackOrg/LinkStack",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "automation",
+    "tool": "n8n",
+    "license": "Sustainable Use License + fair-code (not OSI open source)",
+    "lastRelease": "rolling stable releases, frequent (2026 cadence)",
+    "whatItReplaces": "Zapier/Make glue between the community's tools (form -> newsletter -> chat)",
+    "hostingNeeds": "a Node.js app; a single small container is enough to start",
+    "risk": "fair-code license restricts resale, so it is not strictly open source; cloud features are paid",
+    "sourceUrl": "https://github.com/n8n-io/n8n",
+    "accessed": "2026-12-14"
+  },
+  {
+    "need": "automation",
+    "tool": "Activepieces",
+    "license": "AGPL-3.0 (core) with enterprise edition",
+    "lastRelease": "frequent releases through 2026",
+    "whatItReplaces": "Zapier alternative for community workflow automation",
+    "hostingNeeds": "a Node.js app with Postgres; a small server or container host",
+    "risk": "open-core: hosted version and some pieces are paid; self-hosted piece library is smaller",
+    "sourceUrl": "https://github.com/activepieces/activepieces",
+    "accessed": "2026-12-14"
+  }
+]
