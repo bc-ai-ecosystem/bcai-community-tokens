@@ -1,0 +1,80 @@
+[
+  {
+    "title": "Find the moment on the tape",
+    "use": "radio",
+    "file": "radio.png",
+    "kind": "image",
+    "size": "1200x1200",
+    "alt": "A red waveform runs between the green reels and dials of a tape recorder.",
+    "caption": "Find the minute a caller first mentions the old ferry dock. Play it back before you cut the clip.",
+    "tool": "Z-Image-Turbo via Community Tokens on kk-macbook",
+    "credit": "Kris Krüg / BC + AI",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "title": "Caption the talk",
+    "use": "captions",
+    "file": "captions.png",
+    "kind": "image",
+    "size": "1200x1200",
+    "alt": "An orange microphone sits above two blank caption bars on a green television screen.",
+    "caption": "Take home a caption file for a public talk. Ask the speaker to check their name and watch for lines that disappear too fast.",
+    "tool": "Z-Image-Turbo via Community Tokens on kk-macbook",
+    "credit": "Kris Krüg / BC + AI",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "title": "Put the corner store in a game",
+    "use": "game",
+    "file": "game.png",
+    "kind": "image",
+    "size": "1200x1200",
+    "alt": "A little green shop with a striped awning, a bike and a tree sits on a square game tile.",
+    "caption": "Try a neighbourhood scene in a game. Walk the block and see which landmarks the model missed.",
+    "tool": "Z-Image-Turbo via Community Tokens on kk-macbook",
+    "credit": "Kris Krüg / BC + AI",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "title": "Count the salmon",
+    "use": "salmon",
+    "file": "salmon.png",
+    "kind": "image",
+    "size": "1200x1200",
+    "alt": "Three red salmon swim past a camera below a strip of city skyline.",
+    "caption": "Get a first count from public river footage. Replay the turns to catch fish that crossed the same line twice.",
+    "tool": "Z-Image-Turbo via Community Tokens on kk-macbook",
+    "credit": "Kris Krüg / BC + AI",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "title": "Check two answers",
+    "use": "comparison",
+    "file": "comparison.png",
+    "kind": "image",
+    "size": "1200x1200",
+    "alt": "One monitor shows a red boat and the other shows two, with green mountains behind them.",
+    "caption": "Ask two models how many boats are in the same photo. Check both answers against the photo.",
+    "tool": "Z-Image-Turbo via Community Tokens on kk-macbook",
+    "credit": "Kris Krüg / BC + AI",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "title": "Listen to a picture",
+    "use": "accessibility",
+    "file": "accessibility.png",
+    "kind": "image",
+    "size": "1200x1200",
+    "alt": "Red headphones frame a print of a tugboat crossing the water in front of forested mountains.",
+    "caption": "Write a description for the harbour photo. Listen with a screen reader and ask a blind reader what detail would help.",
+    "tool": "Z-Image-Turbo via Community Tokens on kk-macbook",
+    "credit": "Kris Krüg / BC + AI",
+    "license": "CC BY 4.0",
+    "people": "none"
+  }
+]
