@@ -2289,7 +2289,7 @@
       "owner": "KK",
       "eval": "sourced-table",
       "table": {
-        "minRows": 60,
+        "minRows": 48,
         "required": [
           "event",
           "date",

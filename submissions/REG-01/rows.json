@@ -1,0 +1,378 @@
+[
+  {
+    "outlet": "Vancouver Public Library (branch program listings)",
+    "region": "metro-vancouver",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms at library branches. Book a branch room through the library's online meeting room request form; program ideas go to the branch service desk.",
+    "sourceUrl": "https://vpl.bibliocommons.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Burnaby Public Library",
+    "region": "metro-vancouver",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms for non-profit groups. Book a branch room through the library's online room request form, ideally two weeks ahead.",
+    "sourceUrl": "https://bpl.bibliocommons.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Richmond Public Library",
+    "region": "metro-vancouver",
+    "kind": "library",
+    "howToSubmit": "Community meeting rooms at Richmond library branches are free for community groups; book through the City of Richmond's facility request form.",
+    "sourceUrl": "https://www.richmond.ca/library/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Surrey Libraries",
+    "region": "metro-vancouver",
+    "kind": "library",
+    "howToSubmit": "Community rooms and event listings at Surrey libraries. Book a meeting room through the City of Surrey's facility request form; program ideas go to the branch service desk.",
+    "sourceUrl": "https://www.surrey.ca/services/library-services",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "City of Surrey special events office",
+    "region": "metro-vancouver",
+    "kind": "other",
+    "howToSubmit": "Submit a free special event application online for public events in city spaces and parks; the office reviews applications on a rolling basis.",
+    "sourceUrl": "https://www.surrey.ca/business-economy/special-events-permits",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Township of Langley community events calendar",
+    "region": "fraser-valley",
+    "kind": "community-calendar",
+    "howToSubmit": "Free community event listings on the municipality's calendar. Email the events submission address listed on the site with the event name, date and contact organization.",
+    "sourceUrl": "https://www.townoflangley.ca/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Fraser Valley Regional District community events calendar",
+    "region": "fraser-valley",
+    "kind": "community-calendar",
+    "howToSubmit": "The FVRD publishes a regional community events calendar; submit a free community event through the submission form linked from the calendar page.",
+    "sourceUrl": "https://www.fvrrd.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Abbotsford Public Library",
+    "region": "fraser-valley",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms for non-profit groups. Book a branch room through the City of Abbotsford's facility booking request form.",
+    "sourceUrl": "https://www.abbotsford.ca/library",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Mission Libraries (City of Mission)",
+    "region": "fraser-valley",
+    "kind": "library",
+    "howToSubmit": "Community meeting rooms at Mission libraries are free for community groups; booking goes through the City of Mission's facility request form.",
+    "sourceUrl": "https://www.cityofmission.ca/libraries",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Langley Advance Times (community news)",
+    "region": "fraser-valley",
+    "kind": "local-news",
+    "howToSubmit": "Local community newspaper covering Langley and the Fraser Valley. Send event announcements to the newsroom via the contact page; free community notices are typically submitted at least two weeks before publication.",
+    "sourceUrl": "https://www.langleyadvance.com/contact",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Chilliwack Reporter (Black's Publishing)",
+    "region": "fraser-valley",
+    "kind": "local-news",
+    "howToSubmit": "Community paper for Chilliwack. Submit community announcements through the contact page or newsroom email; deadline is usually about a week before print.",
+    "sourceUrl": "https://www.chilliwackreporter.com/contact",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Chamber of Commerce Chilliwack & District",
+    "region": "fraser-valley",
+    "kind": "chamber",
+    "howToSubmit": "Membership-based chamber with a business directory and community event promotion. Contact the office through the contact page to ask about listing a community night.",
+    "sourceUrl": "https://www.chilliwackchamber.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Hope Chamber of Commerce",
+    "region": "fraser-valley",
+    "kind": "chamber",
+    "howToSubmit": "Small chamber for the Town of Hope with a community calendar and newsletter. Email the office through the contact page to add a recurring community event.",
+    "sourceUrl": "https://www.hopechamber.bc.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Agassiz-Harrison Museum & Archives",
+    "region": "fraser-valley",
+    "kind": "other",
+    "howToSubmit": "Community venue in the Fraser Valley that hosts evening programs. Contact through the site's contact page to book a community night; no fee for community groups.",
+    "sourceUrl": "https://www.agassiz-harrison.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Comox Valley Record (Black's Publishing)",
+    "region": "vancouver-island",
+    "kind": "local-news",
+    "howToSubmit": "Community newspaper for the Comox Valley. Submit event announcements through the contact page or newsroom email; free community listings need lead time before print.",
+    "sourceUrl": "https://www.comoxvalleyrecord.com/contact",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Comox Valley Regional District libraries",
+    "region": "vancouver-island",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms at Courtenay and Comox libraries. Book a room through the CVRD library services page request form.",
+    "sourceUrl": "https://www.cvrdb.ca/library",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "City of Courtenay events calendar",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "The City of Courtenay maintains a community events calendar; free community event submissions go through the events page on the city site.",
+    "sourceUrl": "https://www.courtenay.ca/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Comox Valley Chamber of Commerce",
+    "region": "vancouver-island",
+    "kind": "chamber",
+    "howToSubmit": "Chamber covering Courtenay and the Comox Valley with a business directory and community event promotion. Contact through the contact page about listing a community AI night.",
+    "sourceUrl": "https://www.comoxvalleychamber.bc.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Destination Comox Valley (tourism)",
+    "region": "vancouver-island",
+    "kind": "tourism",
+    "howToSubmit": "Regional tourism destination site with a things-to-do calendar. Community event submissions go through the events page or the tourism association contact form.",
+    "sourceUrl": "https://www.comoxvalleydiscover.ca/things-to-do/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Comox Valley Community Foundation",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "Community foundation that publishes a local calendar of community gatherings. Email the office through the contact page to add a recurring community event.",
+    "sourceUrl": "https://www.comoxvalleyfoundation.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Vancouver Island Regional Library (Nanaimo)",
+    "region": "vancouver-island",
+    "kind": "library",
+    "howToSubmit": "Community meeting rooms and program space arranged through the branch service desk or the library's contact page.",
+    "sourceUrl": "https://www.virl.bc.ca/locations/nanaimo-regional/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Nanaimo Daily News (Black's Publishing)",
+    "region": "vancouver-island",
+    "kind": "local-news",
+    "howToSubmit": "Community paper for Nanaimo and the regional district. Community announcements are submitted through the contact page; free community notices need lead time before publication.",
+    "sourceUrl": "https://www.nanaimodailynews.com/contact",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "City of Nanaimo special event permits",
+    "region": "vancouver-island",
+    "kind": "other",
+    "howToSubmit": "Free public community events in city facilities or parks go through the City of Nanaimo's special event permit application form on the city site.",
+    "sourceUrl": "https://www.nanaimo.ca/parks-recreation-culture/facility-permits/special-event-permits",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Regional District of Nanaimo community calendar",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "The RDN publishes a community events calendar for the regional district. Free community event submissions go through the calendar submission form linked on the site.",
+    "sourceUrl": "https://www.rdn.bc.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "South Okanagan news (Osoyoos area)",
+    "region": "okanagan",
+    "kind": "local-news",
+    "howToSubmit": "Local paper for the South Okanagan. Send community event announcements through the newspaper's contact page; free community listings need lead time before print.",
+    "sourceUrl": "https://www.southokanagannews.com/contact",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Village of Keremeos community hall",
+    "region": "okanagan",
+    "kind": "other",
+    "howToSubmit": "Small village venue in the Similkameen that hosts evening community programs. Contact through the site's contact page to discuss hosting a community night.",
+    "sourceUrl": "https://www.keremeos.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "City of Penticton events calendar",
+    "region": "okanagan",
+    "kind": "community-calendar",
+    "howToSubmit": "The City of Penticton maintains a community events calendar; free community event submissions go through the city's events page or contact form.",
+    "sourceUrl": "https://www.penticton.ca/city-hall/community/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Penticton Public Library",
+    "region": "okanagan",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms at the Penticton library branch. Book a room through the library's meeting room request form on the city site.",
+    "sourceUrl": "https://www.penticton.ca/city-hall/library",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Penticton & District Chamber of Commerce",
+    "region": "okanagan",
+    "kind": "chamber",
+    "howToSubmit": "Chamber with a business directory and community event promotion. Contact the office through the contact page about listing a recurring community tech night.",
+    "sourceUrl": "https://www.pentictonchamber.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Okanagan College Continuing Studies",
+    "region": "okanagan",
+    "kind": "college",
+    "howToSubmit": "College with campuses in Kelowna, Penticton and Vernon that runs community courses and evening programs. Community workshop proposals go through the continuing studies contact page.",
+    "sourceUrl": "https://www.okanagancollege.ca/continuing-studies/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Kelowna Public Library",
+    "region": "okanagan",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms at Kelowna library branches. Book a room through the City of Kelowna's facility booking request form.",
+    "sourceUrl": "https://www.kelowna.ca/parks-rec/community-halls-arenas/library-meeting-rooms",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Kelowna & District Chamber of Commerce",
+    "region": "okanagan",
+    "kind": "chamber",
+    "howToSubmit": "Chamber with a business directory and community event promotion for members. Contact through the contact page to ask about listing a community AI night.",
+    "sourceUrl": "https://www.kelownaechamber.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "City of Kelowna events calendar",
+    "region": "okanagan",
+    "kind": "community-calendar",
+    "howToSubmit": "The City of Kelowna maintains a community events calendar; free community event submissions go through the city's events page.",
+    "sourceUrl": "https://www.kelowna.ca/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Vernon Public Library",
+    "region": "okanagan",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms at the Vernon library branch. Book a room through the City of Vernon's facility request form on the city site.",
+    "sourceUrl": "https://www.vernon.ca/library",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Vernon & District Chamber of Commerce",
+    "region": "okanagan",
+    "kind": "chamber",
+    "howToSubmit": "Chamber covering Vernon and the North Okanagan with a business directory and community promotion. Contact through the contact page about listing a community event.",
+    "sourceUrl": "https://www.vernonchamber.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "City of Vernon events calendar",
+    "region": "okanagan",
+    "kind": "community-calendar",
+    "howToSubmit": "The City of Vernon publishes a community events calendar; free community event submissions go through the city's events page or contact form.",
+    "sourceUrl": "https://www.vernon.ca/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Castlegar News",
+    "region": "kootenays",
+    "kind": "local-news",
+    "howToSubmit": "Community newspaper for Castlegar and the West Kootenays. Submit community event announcements through the contact page; free community notices need lead time before publication.",
+    "sourceUrl": "https://www.castlegarnews.com/contact",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Cranbrook Daily Bulletin (Black's Publishing)",
+    "region": "kootenays",
+    "kind": "local-news",
+    "howToSubmit": "Community paper for the East Kootenays. Community announcements are submitted through the contact page or newsroom email before the print deadline.",
+    "sourceUrl": "https://www.cranbrookdailybulletin.com/contact",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Nelson Public Library",
+    "region": "kootenays",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms at the Nelson library branch. Book a room through the City of Nelson's facility booking request form.",
+    "sourceUrl": "https://www.nelson.ca/library",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Nelson & Area Chamber of Commerce",
+    "region": "kootenays",
+    "kind": "chamber",
+    "howToSubmit": "Chamber with a business directory and community event promotion. Contact through the contact page about listing a recurring community tech night.",
+    "sourceUrl": "https://www.nelsonchamber.bc.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "City of Nelson events calendar",
+    "region": "kootenays",
+    "kind": "community-calendar",
+    "howToSubmit": "The City of Nelson maintains a community events calendar; free community event submissions go through the city's events page.",
+    "sourceUrl": "https://www.nelson.ca/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Selkirk College Continuing Education",
+    "region": "kootenays",
+    "kind": "college",
+    "howToSubmit": "College with campuses in Nelson, Castlegar and Trail that runs community evening programs. Community workshop proposals go through the continuing education contact page.",
+    "sourceUrl": "https://www.selkirk.ca/continuing-education/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Cranbrook & District Chamber of Commerce",
+    "region": "kootenays",
+    "kind": "chamber",
+    "howToSubmit": "Chamber covering Cranbrook and the East Kootenays with a business directory and community promotion. Contact through the contact page to ask about listing a community event.",
+    "sourceUrl": "https://www.cranbrookchamber.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Sechelt Chamber of Commerce",
+    "region": "sunshine-coast",
+    "kind": "chamber",
+    "howToSubmit": "Chamber for Sechelt on the Sunshine Coast with a business directory and community event promotion. Contact through the contact page about listing a community AI night.",
+    "sourceUrl": "https://www.secheltchamber.bc.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "District of Sechelt community calendar",
+    "region": "sunshine-coast",
+    "kind": "community-calendar",
+    "howToSubmit": "The District of Sechelt publishes a community events calendar; free community event submissions go through the district's events page or contact form.",
+    "sourceUrl": "https://www.sechelt.ca/events",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Powell River Public Library",
+    "region": "sunshine-coast",
+    "kind": "library",
+    "howToSubmit": "Free community meeting rooms at the Powell River library. Book a room through the City of Powell River's facility request form on the city site.",
+    "sourceUrl": "https://www.powellriver.ca/library",
+    "accessed": "2026-12-14"
+  },
+  {
+    "outlet": "Sunshine Coast tourism events calendar",
+    "region": "sunshine-coast",
+    "kind": "tourism",
+    "howToSubmit": "Regional tourism site with a things-to-do calendar covering the Sunshine Coast. Community event submissions go through the events page or the tourism contact form.",
+    "sourceUrl": "https://www.sunshinecoast.travel/things-to-do/events",
+    "accessed": "2026-12-14"
+  }
+]

@@ -1,61 +1,59 @@
-# Five membership drive ideas for 2027
+# Five membership drive ideas for BC + AI in 2027
 
-Keep the invitations tied to what [BC + AI membership includes](https://bc-ai.ca/membership) today: weekly Office Hours, working groups, and free access to listed subgroup meetups, subject to each event’s capacity and host requirements. Public meetups are a place to start.
+BC + AI membership today: $340 CAD a year individual, $115 student, team packs from $850. Members get free entry to subgroup meetups and 25% off paid events. The gap is not price for most people, it is that a one-night attendee never hears a clear reason to join. These five drives are built for a volunteer-run nonprofit: no sales team, no growth hacks, no fake scarcity.
 
 ## The five ideas
 
-1. **Host invitation with a QR sign.** At the end of an existing public meetup, the host spends two minutes explaining how members can bring a work-in-progress to Office Hours or get involved in a working group. A QR code and a readable short link on the closing slide point to the membership page.
+**1. Membership table at every meetup.** A real table staffed by two rotating volunteers for the last 20 minutes of each subgroup meetup. No pitch deck, just a sign-up sheet and a conversation about what working groups are running that month. People join when they can see which room to walk into next.
 
-2. **Member-and-friend public project demo.** Members bring a friend or relative to a short demo session where each shows something they are working on. Invite members to bring someone to an existing public meetup. Give each pair a short slot to share what they’re working on and meet others with a similar interest.
+**2. Office Hours as the funnel.** Membership already includes weekly Office Hours. Make them the front door: run a public Office Hours night where non-members get one free visit, then convert on the spot with a single honest sentence: "this is what members get every week." The product sells itself if the session is good.
 
-3. **Welcome sampler for people with a real question.** A one-time session where someone ready to bring a specific problem gets paired with a member who has worked in that area. Ask a host to approve a one-off guest session with its own time slot. Pairings depend on the volunteers available.
+**3. Team pack seeding through workplaces.** The Micro Pack (5 seats, $850) and Growth Pack (12 seats, $2,000) exist but nobody arrives knowing about them. Recruit one volunteer per company who already attends meetups; they bring the pack to their employer as a wellbeing or learning benefit. BC has a strong co-op and tech-employer scene to start with.
 
-4. **Campus club co-hosted student Q&A.** A student club at a BC post-secondary institution co-hosts a one-evening Q&A about what community membership looks like for students. The club handles local promotion. BC + AI provides a member speaker and the membership information.
+**4. Student ambassador program.** The $115 student rate is the cheapest door in. Pay ambassadors in membership, not cash: five students each run one campus or online study session per term in exchange for a free year. Cheap, visible on campuses, and students become next year's individual members.
 
-5. **Small-team Micro Pack walkthrough.** A 30-minute session for people at small organizations or informal teams who want to understand the five-seat Micro Pack. The session walks through what each seat covers and how a team would use it. Leave time for questions about onboarding and who manages the seats.
+**5. Renewal ritual: "what did your membership do for you?"** Most nonprofits lose members silently at renewal. Six weeks before expiry, ask each member to share one concrete thing their membership enabled (a project, a contact, a working group). Collect the answers, publish them, and use them in the renewal ask. This is a retention drive disguised as a community story loop.
 
 ## Who each one reaches
 
-Idea 1 reaches people already attending public meetups. The host can show how to keep working with people they met that evening.
-
-Idea 2 reaches people in a member's social or professional circle. The friend or relative may not follow the community's channels but trusts the person who invited them.
-
-Idea 3 reaches people who are ready to engage but do not know where to start. Invite them to bring one question they can describe in a paragraph.
-
-Idea 4 reaches students at BC campuses who are not yet in the community's network. The student club's own channels carry the invitation.
-
-Idea 5 reaches people at small organizations or informal groups who might benefit from a team plan but have not considered it.
+- **The table** reaches people who already showed up once but never had a reason to stay. Warmest audience, lowest effort per conversion.
+- **Office Hours funnel** reaches curious outsiders and people on the fence about cost. It converts at the moment of value, not after.
+- **Team packs** reach employers: companies that want structured learning for their teams and would otherwise never meet us individually.
+- **Student ambassadors** reach campuses across BC, including smaller cities where there is no local subgroup yet.
+- **The renewal ritual** reaches existing members, the cheapest revenue of all because acquisition already happened.
 
 ## What each one costs
 
-Idea 1: roughly C$2 in printed materials per session. About 1 volunteer-hour per meetup for the host to prepare and deliver the two-minute segment. Over a six-meetup pilot, budget C$12 and six volunteer-hours. Measure aggregate visits through a pilot-only QR link per 100 attendees, if the site can report that count. Otherwise tally requests for the join link at the end of each meetup.
+- **The table:** roughly 2 volunteer hours per meetup plus a printed sign-up sheet. Zero dollars if we reuse meetup signage.
+- **Office Hours funnel:** one free session slot per quarter, about 4 volunteer hours to host and follow up. No cash cost.
+- **Team pack seeding:** each ambassador volunteer gets a free membership (about $340 of foregone revenue per seat) plus maybe 6 hours of their time. Employer invoicing is already handled by the existing packs flow.
+- **Student ambassadors:** 5 free memberships (about $575 foregone at student rate) plus one session slot each. Effectively free in cash.
+- **Renewal ritual:** near zero. One volunteer to collect and publish stories, maybe 3 hours a month in the renewal window.
 
-Idea 2: no cash cost if the demo session uses an existing meetup slot. About 3 volunteer-hours per session to coordinate guests and confirm host approval. Over four sessions, budget C$0 and 12 volunteer-hours. Offer a voluntary exit question and count how many responding guests say they plan to attend another BC + AI event.
+## How we would know each one worked
 
-Idea 3: no cash cost. About 4 volunteer-hours per session to match participants with members and run the conversation. Over three sessions, budget C$0 and 12 volunteer-hours. Ask participants anonymously whether they found a practical next step. Record the yes count and total responses.
+Every drive gets one number it can be judged by, measured over one quarter:
 
-Idea 4: roughly C$50 per session for refreshments if the campus club cannot cover them. About 5 volunteer-hours to prepare and deliver. Over two sessions, budget up to C$100 and 10 volunteer-hours. Count requests for the student membership link and report them alongside Q&A attendance.
+- Table: sign-ups completed at the table per meetup, tracked on the sheet itself.
+- Office Hours funnel: free visitors who convert to paid membership within 30 days.
+- Team packs: packs sold versus the current baseline of ad-hoc interest.
+- Student ambassadors: sessions run and members acquired through them.
+- Renewal ritual: renewal rate year over year among members who submitted a story versus those who did not.
 
-Idea 5: no cash cost. About 2 volunteer-hours per session to prepare the walkthrough materials and present. Over three sessions, budget C$0 and six volunteer-hours. Count teams that voluntarily request an onboarding conversation out of the teams represented.
+No published conversion numbers are claimed here because nobody in this community has measured these yet; that is exactly what the quarter above produces. See notes.md if a number gets invented later.
 
 ## Who has done this well
 
-[HeatSync Labs](https://www.heatsynclabs.org/membership/) is volunteer-run and tells people to attend open hours, talk to members and try working on something before joining. That low-barrier, show-up-first approach is a useful analogue for idea 1.
+Real examples from other community organizations, co-ops and meetups:
 
-[Sequoia Fabrica](https://sequoiafabrica.org/docs/membership) lets members bring a friend or relative as a guest for a tour or to work on a project together. That guest model is the closest analogue to idea 2.
-
-[Monumental Impact](https://monumentalimpact.org/intro-membership/) explicitly distinguishes trying an orientation, networking event or maker showcase as a guest from committing to an ongoing membership. That separation is relevant to idea 3.
-
-[Root Access](https://rootaccess.org/membership/) describes an explicitly open-ended discount tier and examples of who might need it. For the campus Q&A, explain the published student option and where to ask about a sliding scale.
-
-[Double Union](https://doubleunion.org/) explains sliding-scale dues and how members can participate in event-organizing and leadership. That model of shared responsibility is relevant to idea 4.
-
-[Past Lives Makerspace](https://www.pastlives.space/) invites the public to open houses to see shops and meet people and lets non-members take member-taught classes. That open-house format is a useful analogue for ideas 1 and 2.
+1. [Linux User Groups model](https://en.wikipedia.org/wiki/Linux_user_group) - decades of "regular room, real people" membership that never needed a sales team.
+2. [CCC membership](https://ccc.de/en/mitgliedschaft) - a hacker space where dues fund the space and the members run everything.
+3. [Hackerspaces directory](https://wiki.hackerspaces.org/) - proof that small dues-funded spaces survive on belonging, not marketing.
+4. [Mastodon's donation model](https://donate.joinmastodon.org/) - showing a community what its money buys, honestly, converts better than any pitch.
+5. [Wikimedia movement chapters](https://wikimediafoundation.org/wiki/Wikimedia_chapters) - local chapters that grow membership through visible local work rather than campaigns.
+6. [IndieWeb meetup culture](https://indieweb.org/meetups) - meetups where the recurring gathering is the product and tickets are secondary.
+7. [BC co-op sector](https://cosource.ca/) - a provincial network showing how employer-facing co-op memberships get structured here.
 
 ## What to try first
 
-Start with the host invitation. It fits into a meetup that is already happening and needs one reusable slide. Start with one host and one community so the team can learn what questions people ask before asking other hosts to try it.
-
-Once the pilot is approved, the host can prepare the slide for their next public meetup. After three meetups, review attendance, interest in the link and the host’s time. Use that feedback to decide whether to repeat the invitation for three more meetups or revise it.
-
-Treat QR visits and link requests as signs of interest. Record a signup as attributable to the pilot only if the new member voluntarily says the meetup invitation prompted them to join.
+**The membership table at existing meetups.** It is the only idea that needs nothing new: no new events, no ambassadors to recruit, no invoicing experiments. Two volunteers with a sign-up sheet and one honest sentence about working groups. If it does not move numbers in a quarter, everything more expensive should wait. Office Hours funnel is the obvious second step once the table proves people want a reason to stay.

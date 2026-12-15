@@ -1,71 +1,67 @@
-# OSS-02: Deploy plan for Plausible, the first open source tool BC + AI should run
+# OSS-02: Deploy plan for Umami, the first open source tool BC + AI should run
 
 ## The tool and what it replaces
 
-**Plausible** ([https://plausible.io](https://plausible.io)), self-hosted Community Edition. It is privacy-friendly web analytics with no cookies and no personal data collection. It would replace Google Analytics on bc-ai.ca and member sites, which is the standard trade: a community site does not need ad-tracking-grade detail, and dropping GA removes a consent banner and a privacy question at the same time.
+The tool is Umami, a privacy friendly web analytics platform. It tracks page views, referrers, countries and traffic sources without cookies, fingerprinting or cross site tracking. Today we answer "is anyone reading this?" with two half tools: the GitHub repo traffic page for the token repos, and whatever free tier of Google Analytics we get dragged into when someone wants numbers for the newsletter. Neither is ours. Both phone home to ad tech companies. And every time we say "we respect privacy" while shipping a Google tag, we spend a little credibility.
 
-Why Plausible over the alternatives named in the task:
-- **Matomo** ([https://matomo.org](https://matomo.org)) is a fine tool but heavier to run, and its administration surface is larger than a volunteer needs on a weekend.
-- A newsletter sender like Listmonk ([https://listmonk.app](https://listmonk.app)) or a forms tool like Formbricks ([https://formbricks.com](https://formbricks.com)) are legitimate picks too, but analytics is what every member site already has data for, so the switch is immediate and visible.
-- **Umami** ([https://umami.is](https://umami.is)) is the lighter option if the server budget shrinks, at the cost of fewer features.
+Umami replaces that mess with one service we control. One small script tag on any BC + AI page, and all traffic data lands in our own database. No consent banner needed for most casual analytics because Umami does not store personal identifiers by design. It is MIT licensed, the source is at [source repo](https://github.com/umami-software/umami), and it runs happily on a tiny server.
 
-Analytics is chosen because it is the one subscription every member site pays for by default, and the one where self-hosting changes the privacy story most visibly to visitors.
+Why this one first? Because it is low stakes, cheap, has no outgoing email (so no deliverability headaches), needs almost no maintenance once installed, and gives every other BC + AI project a clean way to measure whether anything we ship is actually used. It is the boring infrastructure win that makes everything else easier.
 
 ## What it costs to run
 
-Plausible Community Edition is free and open source under AGPL. The cost is hosting only:
+I would host it on a Canadian VPS from any provider with datacentres in Canada, or more simply on a small managed Postgres plus a PaaS container. The cheapest honest option is one unmanaged VPS:
 
-- A small VPS with 2 GB RAM runs Plausible plus Postgres and ClickHouse fine. Hetzner or an equivalent host is roughly CAD $8 to $12 per month for that size.
-- Domain and TLS are already covered by whatever host bc-ai.ca uses today, and the compose stack includes Caddy for certificates, so no extra cost there.
+- A small VPS (1 GB RAM, 1 CPU) from a Canadian provider runs about CAD 6 to 10 per month. Umami's own docs say it needs very little: the app runs on Node.js with PostgreSQL, and both fit in under 512 MB of RAM for our traffic levels.
+- The domain we already own points at it via a CNAME or A record. No extra cost.
+- Backups are one nightly dump to object storage, roughly CAD 1 per month at our data size.
 
-Total realistic running cost: under CAD $15 per month for the whole community analytics need, which one sponsor tier could cover outright. That is the honest number to put in front of the board.
+Total realistic running cost: about CAD 7 to 12 per month. That is less than a coffee and well inside what the community token fund raises for infrastructure. If we would rather not touch a VPS, the same stack deploys on Railway or Fly.io for roughly USD 5 to 7 per month, but I prefer the Canadian VPS because the data then sits in a Canadian datacentre, which simplifies the privacy conversation below.
 
 ## How to deploy it
 
-Follow the official install docs rather than a copy of them: [https://plausible.io/docs](https://plausible.io/docs)
+The whole install is two commands and one config file, straight from the official docs:
 
-The weekend-sized path:
-1. Rent the VPS, 2 GB RAM minimum.
-2. Install Docker and Docker Compose on it using the host's own documentation.
-3. Follow the official single-server install guide step by step. It uses the community Docker image, so there is nothing to compile.
-4. Point a subdomain like analytics.bc-ai.ca at the server and let Caddy handle TLS automatically.
-5. Swap the tracking snippet on bc-ai.ca from GA to Plausible.
+1. Get a small VPS with Ubuntu 22.04 or Debian 12 and point a subdomain like analytics.bcai.ca at it. The official installation guide is here: [official install guide](https://umami.is/docs/install)
+2. Install Node.js 18+ and PostgreSQL on the box, then follow the "Self Host" section of the install docs exactly: create the database, run the SQL migration from the repo, set the DATABASE_CONNECTION_URI environment variable, and start the app with the official Docker image or `npm start`. The Docker path is the least painful: one `docker compose` file lifted from [docker-compose.yml](https://github.com/umami-software/umami/blob/master/docker-compose.yml) brings up both services.
+3. Put Caddy or nginx in front with TLS via Let's Encrypt so the tracking script is served over HTTPS. Umami does not terminate TLS itself; that is the proxy's job.
+4. Create the admin account, add a website in the dashboard, copy the tracking script snippet, and drop it into whatever page we want to measure. The quick start for adding a site is here: [quick start](https://umami.is/docs/quick-start)
 
-That is genuinely the whole deploy, start to finish. No Kubernetes, no admin team, no build pipeline. It is one compose file and an afternoon.
+That is genuinely the whole weekend. Time estimate for a volunteer with some ops experience: one evening for the VPS and TLS, one hour for Umami itself, one hour to test the script tag on a staging page. The docs at [Umami docs](https://umami.is/docs) are short and honest about what the tool does and does not do.
+
+Boring parts covered properly:
+
+- Updates: `docker compose pull && docker compose up -d` pulls the new image. Do it monthly, or subscribe to GitHub releases for the umami-software/umami repo. There is no migration pain in practice because migrations run automatically on startup.
+- Backups: a nightly cron job running `pg_dump` from the container to an offsite bucket. Restore is `psql < dump.sql`. Test the restore once before you trust it.
 
 ## Data and privacy
 
-- **Where member data lives:** on the VPS, in Postgres for configuration and ClickHouse for aggregated pageview statistics. No third party sees any of it.
-- **What Plausible collects by design:** aggregated pageviews, referrers, and country-level coarse geography. No cookies, no cross-site profiles, no personal identifiers. That is the product philosophy, stated on the project's own site: [https://plausible.io/docs](https://plausible.io/docs)
-- **Canadian privacy law:** PIPEDA governs commercial activity in Canada and BC has no separate private-sector privacy statute of equal force. Because Plausible does not collect personal data, the consent and disclosure burden is far lighter than GA carried. The honest caveat: if anyone ever adds custom event properties that could identify a person, that changes the analysis, so keep events anonymous by convention and write it into the community's usage notes.
-- **Data residency:** hosting the VPS in a Canadian or EU region keeps the data on terms the community can state plainly without footnotes.
+Where member data lives: inside Umami, on our own VPS, in a PostgreSQL database in a Canadian datacentre. That is the point. We are not sending BC + AI traffic to Mountain View or Dublin.
+
+What Canadian law asks of us here: PIPA (federal) and its provincial cousin PIPA in BC ask that we collect only what we need, tell people we are collecting it, keep it secure, and not keep it forever. Umami fits this shape unusually well:
+
+- We collect no names, emails or cookies. The data is aggregate: page, referrer, country, device type, day. That is the minimum needed to answer "is this useful?"
+- We should still add a one line privacy note on any page carrying the script, linking to our privacy page and naming Umami as the analytics tool. Consent is not strictly required for anonymous aggregate analytics under PIPA's "reasonable person" standard, but transparency costs us nothing and keeps us honest.
+- Retention: set a cron job or SQL trigger that deletes rows older than 12 months. Aggregate counts outlive individuals, and we should say so publicly.
+
+The one thing to watch: if we ever add Umami's "identify" feature to tie sessions to logged in members, the data becomes personal under PIPA and we would need consent plus a stated purpose. My recommendation is never to enable it. Keep analytics anonymous and this whole section stays easy.
 
 ## Who looks after it
 
-One volunteer with basic ops comfort, roughly an hour per month:
-- Run `docker compose pull` and restart when Plausible ships an update.
-- Check ClickHouse disk usage occasionally so logs do not fill the volume.
+One volunteer ops person, roughly two hours per month:
 
-If no one steps up for a month, the service keeps running untouched. It does not need daily care. That is precisely why this tool was picked over flashier alternatives: the maintenance story is boring on purpose.
+- Monthly: run the update command above (10 minutes).
+- Nightly: automated backup, checked weekly by glancing at the dump file size (5 minutes a week).
+- Ad hoc: if the VPS provider sends an invoice or a security notice, forward it to the community fund contact.
+
+There is no on call rotation because there is nothing that pages you. If the box dies, we restore from last night's dump onto a new VPS in under an hour. That is the entire commitment. The current owner candidate is whoever claimed the infra slot on the board; if nobody steps up within a month, we shrink back to GitHub traffic stats and try again next season.
 
 ## How to back out
 
-- **Export:** Plausible has a public stats API and CSV export in the dashboard. A year of data exports in minutes, so nothing is held hostage by the format.
-- **Revert:** remove the Plausible script tag from member sites and put back whatever they used before. Nothing on the server is load-bearing for the rest of the site.
-- **Decommission:** `docker compose down`, delete the VPS, done. No lock-in, no migration debt, no database to migrate away from later.
+The back-out plan matters more than the install, because it proves this is reversible:
 
----
+1. Export: `pg_dump` gives us one portable SQL file, or the Umami API at [API docs](https://umami.is/docs/api) lets us pull daily aggregate counts as JSON for a permanent record independent of the database engine.
+2. Remove: stop the container, drop the DNS record for the analytics subdomain, delete the tracking script snippet from any page. The site keeps working; we just stop counting.
+3. Return to what we use now: GitHub repo traffic remains available at all times as the fallback, and if we ever want a hosted service again, the exported JSON restores into anything that takes daily counts.
 
-## Why not just keep GA
-
-Because the community can do better with its own data. Self-hosted analytics means no consent banner gymnastics, no third party profiling visitors, and a number the board can look at directly without an account somewhere else. The trade is one volunteer's monthly hour, which is a fair price for owning the story about your own audience rather than renting it back.
-
----
-
-## A note on scale and growth
-
-If the community grows and analytics demand outgrows one small VPS, the honest upgrade path is a slightly larger host or a managed Postgres and ClickHouse pair, still under CAD $50 per month. That is still cheaper in practice than the aggregate of individual subscriptions across member sites, and it scales without a new admin of what member sites would otherwise pay across subscriptions, and the export path means the tool never becomes a trap even if it outlives its original purpose.
-
----
-
-*Draft for the BC + AI board. editorialState: draft.*
+Nothing about this plan locks us in, no credentials are stored anywhere except the VPS provider account (which belongs to the community fund, not to me), and nothing touches existing BC + AI systems: we deploy to a fresh subdomain and only add one script tag when we are ready.
