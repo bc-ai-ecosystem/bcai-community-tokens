@@ -1,0 +1,134 @@
+[
+  {
+    "program": "Arts & Culture Grant Program, organizations",
+    "funder": "City of Abbotsford",
+    "opens": "2026-11-01",
+    "closes": "2027-01-31",
+    "amountRange": "$1,500 to $5,000 per organization ($25,000 total for 2027)",
+    "whatItFunds": "Public arts and culture projects that take place in Abbotsford, from registered or unregistered non-profits.",
+    "fit": "An FV + AI creative-AI or AI Film Club showcase held in Abbotsford; applicants must be based in Abbotsford or the Fraser Valley, so ask the City whether the FV + AI chapter qualifies when the society's office is in Vancouver. No charity status needed.",
+    "sourceUrl": "https://www.abbotsford.ca/culture-grants",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "General Grants",
+    "funder": "Real Estate Foundation of BC",
+    "opens": "2027-01-05",
+    "closes": "2027-02-02",
+    "amountRange": "typically $10,000 to $50,000 for small one-year projects",
+    "whatItFunds": "Projects in BC related to land use and real estate.",
+    "fit": "The BC Public Compute Project's work on data centre land and water use is the only BC + AI fit; incorporated societies are eligible and charity status is not required.",
+    "sourceUrl": "https://refbc.ca/grants",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Multiculturalism and Anti-Racism Program, Events component",
+    "funder": "Canadian Heritage",
+    "opens": "2027-01-13",
+    "closes": "2027-02-24",
+    "amountRange": "up to $100,000 per event per fiscal year; up to $200,000 over two fiscal years for a recurring event",
+    "whatItFunds": "Events by Canadian not-for-profits that advance multiculturalism and anti-racism; this intake covers events starting August 1 to November 30, 2027.",
+    "fit": "The Futureproof Festival of AI (October 2027) falls in this intake's event dates if its program carries multicultural and anti-racism aims; charity status is not required. The portal is down, so applications go by email to a regional office.",
+    "sourceUrl": "https://www.canada.ca/en/canadian-heritage/services/funding/multiculturalism-anti-racism/events.html",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Community Grants, General Community Grant",
+    "funder": "Township of Langley",
+    "opens": "2026-12-01",
+    "closes": "2027-02-28",
+    "amountRange": "up to $2,750",
+    "whatItFunds": "Community events and projects that directly benefit at least 250 Township of Langley residents.",
+    "fit": "An FV + AI meetup series or public event held in the Township; registered non-profit societies are eligible, so charity status is not required.",
+    "sourceUrl": "https://grants.tol.ca/prog/community_grant/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Community Grants, spring intake",
+    "funder": "City of Burnaby",
+    "opens": "unknown",
+    "closes": "2027-03-01",
+    "amountRange": "not stated on the page",
+    "whatItFunds": "Programs by non-profit groups that benefit Burnaby residents; the number of residents served is assessed.",
+    "fit": "Only a BC + AI program run in Burnaby, such as a Local AI Fundamentals workshop series at a Burnaby venue; charity status is not required.",
+    "sourceUrl": "https://www.burnaby.ca/our-city/get-involved/grants/community-grants",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Net Good Grants",
+    "funder": "CIRA (Canadian Internet Registration Authority)",
+    "opens": "2027-01-25",
+    "closes": "2027-03-10",
+    "amountRange": "not stated on the application pages",
+    "whatItFunds": "Community-led work that closes Canada's digital divides in infrastructure, online safety and policy engagement.",
+    "fit": "AI scam and online-safety training for seniors or newcomers, or BC Public Compute Project policy work; non-profits can apply without charity status, but CIRA asks for audited financial statements and three outside letters of support.",
+    "sourceUrl": "https://www.cira.ca/en/grants/how-apply/",
+    "accessed": "2026-12-11"
+  },
+  {
+    "program": "Arts Across Canada and Abroad, Public Outreach",
+    "funder": "Canada Council for the Arts",
+    "opens": "unknown",
+    "closes": "2027-04-21",
+    "amountRange": "not stated on the page",
+    "whatItFunds": "Activities that build connections between artists and diverse audiences and contribute to public appreciation of the arts in Canada.",
+    "fit": "AI Film Club public screenings or the festival's arts program, framed as arts activity; the Council's applicant profiles require a Canadian not-for-profit and do not require charity status. The Council opens fixed-deadline components about two months before the deadline.",
+    "sourceUrl": "https://canadacouncil.ca/funding/grants/arts-across-canada/public-outreach",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Sector Development Stream",
+    "funder": "Island Coastal Economic Trust",
+    "opens": "rolling",
+    "closes": "rolling",
+    "amountRange": "up to $30,000 (50% of project costs)",
+    "whatItFunds": "Sector development projects by not-for-profits in the Trust's region, which includes the Comox Valley.",
+    "fit": "CV + AI sector-building work, such as an AI skills series for Comox Valley businesses; BC + AI must fund the other half. No charity status needed.",
+    "sourceUrl": "https://islandcoastaltrust.ca/sector-development-stream/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Accelerate",
+    "funder": "Mitacs",
+    "opens": "rolling",
+    "closes": "rolling",
+    "amountRange": "$15,000 research award per 4 or 6 month internship; partner pays from $7,500",
+    "whatItFunds": "Graduate student research internships with partner organizations, including incorporated not-for-profits.",
+    "fit": "A graduate intern on BC Public Compute Project research; not-for-profit projects must show an economic or productivity angle and BC + AI pays the partner share. No charity status needed.",
+    "sourceUrl": "https://www.mitacs.ca/our-programs/accelerate/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Explore and Create, Artistic Creation",
+    "funder": "Canada Council for the Arts",
+    "opens": "rolling",
+    "closes": "rolling",
+    "amountRange": "not stated on the page",
+    "whatItFunds": "Creation of new artistic work by Canadian artists, groups and arts organizations.",
+    "fit": "An AI Film Club or AI Animation & Filmmaking Accelerator project framed as artistic creation; apply any time before the project starts. No charity status needed.",
+    "sourceUrl": "https://canadacouncil.ca/funding/grants/explore-and-create",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Supporting Artistic Practice, Sector Support, Innovation and Development",
+    "funder": "Canada Council for the Arts",
+    "opens": "rolling",
+    "closes": "rolling",
+    "amountRange": "not stated on the page",
+    "whatItFunds": "Projects that support the growth, strengthening and development of the arts sector by artists, cultural connectors, groups and organizations.",
+    "fit": "AI Upgrade workshops on creative workflows for BC artists, framed as arts-sector development; apply any time before the project starts. No charity status needed.",
+    "sourceUrl": "https://canadacouncil.ca/funding/grants/supporting-artistic-practice/sector-innovation-and-development",
+    "accessed": "2026-12-14"
+  },
+  {
+    "program": "Electoral Area Grant-in-Aid",
+    "funder": "Fraser Valley Regional District",
+    "opens": "rolling",
+    "closes": "rolling",
+    "amountRange": "not stated on the page",
+    "whatItFunds": "Non-profit community groups or individuals that provide a service or benefit to an FVRD electoral area community.",
+    "fit": "Only an FV + AI event or program held in an FVRD electoral area (the rural areas outside the cities); no society or charity requirement is stated.",
+    "sourceUrl": "https://fvrd.ca/EN/main/government/grant-in-aid-programs.html",
+    "accessed": "2026-12-14"
+  }
+]
