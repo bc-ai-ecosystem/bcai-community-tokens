@@ -1,0 +1,39 @@
+# BC + AI 2026 year in review (draft for Kris)
+
+*Draft note: everything below comes from four public pages, [events](https://bc-ai.ca/events), [news](https://bc-ai.ca/news), [communities](https://bc-ai.ca/communities) and [videos](https://bc-ai.ca/videos). Every number and name links to the page it came from. Kris: please edit freely, especially the framing in the last two sections.*
+
+## The year in one paragraph
+
+2026 was a year of showing up. BC + AI ran 44 upcoming gatherings across British Columbia at the close of the year, split Vancouver 31, Fraser Valley 4 and Comox Valley 3, with 40 in person and 4 online, according to the [events page](https://bc-ai.ca/events). The [news page](https://bc-ai.ca/news) records what came out of those rooms: civic simulations built from open data, a Responsible AI Professional certification cohort finishing its capstone projects, an AI Builders Fellowship funding two builders, and a festival that started in one Vancouver room. The [communities page](https://bc-ai.ca/communities) shows the standing groups behind it all: Vancouver AI, FV + AI Fraser Valley AI, CV + AI Comox Valley, Physical AI & Robotics, AI Film Club, Mind, AI & Consciousness, Ed + AI, the AI Ethical Futures Lab, Life Sciences & AI and AI Creativity + Design. The [videos page](https://bc-ai.ca/videos) keeps the record: talks, capstones, student films and prompt-challenge entries, all published with dates and names attached.
+
+## What we ran
+
+The calendar tells the story. On the [events page](https://bc-ai.ca/events), Vancouver AI Community Meetups run through the year, including [Vancouver AI Meetup 30 at the H.R. MacMillan Space Centre](https://bc-ai.ca/news/vancouver-ai-meetup-30-space-centre) and the December 2026 edition on December 16. Fraser Valley ran its own chapter: the first FV + AI meetup happened in December 2025, per the [communities page](https://bc-ai.ca/communities), and by [December 9, 2026](https://bc-ai.ca/news/fv-ai-december-2026-recap) it was holding regular monthly meetups with recaps published afterward. Comox Valley did the same: [CV + AI Community Meetup #6, The Local AI Commons](https://bc-ai.ca/photographs/2026-10-06-cv-ai-community-meetup-6-the-local-ai-commons), with images supplied by Lourdes Gant.
+
+The programs ran alongside the meetups. The Responsible AI Professional certification produced a full cohort of capstone projects, including Gordon Hamilton's talk on [Data for Good and Nonprofits](https://bc-ai.ca/videos/2026-10-23-ai-ready-vancouver-data-for-good-and-nonprofits-gordon) published October 23, 2026. The AI Builders Fellowship funded two people: the site says it plainly in a headline on the [news page](https://bc-ai.ca/news), "We Meant to Fund One Builder. We Funded Two." The Animation Accelerator produced student work too, like Felipe Ruiz Reyes's short film published July 15, 2026, per the [videos page](https://bc-ai.ca/videos).
+
+## Where we showed up
+
+The Futureproof Festival of AI 2026 grew from a Vancouver meetup into a national conversation, and the news page has both sides of that: ["We Need to Talk About AI"](https://bc-ai.ca/news/futureproof-festival-regional-story-national-invitation) and the build recap, ["The Robots in the Lobby"](https://bc-ai.ca/news/the-robots-in-the-lobby). At Futureproof 2026, Amber Case spoke on [Why Technology Stole Our Human Time](https://bc-ai.ca/videos/2026-12-10-why-technology-stole-our-human-time-amber-case-at-futureproof), published December 10, 2026.
+
+Vancouver's data-centre motion got a public response: ["public power should mean public benefit"](https://bc-ai.ca/news/vancouver-data-centre-motion-what-changes). And the year ended with twenty-two Vancouvers: a live SkyTrain twin, three isometric cities and a bus game on real TransLink routes, all built from open data. The [lead story on the news page](https://bc-ai.ca/news/vancouver-civic-simulations), by Kris Krüg dated December 12, 2026, credits Daniel (@imnotchalk) for Isometric Vancouver.
+
+## What we said in public
+
+The biggest public conversation of the year was about what kind of AI province BC wants. [Taleeb Noormohamed, Parliamentary Secretary for AI](https://bc-ai.ca/videos/2026-10-21-taleeb-noormohamed-parliamentary-secretary-for-ai-real-talk) had a Real Talk session on October 21, 2026, and the news page recorded an unscripted hour with him as ["Most People My Age Hate AI"](https://bc-ai.ca/news/taleeb-noormohamed-unscripted-watch-guide). The same conversation filled a room: Vancouver AI Meetup #32 on Data for Good drew what the [recap](https://bc-ai.ca/news/vancouver-ai-meetup-32-data-for-good-taleeb-noormohamed-recap) calls 1,700 data nerds on a waiting list.
+
+The certification work went public too. ["You're responsible for AI at work"](https://bc-ai.ca/news/what-the-first-rap-cohorts-built) asked what certification gets you, and Kris Krüg published [How Much AI Is Too Much?](https://bc-ai.ca/videos/2026-12-12-how-much-ai-is-too-much-kris-kr-g-on-brewster-kahle-and-) on December 12, 2026, a conversation with Brewster Kahle and Angelica Lim from the Responsible AI Professional program. Other public pieces on the [news page](https://bc-ai.ca/news) that year: ["Who buys it if it works?"](https://bc-ai.ca/news/who-buys-it-if-it-works), ["Why is AI heavy industry for BC power andpolicy?"](https://bc-ai.ca/news/ai-is-heavy-industry-now) and ["What BC Can Bring to Canada's AI Future"](https://bc-ai.ca/news/what-bc-can-bring-to-canadas-ai-future).
+
+## Who made it happen
+
+The community groups carry most of the work, under the names their own pages use on the [communities page](https://bc-ai.ca/communities): Vancouver AI, FV + AI: Fraser Valley AI, CV + AI: Comox Valley AI Community Meetup, Physical AI & Robotics, AI Film Club, Mind, AI & Consciousness (MAC), Ed + AI: Education Meetup, AI Ethical Futures Lab, Life Sciences & AI and AI Creativity + Design.
+
+The hosts show up in the record by name. Darren Coleman hosted FV + AI at Coleman Technologies for the December 2026 meetup, per the [event page](https://bc-ai.ca/events/2026-12-09-fv-ai-december-fraser-valley-ai-community-meetup). Michelle Diamond photographed the January 2026 Vancouver AI Meetup, per the [events page](https://bc-ai.ca/events). Lourdes Gant supplied images for CV + AI #6. Kevin Friel led an AI Film Club session on January 14, and FriendsQuarters at 116 W Hastings St hosted the AI Happy Hour series, all listed on the [events page](https://bc-ai.ca/events). Parker Street Studios hosted the AI Ethical Futures Lab, and Ethọ́s Lab hosted ED + AI, both per the same page.
+
+The film work belongs to its makers: Arno Apeldoorn, Alex Yesilcimen, Tom Hackett, Magenta Rúne, Jai Djwa, Les Merson, Mayumi and Carly Cheung all published entries through the Film Club prompt challenges on the [videos page](https://bc-ai.ca/videos), and Kris Krüg is named as author of the civic simulations lead story.
+
+## What is next
+
+The calendar already runs into 2027 on the [events page](https://bc-ai.ca/events): AI Happy Hour at FriendsQuarters continues monthly, CV + AI Community Meetup #9 and #10 are scheduled for Comox Valley, ED + AI #17 and #18 for Ethọ́s Lab, and the Responsible AI Professional Certification has a January 2027 cohort. The [videos page](https://bc-ai.ca/videos) keeps publishing as things happen, so the record of 2027 will build the same way this one did.
+
+For funders reading this: the honest summary is that a volunteer network kept showing up all year, in three regions and ten community groups, and published what happened. The [membership page](https://bc-ai.ca/membership) and [partners page](https://bc-ai.ca/about/partners) are where that support goes.
