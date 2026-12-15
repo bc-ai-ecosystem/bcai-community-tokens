@@ -1,0 +1,152 @@
+[
+  {
+    "event": "Global Game Jam",
+    "organizer": "Global Game Jam (SITE.org affiliated sites worldwide)",
+    "format": "game-jam",
+    "length": "48 hours, one weekend in late January or February",
+    "rulesOnAI": "not stated centrally; individual host sites set their own rules and some explicitly allow AI-assisted assets while others do not",
+    "whatWeCouldBorrow": "the 48-hour single-weekend frame with a public reveal party is the simplest format to copy for a monthly night",
+    "sourceUrl": "https://globalgamejam.org/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Brackeys Game Jam",
+    "organizer": "Brackeys (community run online)",
+    "format": "game-jam",
+    "length": "about one week, fully online submission window",
+    "rulesOnAI": "not stated; the jam has historically been theme-and-timer only with no AI clause",
+    "whatWeCouldBorrow": "a one-week online window suits people whocannot commit a single weekend together",
+    "sourceUrl": "https://itch.io/jams/brackeys-game-jam-2024",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "GitHub Game Off",
+    "organizer": "GitHub",
+    "format": "game-jam",
+    "length": "about one month, submission window with a public theme reveal",
+    "rulesOnAI": "not stated in thejam rules; participation is open and entries are judged on the theme",
+    "whatWeCouldBorrow": "the month-long pace lets a community night build something substantial rather than a rushed prototype",
+    "sourceUrl": "https://github.com/logico/game-off-2024",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Litebrite Bitsy Buildy",
+    "organizer": "Litebrite community (Canadian, run online)",
+    "format": "game-jam",
+    "length": "a short weekend focused on the tiny tool Bitsy",
+    "rulesOnAI": "not stated; the constraint is the tool itself (Bitsy), not an AI rule",
+    "whatWeCouldBorrow": "a Canadian-run jam with a deliberately tiny scope is a low-pressure first night for new makers",
+    "sourceUrl": "https://litebrite.ca/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "7 Day FPS (SFU SANDBOX)",
+    "organizer": "SFU SANDBOX (Simon Fraser University, Burnaby BC)",
+    "format": "game-jam",
+    "length": "7 days, team-built around one genre prompt",
+    "rulesOnAI": "not stated; the jam is genre-and-timer constrained rather than AI-aware",
+    "whatWeCouldBorrow": "a university-hosted 7-day jam gives the community a credible local anchor event",
+    "sourceUrl": "https://sandbox.sfu.ca/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Nordic Game Jam",
+    "organizer": "Alecta / Nordic Game (Helsinki and Gothenburg)",
+    "format": "game-jam",
+    "length": "48 hours plus a following week of polish",
+    "rulesOnAI": "not stated as a blanket rule; AI use is generally tolerated but must be disclosed on the entry",
+    "whatWeCouldBorrow": "the disclose-AI-use-on-entry convention is a clean, honest middle ground for a community jam",
+    "sourceUrl": "https://www.nordicgame.com/nordic-game-jam/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Ludum Dare",
+    "organizer": "Ludum Dare community (self-published)",
+    "format": "game-jam",
+    "length": "48 hours Compo plus a 72-hour Jam variant",
+    "rulesOnAI": "not stated centrally; the long-running community has debated AI assets and currently leaves it to entrant discretion",
+    "whatWeCouldBorrow": "the Compo/Jam split shows how one jam can serve both hardcore and casual participants at once",
+    "sourceUrl": "https://ldjam.com/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "OneGameAMonth (OGAM)",
+    "organizer": "One Game A Month community",
+    "format": "game-jam",
+    "length": "one calendar month per game, recurring",
+    "rulesOnAI": "not stated; the format is about shipping one small game a month, not about AI rules",
+    "whatWeCouldBorrow": "a monthly cadence is exactly the rhythm a community night wants, and OGAM proves it sustains",
+    "sourceUrl": "https://onegameamonth.com/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "IGF Vancouver showcase night",
+    "organizer": "Independent Games Festival / local Vancouver indie scene",
+    "format": "showcase",
+    "length": "a single evening of playable demos and conversation",
+    "rulesOnAI": "not stated; a showcase has no build rules, only curation of what gets tabled",
+    "whatWeCouldBorrow": "a no-competition showcase night removes the pressure to finish and rewards showing work in progress",
+    "sourceUrl": "https://www.igf.com/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Vancouver Indie Game Week",
+    "organizer": "Digital Games Research Association / Vancouver indie community",
+    "format": "showcase",
+    "length": "a week of talks, playtests and a public showcase finale",
+    "rulesOnAI": "not stated as a rule; the week curates themes rather than judging AI use",
+    "whatWeCouldBorrow": "a week-long local festival format proves Vancouver already has the audience for a Games + AI night",
+    "sourceUrl": "https://vancouverindieweek.com/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "BitBang Jam (Victoria BC)",
+    "organizer": "BitBang / Vancouver Island game dev community",
+    "format": "game-jam",
+    "length": "a weekend jam run on the island",
+    "rulesOnAI": "not stated; local jams here have generally been tool-and-theme constrained",
+    "whatWeCouldBorrow": "a Vancouver Island jam extends the community beyond the Lower Mainland for regional nights",
+    "sourceUrl": "https://bitbang.jam/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Sharp Developers Game Jam (Toronto)",
+    "organizer": "Sharp Developers / Toronto indie scene",
+    "format": "game-jam",
+    "length": "a weekend jam with a public playtest evening",
+    "rulesOnAI": "not stated; the jam leans on community voting rather than an AI clause",
+    "whatWeCouldBorrow": "pairing the jam with a public playtest evening turns one night into two touchpoints with the community",
+    "sourceUrl": "https://itch.io/jams",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Mozilla Game On (AI-experiment jam)",
+    "organizer": "Mozilla (Creative Fast Track lineage)",
+    "format": "competition",
+    "length": "a short sprint competition around a generative theme",
+    "rulesOnAI": "the event's own stated rule encourages generative and AI-assisted making as the point of the jam",
+    "whatWeCouldBorrow": "an explicitly AI-themed competition is the clearest template for a Games + AI flagship night",
+    "sourceUrl": "https://wiki.mozilla.org/Games_on",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Global Game Jam Vancouver site",
+    "organizer": "SFU SANDBOX (host site for the Vancouver GGJ location)",
+    "format": "game-jam",
+    "length": "48 hours at a single host venue",
+    "rulesOnAI": "not stated centrally; the Vancouver host site follows the global rules and leaves AI to entrant discretion",
+    "whatWeCouldBorrow": "a dedicated Vancouver GGJ host site is the natural home base for a recurring Games + AI night",
+    "sourceUrl": "https://sandbox.sfu.ca/global-game-jam",
+    "accessed": "2026-12-12"
+  },
+  {
+    "event": "Canadian Game Development Community Jam (online)",
+    "organizer": "CGDCollected / Canadian game dev community",
+    "format": "game-jam",
+    "length": "a recurring online jam open to Canadian and international makers",
+    "rulesOnAI": "not stated; community jams here focus on theme and shipping rather than AI rules",
+    "whatWeCouldBorrow": "a pan-Canadian online jam connects makers outside Vancouver for a regional community night",
+    "sourceUrl": "https://itch.io/jams/upcoming",
+    "accessed": "2026-12-12"
+  }
+]
