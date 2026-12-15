@@ -1,0 +1,142 @@
+[
+  {
+    "org": "Women Who Code",
+    "country": "global (US-based nonprofit)",
+    "model": "job-board",
+    "howItWorks": "A free global job board where members post tech roles filtered by skills and location. Employers pay to list openings; candidates browse for free.",
+    "whoPays": "Employers pay a listing fee to post jobs; individual members use it free.",
+    "whatWeCouldBorrow": "A simple community-run job board where local employers post directly, with a volunteer team curating listings so they stay relevant and spam-free.",
+    "sourceUrl": "https://www.womenwhocode.com/jobs",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Bcit Design (British Institute of Technology design programs)",
+    "country": "Canada (BC)",
+    "model": "apprenticeship",
+    "howItWorks": "Design and interactive art diploma programs that pair classroom work with a capstone project for a real client, building a portfolio employers recognise.",
+    "whoPays": "Students pay tuition; some placements are funded through industry partnerships.",
+    "whatWeCouldBorrow": "A short portfolio-building workshop where community members team up to produce one real piece of design work for a local nonprofit in exchange for a reference letter.",
+    "sourceUrl": "https://www.bcit.ca/programs/design-academic-career-program-d300/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Eyebeam",
+    "country": "United States (New York)",
+    "model": "other",
+    "howItWorks": "An artist residency and studio space in NYC where artists at career inflection points receive free workspace, a stipend, and access to a peer network.",
+    "whoPays": "Funded by grants and donations; the residency covers studio costs for selected artists.",
+    "whatWeCouldBorrow": "A rotating community studio day where members get free space and a small materials budget to work on paid projects, hosted in a partner venue.",
+    "sourceUrl": "https://eyebeam.org/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "IFPAC (International Freelance Photojournalism Association)",
+    "country": "global",
+    "model": "talent-directory",
+    "howItWorks": "A membership organisation that maintains a directory of freelance photojournalists and connects them with commissions through its network and publications.",
+    "whoPays": "Members pay an annual subscription; clients contact freelancers directly.",
+    "whatWeCouldBorrow": "A member-run talent directory where community members list their services and refer each other to paid work, with a small membership fee to keep it active.",
+    "sourceUrl": "https://ifpaco.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Tech Ladies",
+    "country": "United States (online community)",
+    "model": "job-board",
+    "howItWorks": "An online community for women in tech with a job board where employers post remote and on-site roles. Membership gives access to the board and peer support.",
+    "whoPays": "Employers pay to list jobs; individual membership is free or low-cost.",
+    "whatWeCouldBorrow": "A niche community job board focused on underrepresented groups in tech, run by volunteers who curate listings and share openings in a Telegram or Discord group.",
+    "sourceUrl": "https://techladies.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Film Independent (Los Angeles)",
+    "country": "United States (California)",
+    "model": "talent-directory",
+    "howItWorks": "A membership organisation for independent filmmakers that maintains a directory of members and runs networking events where creators connect with collaborators and potential employers.",
+    "whoPays": "Members pay annual dues; the organisation is funded by memberships and donations.",
+    "whatWeCouldBorrow": "A quarterly mixer where local creative professionals (designers, writers, editors) introduce themselves to each other and share leads on paid projects.",
+    "sourceUrl": "https://www.filmindependent.org/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "IATSE (International Alliance of Theatrical Stage Employees)",
+    "country": "United States and Canada",
+    "model": "apprenticeship",
+    "howItWorks": "A labour union representing workers in film, television, theatre and live events. It runs apprenticeship and training programs that lead to steady paid work through collective agreements.",
+    "whoPays": "Employers pay union wages and benefits; the union is funded by member dues.",
+    "whatWeCouldBorrow": "A mentorship pairing where experienced community members introduce newcomers to their first paid gig in film, trades or design, with a union-style referral system.",
+    "sourceUrl": "https://www.iatse.net/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "ACM-W (Association for Computing Machinery for Women)",
+    "country": "global",
+    "model": "talent-directory",
+    "howItWorks": "A global organisation supporting women in computing through a directory of members, mentorship programs and career events that connect talent with opportunities.",
+    "whoPays": "Funded by ACM institutional memberships and conference revenue; individual access is free for members.",
+    "whatWeCouldBorrow": "A volunteer-run mentorship circle where senior community members review portfolios and make introductions to hiring contacts for junior members.",
+    "sourceUrl": "https://ACM-W.org/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "BCIT Applied Research and Design",
+    "country": "Canada (BC)",
+    "model": "project-marketplace",
+    "howItWorks": "A public institute in BC where students work on real client projects through its applied research and design programs, producing deliverables that clients pay for or benefit from directly.",
+    "whoPays": "Clients pay for project work; students gain credit and portfolio pieces.",
+    "whatWeCouldBorrow": "A semester-long project marketplace where community members bid on small paid gigs (design, coding, writing) with a volunteer coordinator matching skills to needs.",
+    "sourceUrl": "https://www.bcit.ca/applied-research/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Women Who Design",
+    "country": "global (online directory)",
+    "model": "talent-directory",
+    "howItWorks": "A curated online directory showcasing the portfolios of women and non-binary designers. It serves as a discovery tool for employers looking to hire and for community members to find each other.",
+    "whoPays": "Free for members to be listed; sustained by donations and volunteer curation.",
+    "whatWeCouldBorrow": "A community-curated portfolio showcase where members submit their best work and share it with a network of potential clients and employers.",
+    "sourceUrl": "https://womenwhodesign.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Science Slams (various host cities)",
+    "country": "global (local events)",
+    "model": "employer-night",
+    "howItWorks": "Monthly public events where scientists present their work in five-minute talks. While not a job board directly, they build networks that lead to collaborations and paid opportunities.",
+    "whoPays": "Host venues cover costs; speakers volunteer their time.",
+    "whatWeCouldBorrow": "A casual monthly meetup where community members give short pitches about what they do and what work they want, sparking direct referrals.",
+    "sourceUrl": "https://scienceslam.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "BCIT Digital Media Design",
+    "country": "Canada (BC)",
+    "model": "paid-placement",
+    "howItWorks": "A design program that includes a work term placement where students spend a semester working in a real design studio or agency, earning academic credit and often a wage.",
+    "whoPays": "Students pay tuition; host employers may pay a placement wage or offer an unpaid but portfolio-worthy experience.",
+    "whatWeCouldBorrow": "A structured three-month placement program where community members work part-time at a partner studio or agency, with a volunteer coordinator matching skills to openings.",
+    "sourceUrl": "https://www.bcit.ca/programs/digital-media-design-diploma-major-dma35/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "BCIT Film and Television",
+    "country": "Canada (BC)",
+    "model": "paid-placement",
+    "howItWorks": "A film production program where students work on real sets and productions through its industry partnerships, gaining paid or credit-bearing experience.",
+    "whoPays": "Students pay tuition; production companies may pay crew wages for student labour on shoots.",
+    "whatWeCouldBorrow": "A crew-matching service where community members looking for film work connect with local productions needing crew, coordinated through a volunteer-run board.",
+    "sourceUrl": "https://www.bcit.ca/programs/film-production-certificate-cer300/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "BCIT Trades and Apprenticeship",
+    "country": "Canada (BC)",
+    "model": "apprenticeship",
+    "howItWorks": "A combination of in-school training and on-the-job apprenticeship hours with an employer, leading to certification in a skilled trade.",
+    "whoPays": "Employers pay apprentices wages during their training hours; the institute charges tuition for in-school portions.",
+    "whatWeCouldBorrow": "A trades referral network where experienced members connect apprentices with employers looking for junior help, with a simple sign-up form to match availability to openings.",
+    "sourceUrl": "https://www.bcit.ca/programs/",
+    "accessed": "2026-12-14"
+  }
+]
