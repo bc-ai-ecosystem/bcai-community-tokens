@@ -1,0 +1,542 @@
+[
+  {
+    "event": "AI Film Club: 1/08",
+    "date": "2026-01-09",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-01-09-ai-film-club-1-08",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup - January 2026",
+    "date": "2026-01-28",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-01",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: 2/12",
+    "date": "2026-02-12",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-02-13-ai-film-club-2-12",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup: February 2026",
+    "date": "2026-02-25",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-02",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: March 2026",
+    "date": "2026-03-12",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-03-13-ai-film-club-03-12",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup: March 2026",
+    "date": "2026-03-25",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-03",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: 04/09",
+    "date": "2026-04-09",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-04-10-ai-film-club-04-09",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup: April 2026",
+    "date": "2026-04-29",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-04",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "BC + AI Life Sciences Meetup #0",
+    "date": "2026-05-05",
+    "community": "BC + AI Life Sciences Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-05-05-life-sciences-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup: May 2026",
+    "date": "2026-05-27",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-05",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: 06/11",
+    "date": "2026-06-11",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-06-12-ai-film-club-06-11",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup #30: June 2026",
+    "date": "2026-06-24",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-06",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Ethical Futures Lab #5",
+    "date": "2026-07-07",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://bc-ai.ca/events/2026-07-08-ai-ethical-futures-lab-5",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: 07/09",
+    "date": "2026-07-09",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-07-10-ai-film-club-07-09",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Happy Hour",
+    "date": "2026-07-17",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/2026-07-17-ai-happy-hour",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI in Education Meetup #11",
+    "date": "2026-07-23",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-07-24-ai-in-education-meetup-11",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup #31: July 2026",
+    "date": "2026-07-29",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-07",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Ethical Futures Lab #6: AI Transparency…",
+    "date": "2026-08-04",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://bc-ai.ca/events/2026-08-05-ai-ethical-futures-lab-6",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "CV + AI Community Meetup #4: Backyard BBQ",
+    "date": "2026-08-05",
+    "community": "CV + AI Community Meetup",
+    "city": "Courtenay",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-08-05-cv-ai-community-meetup-4-backyard-bbq",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "BC + AI Life Sciences Meetup #3",
+    "date": "2026-08-12",
+    "community": "BC + AI Life Sciences Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-08-12-bc-ai-life-sciences-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: 08/13",
+    "date": "2026-08-13",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-08-14-ai-film-club-08-13",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI, Creativity + Student Agency with Philippe…",
+    "date": "2026-08-20",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-08-21-ai-in-education-meetup-12",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Happy Hour at FriendsQuarters",
+    "date": "2026-08-21",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/2026-08-21-ai-happy-hour",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup #32: Data for Good",
+    "date": "2026-08-26",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-08",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Ethical Futures Lab #7",
+    "date": "2026-09-01",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://bc-ai.ca/events/2026-09-02-ai-ethical-futures-lab-7",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "BC + AI Life Sciences Meetup #4",
+    "date": "2026-09-08",
+    "community": "BC + AI Life Sciences Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-09-08-bc-ai-life-sciences-clinical-ai-in-practice",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "FV+AI Meetup #1: Fraser Valley AI Launch",
+    "date": "2026-09-09",
+    "community": "FV + AI Community Meetup",
+    "city": "Langley Twp",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-09-09-fv-ai-launch-fraser-valley-community-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club with Kevin Friel | Sept 10",
+    "date": "2026-09-10",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-09-10-ai-film-club-with-kevin-friel-sept-10",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Happy Hour at FriendsQuarters #5: Summer's End",
+    "date": "2026-09-18",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/2026-09-18-ai-happy-hour-at-friendsquarters-5-summers-end",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "ED + AI #13: Where You Stand on the Future of…",
+    "date": "2026-09-24",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-09-24-ed-ai-13-the-first-month-back",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Meetup #33: AI Safety & Transparency",
+    "date": "2026-09-30",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-09-30-vancouver-ai-meetup-33-september-30-at-the-space-centre",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "CV + AI Community Meetup #6: The Local AI Commons",
+    "date": "2026-10-06",
+    "community": "CV + AI Community Meetup",
+    "city": "Courtenay",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-01-cv-ai-community-meetup-6-the-local-ai-commons",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Ethical Futures Lab #8: AI election questions",
+    "date": "2026-10-06",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-07-ai-ethical-futures-lab-8",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AHH FQ: VIFF Edition",
+    "date": "2026-10-08",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-08-ahh-fq-viff-edition",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "BC + AI Life Sciences: Taking action for the…",
+    "date": "2026-10-13",
+    "community": "BC + AI Life Sciences Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-13-bc-ai-life-sciences-patient-facing-ai",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "FV + AI October: Fraser Valley AI Community Meetup",
+    "date": "2026-10-14",
+    "community": "FV + AI Community Meetup",
+    "city": "Langley Twp",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-14-fv-ai-october-fraser-valley-ai-community-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Happy Hour at FriendsQuarters #6",
+    "date": "2026-10-16",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-16-ai-happy-hour-at-friendsquarters-6-unmasking-the-hype",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "ED + AI #14: What Counts as Their Own Work?",
+    "date": "2026-10-22",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-22-ed-ai-14-what-counts-as-their-own-work",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Open by Design: Tools for Participation, an…",
+    "date": "2026-10-27",
+    "community": "Open by Design",
+    "city": "Vancouver",
+    "format": "other",
+    "sourceUrl": "https://bc-ai.ca/events/2026-10-27-open-by-design-tools-for-participation",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Ethical Futures Lab #9",
+    "date": "2026-11-03",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://bc-ai.ca/events/2026-11-04-ai-ethical-futures-lab-9",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "FV + AI November: Fraser Valley AI Community…",
+    "date": "2026-11-11",
+    "community": "FV + AI Community Meetup",
+    "city": "Langley Twp",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-11-11-fv-ai-november-fraser-valley-ai-community-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club with Kevin Friel | Nov 12",
+    "date": "2026-11-12",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-11-12-ai-film-club-with-kevin-friel-nov-12",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "ED + AI #15: What It Gave Back, What It Took",
+    "date": "2026-11-19",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-11-19-ed-ai-15-what-it-gave-back-what-it-took",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Happy Hour at FriendsQuarters #7: Heads…",
+    "date": "2026-11-20",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/2026-11-20-ai-happy-hour-at-friendsquarters-7-heads-down-look-up",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI, November 25: Where Humans Go",
+    "date": "2026-11-25",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-11-25-vancouver-ai-community-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Ethical Futures Lab #10",
+    "date": "2026-12-01",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://bc-ai.ca/events/2026-12-02-ai-ethical-futures-lab-10",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "CV + AI Community Meetup #8: Both Hands Full",
+    "date": "2026-12-03",
+    "community": "CV + AI Community Meetup",
+    "city": "Courtenay",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-12-03-cv-ai-community-meetup-8-both-hands-full",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Fraser Valley AI, December 9: photos, slides…",
+    "date": "2026-12-09",
+    "community": "FV + AI Community Meetup",
+    "city": "Langley Twp",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-12-09-fv-ai-december-fraser-valley-ai-community-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club with Kevin Friel | Dec 10",
+    "date": "2026-12-10",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/2026-12-10-ai-film-club-with-kevin-friel-dec-10",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Vancouver AI Community Meetup: December 2026",
+    "date": "2026-12-16",
+    "community": "Vancouver AI Community Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/2026-12-16-vancouver-ai-community-meetup",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: January 2027 (upcoming)",
+    "date": "2027-01-14",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/events/series/film-club",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Film Club: February 2027 (upcoming)",
+    "date": "2027-02-11",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://bc-ai.ca/communities/film-club",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "Surrey AI Community Meetup: January 2027 (upcoming)",
+    "date": "2027-01-20",
+    "community": "Surrey AI Community Meetup",
+    "city": "Surrey",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/series/surrey-ai",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Happy Hour at FriendsQuarters: January 2027 (upcoming)",
+    "date": "2027-01-15",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/ahh-fq-2027-01",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Happy Hour at FriendsQuarters: February 2027 (upcoming)",
+    "date": "2027-02-19",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://bc-ai.ca/events/ahh-fq-2027-02",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "ED + AI #16: January 2027 (upcoming)",
+    "date": "2027-01-28",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/communities/ai-education",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI Ethical Futures Lab #11: January 2027 (upcoming)",
+    "date": "2027-01-12",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://bc-ai.ca/communities/futures-lab",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "CV + AI Community Meetup #9: January 2027 (upcoming)",
+    "date": "2027-01-21",
+    "community": "CV + AI Community Meetup",
+    "city": "Comox Valley",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/communities/comox-valley",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "FV + AI January 2027 (upcoming)",
+    "date": "2027-01-13",
+    "community": "FV + AI Community Meetup",
+    "city": "Fraser Valley",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/communities/fraser-valley-ai",
+    "accessed": "2026-12-14"
+  },
+  {
+    "event": "BC + AI Life Sciences Meetup #5: January 2027 (upcoming)",
+    "date": "2027-01-26",
+    "community": "BC + AI Life Sciences Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/communities/life-sciences-ai",
+    "accessed": "2026-12-14"
+  }
+]
