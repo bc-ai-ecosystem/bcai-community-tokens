@@ -1,0 +1,162 @@
+[
+  {
+    "item": "City launches an AI chatbot on vancouver.ca for after-hours questions",
+    "who": "City of Vancouver",
+    "date": "2025-03-07",
+    "kind": "public-statement",
+    "status": "passed",
+    "whatItMeans": "The City deployed a public-facing AI system with an operating window of 4:30 pm to 8:30 am daily and said oversight sits with a City AI Advisory Committee. The record does not name the vendor, the model, or what happens to resident input.",
+    "sourceUrl": "https://vancouver.ca/news-calendar/new-ai-chatbot-improves-access-to-city-information-march-2025.aspx",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Council agendas carry AI-assisted live transcription through a vendor-hosted endpoint",
+    "who": "Vancouver City Council",
+    "date": "2026-07-14",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "A visible third-party provider endpoint is in use for Council proceedings. The public record does not establish the City agreement terms, every pipeline component, or where audio and transcripts are stored.",
+    "sourceUrl": "https://council.vancouver.ca/20260714/regu20260714ag.htm",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Council approves procurement changes that reshape mid-sized software purchasing",
+    "who": "Vancouver City Council",
+    "date": "2026-07-15",
+    "kind": "motion",
+    "status": "passed",
+    "whatItMeans": "Changes effective 2026-10-01 eliminate the Bid Committee, raise the sole-source threshold from ten thousand to twenty-five thousand dollars, and move Council from approving individual contract awards to setting strategic direction. This changes the approval route for a mid-sized City software purchase shortly before the new Council takes office.",
+    "sourceUrl": "https://council.vancouver.ca/20260715/documents/cfsc3.pdf",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Rezoning application at 111 East 5th Avenue and 2060 Quebec Street for a bulk data centre",
+    "who": "City of Vancouver planning record",
+    "date": "2026-07-23",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "A rezoning application would allow a bulk data centre on the site. The public record does not settle who owns it, what it consumes, or who pays for the load.",
+    "sourceUrl": "https://council.vancouver.ca/20260723/phea20260723ag.htm",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Council motion testing how the City would handle large compute proposals",
+    "who": "Vancouver City Council",
+    "date": "2026-07-15",
+    "kind": "motion",
+    "status": "introduced",
+    "whatItMeans": "A Council motion put the five project tests (ownership, consumption, who pays for the load, what remains in British Columbia, who has power over the decision) to a vote. The record does not show that any particular system was bought as a result.",
+    "sourceUrl": "https://council.vancouver.ca/20260715/documents/cfscmotion5.pdf",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Council voting records dataset used to check what Council actually decided",
+    "who": "City of Vancouver Open Data",
+    "date": "2026-05-08",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "The Open Data dataset was queried via API v2.1 on 2026-09-09 and vote No. 11790 returned zero records; the latest vote_date is 2026-04-21. The City says corresponding minutes are the official vote record.",
+    "sourceUrl": "https://opendata.vancouver.ca/explore/dataset/council-voting-records/",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "City Open Data Portal offers an Explore data with AI interface over published datasets",
+    "who": "City of Vancouver",
+    "date": "2026-10-10",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "The interface is publicly available. The public record does not establish the model behind it or how queries are logged and retained.",
+    "sourceUrl": "https://opendata.vancouver.ca/",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Undrip action plan for reconciliation with local Nations",
+    "who": "City of Vancouver",
+    "date": "2025-06-30",
+    "kind": "staff-report",
+    "status": "in-progress",
+    "whatItMeans": "The City published an action plan for reconciliation with local Nations. First Nations governments and rights holders are named as a distinct group in the guide's five project tests.",
+    "sourceUrl": "https://vancouver.ca/news-calendar/undrip-action-plan-reconciliation-local-nations-june-2025.aspx",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Voters head to the polls after record advance turnout in the 2026 election",
+    "who": "City of Vancouver",
+    "date": "2026-10-17",
+    "kind": "public-statement",
+    "status": "passed",
+    "whatItMeans": "The retrieved City hub stated voting closed at 8pm but did not expose a results link or vote totals. This retrieval limit is not evidence that the City has published no results elsewhere.",
+    "sourceUrl": "https://vancouver.ca/news-calendar/vancouver-voters-head-to-the-polls-saturday-after-record-advance-turnout-oct-2026.aspx",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Final candidate list and ballot order for the 2026 Vancouver election",
+    "who": "City of Vancouver",
+    "date": "2026-09-28",
+    "kind": "other",
+    "status": "passed",
+    "whatItMeans": "The City's final list names eight mayoral candidates with affiliations; Caliman and Gilbert have no affiliation listed. The file also lists financial agents, which the guide does not use.",
+    "sourceUrl": "https://vancouver.ca/news-calendar/candidate-list-final-ballot-order-available-for-the-2026-vancouver-election-sep-2026.aspx",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Elections BC registered candidates list for the 2026 general local elections",
+    "who": "Elections BC",
+    "date": "2026-10-17",
+    "kind": "other",
+    "status": "passed",
+    "whatItMeans": "Local authorities administer nominations and voting; Elections BC administers campaign-financing and advertising rules. The list is the institutional record behind the candidate roster.",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/Registered-Candidates-LEGE-2026-10-17.pdf",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Elections BC local third party advertising sponsors guidance",
+    "who": "Elections BC",
+    "date": "2026-09-03",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "High-level requirements for registration, sponsor identification, independence, expenses and disclosure. Detailed inclusions and exclusions live in the guide document.",
+    "sourceUrl": "https://elections.bc.ca/docs/lecfa/guide-for-local-elections-third-party-sponsors-in-bc.pdf",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "ABC Vancouver mayor re-election announcement",
+    "who": "Ken Sim (ABC Vancouver)",
+    "date": "2026-02-01",
+    "kind": "campaign-commitment",
+    "status": "promised",
+    "whatItMeans": "The incumbent's own published platform, used as a candidate record in the guide. The guide does not paraphrase it into something stronger than what was said.",
+    "sourceUrl": "https://abcvancouver.ca/2026/02/mayor-ken-sim-announces-re-election-bid-vows-to-keep-fighting-for-vancouver/",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Pete Fry mayoral campaign site",
+    "who": "Pete Fry (Green Party of Vancouver)",
+    "date": "2026-09-03",
+    "kind": "campaign-commitment",
+    "status": "promised",
+    "whatItMeans": "The candidate's own published platform, cited as a Tier 1 source for the Green Party of Vancouver record in the guide.",
+    "sourceUrl": "https://petefry.ca/",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Rebecca Bligh profile on the Federation of Canadian Municipalities board",
+    "who": "Rebecca Bligh (Vote Vancouver)",
+    "date": "2026-09-03",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "Bligh is a Federation of Canadian Municipalities board director, which the guide records alongside her municipal role as a councillor since 2018.",
+    "sourceUrl": "https://fcm.ca/en/about-fcm/board-directors/rebecca-bligh",
+    "accessed": "2027-01-29"
+  },
+  {
+    "item": "Where Vancouver parties stand on AI (The Tyee survey)",
+    "who": "Vancouver party platforms",
+    "date": "2026-08-11",
+    "kind": "public-statement",
+    "status": "in-progress",
+    "whatItMeans": "A news survey used only as a cross-check; the guide's own rule is that news stories are never the only source for a vote. Each position still traces to a City record or a candidate's own published platform.",
+    "sourceUrl": "https://thetyee.ca/News/2026/08/11/Where-Vancouver-Parties-Stand-AI/",
+    "accessed": "2027-01-29"
+  }
+]
