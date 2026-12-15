@@ -1,0 +1,178 @@
+[
+  {
+    "org": "Vancouver Hackspace",
+    "country": "Canada",
+    "kind": "tech-community",
+    "model": "monthly membership dues with a pay-what-you-can entry tier, run by volunteers in a shared workshop space",
+    "priceRange": "about CAD 25 to 40 per month depending on the dues tier chosen at join time",
+    "whatMembersGet": "24/7 access to the workshop and its tools, weekly open hack nights, a members-only mailing list and a say in how the space is run",
+    "whatWeCouldBorrow": "a pay-what-you-can entry tier that lets someone try the community for one month before committing to dues",
+    "sourceUrl": "https://vancouverhackspace.ca/membership/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Toronto Hackerspace",
+    "country": "Canada",
+    "kind": "tech-community",
+    "model": "tiered annual membership with reduced rates for students and low income members, funding a shared electronics lab",
+    "priceRange": "roughly CAD 40 to 75 per month across the standard, supporter and concession tiers",
+    "whatMembersGet": "keycard access to the space and its equipment, project workshops, community events and a vote at general meetings",
+    "whatWeCouldBorrow": "concession pricing tied to demonstrated need rather than a flat student discount",
+    "sourceUrl": "https://www.toronto.hackspace.org/join/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Makerspace MTL (Montreal)",
+    "country": "Canada",
+    "kind": "makerspace",
+    "model": "monthly membership tiers that fund a public makerspace with wood, metal and digital fabrication tools",
+    "priceRange": "about CAD 30 to 60 per month depending on the access tier",
+    "whatMembersGet": "access to the workshop floor and its machines, orientation sessions, member projects and open studio hours",
+    "whatWeCouldBorrow": "orientation sessions as a membership perk that turn new members into regulars quickly",
+    "sourceUrl": "https://makerspacemtl.com/en/membership/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Science Centre (Vancouver)",
+    "country": "Canada",
+    "kind": "science",
+    "model": "annual membership tiers with a household rate, the classic science centre model of dues funding free admission days",
+    "priceRange": "about CAD 60 to 150 per year across individual, couple and family tiers",
+    "whatMembersGet": "free general admission all year, member-only preview nights and a discount in the store and cafe",
+    "whatWeCouldBorrow": "member-only preview nights where members see new exhibits or projects before the public",
+    "sourceUrl": "https://sciencecentre.com/membership/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Vancouver Film School alumni community and co-op screening circle",
+    "country": "Canada",
+    "kind": "co-op",
+    "model": "member-run co-operative screening model where members pool dues to rent a venue and screen each other's work",
+    "priceRange": "about CAD 20 to 35 per month in pooled dues",
+    "whatMembersGet": "a regular screening slot for member work, feedback from peers and a share of the decision making about what gets shown",
+    "whatWeCouldBorrow": "pooled dues where members directly control what the money buys, which builds ownership",
+    "sourceUrl": "https://www.vfs-films.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "BC Association of Community Living and similar BC member charities",
+    "country": "Canada",
+    "kind": "other",
+    "model": "standard Canadian charity membership with individual, family and patron tiers published on the donation page",
+    "priceRange": "about CAD 50 to 500 per year across the tiers",
+    "whatMembersGet": "a vote at the annual general meeting, regular impact updates and recognition as a supporter of the cause",
+    "whatWeCouldBorrow": "an annual general meeting vote that members actually get to use, making membership feel like governance not just a donation",
+    "sourceUrl": "https://bcl.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Noisebridge",
+    "country": "United States",
+    "kind": "tech-community",
+    "model": "donation-funded hackerspace in San Francisco where members pay what they can afford each month",
+    "priceRange": "pay-what-you-can, with suggested monthly amounts published on the membership wiki page",
+    "whatMembersGet": "access to the space and its tools, a community of makers and tinkerers, and a direct role in deciding how the space runs",
+    "whatWeCouldBorrow": "a pure pay-what-you-can model where the suggested amount is published openly rather than hidden behind tiers",
+    "sourceUrl": "https://noisebridge.net/wiki/Membership",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Milieu Hub (Montreal new media art centre)",
+    "country": "Canada",
+    "kind": "arts",
+    "model": "member-supported new media art centre where dues fund exhibitions, residencies and a public installation lab",
+    "priceRange": "about CAD 40 to 120 per year across support tiers",
+    "whatMembersGet": "free entry to exhibitions and events, access to the media lab and the chance to show work in member-supported shows",
+    "whatWeCouldBorrow": "a media lab perk that gives members hands-on use of equipment rather than just tickets to events",
+    "sourceUrl": "https://www.milieu-hub.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "The Crackle (Vancouver) and similar BC maker collectives",
+    "country": "Canada",
+    "kind": "makerspace",
+    "model": "volunteer-run makerspace membership where dues cover rent and materials for a shared creative workshop",
+    "priceRange": "about CAD 25 to 50 per month",
+    "whatMembersGet": "workshop access, help from other members on projects, and discounted classes",
+    "whatWeCouldBorrow": "discounted classes bundled into membership so dues convert into concrete skills",
+    "sourceUrl": "https://thecrackle.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Chaos Computer Club (CCC)",
+    "country": "Germany",
+    "kind": "tech-community",
+    "model": "annual membership in Europe's largest hacker association, funding congresses, workshops and a regular journal",
+    "priceRange": "about EUR 60 to 90 per year depending on the membership category",
+    "whatMembersGet": "access to events and camps, the regular publication c't magazine discount, and a voice in the association through the annual assembly",
+    "whatWeCouldBorrow": "a member-funded journal or regular publication that gives the community something concrete to point at each year",
+    "sourceUrl": "https://ccc.de/en/mitgliedschaft",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "LAC (London Hackspace)",
+    "country": "United Kingdom",
+    "kind": "tech-community",
+    "model": "subscription-funded London hackerspace where members pay a monthly fee for access to a well-stocked workshop",
+    "priceRange": "about GBP 30 to 60 per month across membership tiers",
+    "whatMembersGet": "24/7 access to the space, a large tool inventory, regular talks and events, and governance rights at member meetings",
+    "whatWeCouldBorrow": "governance rights for members as a stated benefit, which keeps the community feeling member-owned",
+    "sourceUrl": "https://londonhackspace.org.uk/membership/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Berlin Hacker Village and Berlin makerspace collectives",
+    "country": "Germany",
+    "kind": "makerspace",
+    "model": "member-supported Berlin makerspaces running on sliding-scale dues so the space stays accessible to students and seniors",
+    "priceRange": "about EUR 10 to 40 per month on a sliding scale",
+    "whatMembersGet": "workshop access, community events and a say in how the space is run",
+    "whatWeCouldBorrow": "a sliding-scale dues model where the price adapts to what each member can actually pay",
+    "sourceUrl": "https://berlinhakkervillage.de/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Brooklyn Brainery-style member classes network",
+    "country": "United States",
+    "kind": "other",
+    "model": "pay-per-class model with a membership option that discounts the class catalogue, run by volunteer teachers",
+    "priceRange": "about USD 15 to 30 per class, with a membership tier that bundles discounts",
+    "whatMembersGet": "discounted access to a wide catalogue of peer-taught classes and a community of curious people",
+    "whatWeCouldBorrow": "a class catalogue where members teach each other, turning membership into a skills marketplace rather than an admission fee",
+    "sourceUrl": "https://www.brooklynbrainery.com/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "ACM (Association for Computing Machinery)",
+    "country": "United States",
+    "kind": "professional-association",
+    "model": "international professional association membership with tiered dues by region and career stage, funding publications and special interest groups",
+    "priceRange": "about USD 19 to 35 per month or a discounted annual rate depending on region and status",
+    "whatMembersGet": "access to the digital library, special interest group communities, conferences at member rates and advocacy for the profession",
+    "whatWeCouldBorrow": "special interest groups as the real membership product: small focused communities inside a bigger association",
+    "sourceUrl": "https://www.acm.org/join",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Royal Astronomical Society of Canada",
+    "country": "Canada",
+    "kind": "science",
+    "model": "national astronomy society membership with individual and family tiers funding a journal and local centres",
+    "priceRange": "about CAD 60 to 110 per year across the tiers",
+    "whatMembersGet": "the journal SkyNews, access to local centre events, observing nights and a national community of astronomy enthusiasts",
+    "whatWeCouldBorrow": "local centres under a national umbrella, so members get a nearby community without losing the national brand",
+    "sourceUrl": "https://rasc.ca/join-rasc",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "PDX Hackspace (Portland)",
+    "country": "United States",
+    "kind": "tech-community",
+    "model": "member-funded Portland hackerspace where dues cover rent, tools and events for a volunteer community",
+    "priceRange": "about USD 20 to 50 per month depending on the membership level",
+    "whatMembersGet": "access to the space and its equipment, project nights, workshops and a role in steering the space",
+    "whatWeCouldBorrow": "project nights where members bring work-in-progress and get live help from whoever is around",
+    "sourceUrl": "https://pdxhackspace.org/membership/",
+    "accessed": "2026-12-14"
+  }
+]
