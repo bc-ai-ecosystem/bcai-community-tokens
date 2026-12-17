@@ -1,0 +1,623 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:05.200
+live from the Oreium Theater in Vancouver it's
+the CloudSummit Vibe Lounge with your host Chris
+
+00:00:05.200 --> 00:00:11.200
+Krug howdy Pixel Wizard how's it going it's going
+great man hey it is Chris Krug and Kevin Fel we're
+
+00:00:11.200 --> 00:00:16.200
+here at CloudSummit Vancouver during WebSummit
+Vancouver 2025 and we're just getting kicked off
+
+00:00:16.200 --> 00:00:24.200
+with our little Vibes Lounge video blog thing here
+mhm great to be here it's uh especially the orum
+
+00:00:24.200 --> 00:00:30.200
+this place is gorgeous uh even with the soundtrack
+which may or may not be in the final video so yeah
+
+00:00:30.200 --> 00:00:35.200
+I mean I'll get right into it with you you know
+that since we did this last time you've been going
+
+00:00:35.200 --> 00:00:41.200
+deep down the rabbit hole of AI video pipelines
+effects tools and stuff and you were just telling
+
+00:00:41.200 --> 00:00:49.200
+me a story about how you magically using AI and
+Da Vinci took u a great interview where the music
+
+00:00:49.200 --> 00:00:55.200
+had just bled right over it and made it disappear
+yeah yeah we we are living in times where we have
+
+00:00:55.200 --> 00:01:01.200
+so much opportunity to get things to the best
+that they could be with free or cheap tools
+
+00:01:01.200 --> 00:01:06.200
+comparatively you know when you when you think
+of uh when I first got in the video production
+
+00:01:06.200 --> 00:01:12.200
+game I paid 1,700 every couple of years for two
+Adobe seats you know and I would have to pay that
+
+00:01:12.200 --> 00:01:18.200
+upgrade every couple of years to get the latest
+and greatest and you know now Da Vinci Resolve is
+
+00:01:18.200 --> 00:01:25.200
+coming out even in their free software something
+that kills a pretty big mistake in in you know a
+
+00:01:25.200 --> 00:01:32.200
+recorded track it's happened so many times in
+our lives you know like wind noises sirens all
+
+00:01:32.200 --> 00:01:36.200
+sorts of you know audio bleeding and stuff you
+know it's not like we always have soundproof
+
+00:01:36.200 --> 00:01:42.200
+studios when we're on location and stuff that's
+all case in point you know yep if you can't hear
+
+00:01:42.200 --> 00:01:48.200
+it there's an amazing fivepiece uh cover band
+playing in the background here i love um Matt
+
+00:01:48.200 --> 00:01:54.200
+Carolyn's events here like Cloud Summon stuff he's
+got his 11-year-old son DJing between the keynotes
+
+00:01:54.200 --> 00:01:59.200
+up there on stage that's awesome he's got a a live
+band out here doing covers between those different
+
+00:01:59.200 --> 00:02:06.200
+uh keynotes and stuff and it's just like you know
+we are always so like working hard to be taken
+
+00:02:06.200 --> 00:02:10.200
+seriously that I think a lot of folks who are
+doing stuff like this forget to have fun yeah and
+
+00:02:10.200 --> 00:02:15.200
+so I just love the spirit of fun and and play and
+stuff that that Matt brings to these events and
+
+00:02:15.200 --> 00:02:22.200
+stuff so absolutely if you know these things are
+are are so big and it's changing so quickly that
+
+00:02:22.200 --> 00:02:29.200
+if you can't step back and look at it with a human
+you know viewpoint and that includes like joy and
+
+00:02:29.200 --> 00:02:36.200
+empathy and kindness and consideration on top of
+the forboding and threat to what is humanity as
+
+00:02:36.200 --> 00:02:40.200
+well what are we here for you know I see what
+you're saying yeah i I mean that's a big part
+
+00:02:40.200 --> 00:02:45.200
+of why I'm in doing these Vancouver AI events
+too is like there's a lot of amazing exciting
+
+00:02:45.200 --> 00:02:52.200
+stuff happen and a lot of like uncertain fearful
+chaos as well and like we both want to like make
+
+00:02:52.200 --> 00:02:56.200
+ourselves available to the opportunity understand
+how things are changing in that way but then also
+
+00:02:56.200 --> 00:03:01.200
+like kind of need a support network of peers to
+address some of these things and I mean I know
+
+00:03:01.200 --> 00:03:08.200
+this is really real for us you've been watching
+the blood bath in VFX and um you know just like
+
+00:03:08.200 --> 00:03:12.200
+digital film teams in general and stuff and uh you
+want to talk a little bit about what you've been
+
+00:03:12.200 --> 00:03:19.200
+seeing and Yeah it's it it's not easy it's not
+pretty out there um we have you know really five
+
+00:03:19.200 --> 00:03:26.200
+major worldshaking business climates that have
+had a confluence at once between COVID shutting
+
+00:03:26.200 --> 00:03:32.200
+everything down for a while um the streaming
+business model having a tremendous boom and then
+
+00:03:32.200 --> 00:03:39.200
+a huge bust once the shareholders saw there was
+such a loss of profit uh to the tune of on average
+
+00:03:39.200 --> 00:03:47.200
+6 billion per year for each streamer uh was what
+they were bleeding to try and get subscribers and
+
+00:03:47.200 --> 00:03:54.200
+production costs basically cuz it was a real open
+season up until land grab mentality people were
+
+00:03:54.200 --> 00:03:58.200
+just trying to put productions into the wild if
+you sent Netflix and anything you probably got
+
+00:03:58.200 --> 00:04:05.200
+green lit and absolutely there was an abundance of
+wild wild west not only as creators and producers
+
+00:04:05.200 --> 00:04:11.200
+but also for workers as well in visual effects
+you know there were so many people working and
+
+00:04:11.200 --> 00:04:17.200
+there just weren't enough to get the jobs done i
+mean people I I uh had people and myself included
+
+00:04:17.200 --> 00:04:23.200
+working across two or three different shows at the
+same time all very high level high pressure ones
+
+00:04:23.200 --> 00:04:28.200
+just to keep up with the demand and and make sure
+the contracts kept coming in in this boom time and
+
+00:04:28.200 --> 00:04:34.200
+and the busk happened really quickly once the once
+the strikes came into place it gave everyone pause
+
+00:04:34.200 --> 00:04:41.200
+to see that you know this is a this is a region
+where there's a lot of faults here and and you
+
+00:04:41.200 --> 00:04:47.200
+know the bean counters s suddenly saw that they
+pulled the plug on a lot of things and now we're
+
+00:04:47.200 --> 00:04:54.200
+seeing this massive contraction now where it's
+maybe 30% of what was being commissioned uh in
+
+00:04:54.200 --> 00:05:01.200
+at 2022 levels um and a lot of it not happening
+in North America either um the you know you've
+
+00:05:01.200 --> 00:05:06.200
+pro you probably all seen a lot of the headlines
+particularly about LA where it's a particular
+
+00:05:06.200 --> 00:05:14.200
+crisis of production um Runaway is a thing uh
+the UK South Africa Australia um and and somewhat
+
+00:05:14.200 --> 00:05:20.200
+Toronto and a tiny bit here nowhere near what it
+used to be um a lot of things are are running away
+
+00:05:20.200 --> 00:05:25.200
+from you know the old regions which there's a
+lot of back and forth on that where it that is
+
+00:05:25.200 --> 00:05:31.200
+an opportunity to be able to work where you want
+to than ever before but also there's a tremendous
+
+00:05:31.200 --> 00:05:36.200
+community that's been around for a hundred years
+multigenerational families working in film that
+
+00:05:36.200 --> 00:05:42.200
+are just like what are we doing here right it's
+it's a real existential moment absolutely this
+
+00:05:42.200 --> 00:05:46.200
+kind of leads I'm I'm interested in digging into
+like the approach that you and other people that
+
+00:05:46.200 --> 00:05:50.200
+are really trying to explore this bleeding edge
+are you know what's going on in that space and
+
+00:05:50.200 --> 00:05:56.200
+so I know you've taken this 12week class of course
+that you just finished up and it had a lot of like
+
+00:05:56.200 --> 00:06:02.200
+highlevel VFX and you know film post-production
+type folks and and they were all kind of this
+
+00:06:02.200 --> 00:06:07.200
+caliber of retooling themselves with pipelines
+and processes and ideas and so you just like
+
+00:06:07.200 --> 00:06:12.200
+maybe like systematically walk through like your
+mind process more than like the tool so you got
+
+00:06:12.200 --> 00:06:19.200
+into this thing like nervousness and excited and
+then did it kick your ass did were you was your
+
+00:06:19.200 --> 00:06:22.200
+aptitude high and you were ready just like tell
+me what was the whole thing was like oh man talk
+
+00:06:22.200 --> 00:06:29.200
+about the whole human anchelada like it it it it
+it it captivated me it it filled me with awe and
+
+00:06:29.200 --> 00:06:34.200
+it kicked my ass all at the same time absolutely
+um the biggest part of the kicking of my ass was
+
+00:06:34.200 --> 00:06:41.200
+it it was European based so it was at 7 a.m yeah
+yeah the discipline of just like bi-weekly uh
+
+00:06:41.200 --> 00:06:46.200
+weekly 7 a.m calls yeah yeah yeah and there was a
+couple more if I wanted to hop in on the Q&amp;As and
+
+00:06:46.200 --> 00:06:49.200
+and Yeah i meant bi-weekly like twice a week was
+what I was remembering yeah i was remembering you
+
+00:06:49.200 --> 00:06:54.200
+had like one course and then like the study group
+or something like that yeah yeah yeah yeah so it's
+
+00:06:54.200 --> 00:06:59.200
+uh it was intense yeah it was intense you know
+and to keep up with it and moments where it was
+
+00:06:59.200 --> 00:07:04.200
+very busy as well and and every artist experienced
+that through um the 12 people that that that I was
+
+00:07:04.200 --> 00:07:11.200
+really uh amazed to be journeying with um from all
+over the world and and and all different sort of
+
+00:07:11.200 --> 00:07:19.200
+um immersions in in the cutting edge AI video
+workflows um and I think what what really what
+
+00:07:19.200 --> 00:07:26.200
+really captivated me about it was you know being
+in a high level group of people um a and and not
+
+00:07:26.200 --> 00:07:32.200
+necessarily skill set but the the the attunement
+the the eagerness to learn and and the aptitude
+
+00:07:32.200 --> 00:07:38.200
+to learn as well and every single person knocked
+out like something they just never would have been
+
+00:07:38.200 --> 00:07:42.200
+capable of so you all made work as a part of the
+process is that that two-minute one that you just
+
+00:07:42.200 --> 00:07:47.200
+wrapped up recently that's uh that's a different
+one um so what did you produce for the class uh
+
+00:07:47.200 --> 00:07:52.200
+you know what i I was so busy I didn't get to
+produce anything you know I just iteratively
+
+00:07:52.200 --> 00:07:56.200
+did little test things throughout and and and
+you know the final few weeks were unfortunately
+
+00:07:56.200 --> 00:08:02.200
+a confluence of a lot of big projects that finally
+came up for me so I had to pay the bills and uh uh
+
+00:08:02.200 --> 00:08:07.200
+and I didn't get to you know go across the finish
+line quite the same as as everyone else but the
+
+00:08:07.200 --> 00:08:15.200
+community that I gained from it um these high high
+highlevel people um that that are now you know
+
+00:08:15.200 --> 00:08:20.200
+some were already fairly big on LinkedIn as as
+AI video influencers and now they're even bigger
+
+00:08:20.200 --> 00:08:25.200
+now and we're keeping all each other in the loop
+now it's a real community of just like highlevel
+
+00:08:25.200 --> 00:08:31.200
+testers and creatives and and and outputters
+now and because you've been putting this kind
+
+00:08:31.200 --> 00:08:34.200
+of like experiments and thought leaderships out
+there I know you've gotten some visibility into
+
+00:08:34.200 --> 00:08:39.200
+kind of like a different angle on the state
+of the industry so you've been hearing about
+
+00:08:39.200 --> 00:08:43.200
+some interesting gigs and we don't need to name
+anything like that and I don't you know but like
+
+00:08:43.200 --> 00:08:49.200
+you got approached to build out the first this
+a big organization's first ever AI effects crew
+
+00:08:49.200 --> 00:08:54.200
+that was going to involve just bots and agents
+or something like that yeah I mean it's um it's
+
+00:08:54.200 --> 00:09:00.200
+kind of a hybrid approach so um and and you know
+I know this is happening at a lot of shops right
+
+00:09:00.200 --> 00:09:06.200
+now visual effects shops it's it's just who's more
+public facing about it and and these folks are are
+
+00:09:06.200 --> 00:09:12.200
+are are in the gun for you know a series that's
+done well on a major streaming platform already
+
+00:09:12.200 --> 00:09:18.200
+season two of it known for using uh AI visuals
+like really the first one to be like "Yep we used
+
+00:09:18.200 --> 00:09:24.200
+AI visuals um for at least a sequence or two in in
+this series." Um and taking a hybrid approach with
+
+00:09:24.200 --> 00:09:32.200
+it so using the best of the what'sever current
+and great in AI video making and implementing
+
+00:09:32.200 --> 00:09:38.200
+them in in sort of like a new version of the
+traditional visual effects uh pipeline uh as
+
+00:09:38.200 --> 00:09:43.200
+much as possible to get all the nips and tucks
+cuz as as wild and wonderful as the visuals are
+
+00:09:43.200 --> 00:09:49.200
+when you view them on a smartphone they really
+start to fall apart when you get past like 46 in
+
+00:09:49.200 --> 00:09:55.200
+televisions you know especially big screen totally
+yeah and by IMAX you're like "What it's a potato
+
+00:09:55.200 --> 00:10:00.200
+cam that did this." You know um so trying to get
+things as polished up to something that's like a
+
+00:10:00.200 --> 00:10:05.200
+moniker of a baseline of what a traditional VFX
+pipeline would put out has been a considerable
+
+00:10:05.200 --> 00:10:11.200
+challenge and they faced that on the first season
+um and even in just like the past couple of weeks
+
+00:10:11.200 --> 00:10:18.200
+to the last few days like that capacity to
+get there has turbocharged unbelievable man
+
+00:10:18.200 --> 00:10:23.200
+so here you take this 12week course exploring the
+state-of-the-art and that wrapped up 3 weeks ago
+
+00:10:23.200 --> 00:10:29.200
+and now all of this brand new stuff is out that
+like uh Veo 3 that now does voices and talking and
+
+00:10:29.200 --> 00:10:33.200
+background sounds and I mean you would even know
+better than I what what else are you experimenting
+
+00:10:33.200 --> 00:10:41.200
+with that's just dropped yeah so uh in terms of
+like open source local stuff um the the one model
+
+00:10:41.200 --> 00:10:51.200
+uh plus vase um uh uh add-on is huge right now uh
+it allows you to get pretty close to runway gen 4
+
+00:10:51.200 --> 00:10:56.200
+quality which only just dropped a few weeks ago
+on your on your GPU powered machine or whatever
+
+00:10:56.200 --> 00:11:04.200
+exactly like I can turn out a 10-second shot
+in about six minutes um using a 4090 locally um
+
+00:11:04.200 --> 00:11:10.200
+and you know it's there you know and and you can
+tweak it and you know you can use Lauras which is
+
+00:11:10.200 --> 00:11:15.200
+like your fine-tuned models that go after the main
+model to say like I only want these kind of angel
+
+00:11:15.200 --> 00:11:20.200
+wings whenever I type wings into the prompt right
+um so that's where you start to get into like the
+
+00:11:20.200 --> 00:11:27.200
+real customizable tweaky visual effects pipeline
+sort of efficacy in a generative AI workflow
+
+00:11:27.200 --> 00:11:33.200
+and you know as once you get your chops on like
+how to build your node trees inside of Comfy UI
+
+00:11:33.200 --> 00:11:40.200
+that's that's really the engine behind one plus
+vase um that's you know you're getting things out
+
+00:11:40.200 --> 00:11:46.200
+far quicker than uh traditional VFX workflow and
+with a little bit of you know futzing afterwards
+
+00:11:46.200 --> 00:11:52.200
+inside of Da Vinci Resolve or Nuke or whatever
+you're getting there what are you doing for audio
+
+00:11:52.200 --> 00:12:00.200
+in those cases yeah I'm leaning on 11 Labs a
+lot still um for um uh uh effects generation
+
+00:12:00.200 --> 00:12:05.200
+audio effects generation do you go audio first
+and then video or are you going video first and
+
+00:12:05.200 --> 00:12:11.200
+then audio it depends on the shot yeah yeah if
+it's a dialogue driven thing um then yeah I'll
+
+00:12:11.200 --> 00:12:18.200
+I'll do audio first and if you're feeding your
+comfy models these 11 labs produced generated
+
+00:12:18.200 --> 00:12:26.200
+audio scripts it's doing all the syncing and all
+that kind of stuff on generation once you get um
+
+00:12:26.200 --> 00:12:31.200
+so the better process is to get your video out
+first so you like your large mo motion and like
+
+00:12:31.200 --> 00:12:37.200
+your character motion and then you can use uh
+either live portrait if you're doing that locally
+
+00:12:37.200 --> 00:12:42.200
+um which is another node tree you kind of
+refeed it through and and get that in there
+
+00:12:42.200 --> 00:12:46.200
+and and that does it based on like the audio
+waveform basically um and once you get that
+
+00:12:46.200 --> 00:12:53.200
+prompted in it does a pretty good job or what a
+lot of people are doing is taking that to runway
+
+00:12:53.200 --> 00:12:59.200
+um act one uh which is where you film your facial
+performance kind of like doing facial mocap again
+
+00:12:59.200 --> 00:13:05.200
+on a neutral background and that transplants
+onto any face even if it's in motion basically
+
+00:13:05.200 --> 00:13:10.200
+yeah i find it so amazing that like on one
+hand the bar is so low you can make amazing
+
+00:13:10.200 --> 00:13:15.200
+audio video with almost the push of a button
+and on the other hand to get it slightly past
+
+00:13:15.200 --> 00:13:21.200
+that all of a sudden you're talking node trees
+and workflows multiple AI open source AI tools
+
+00:13:21.200 --> 00:13:26.200
+like there is no big green button that's going
+to steal the job of filmmakers and yet there's
+
+00:13:26.200 --> 00:13:30.200
+these other things encroaching from all these
+areas and stuff and it's just like that's part
+
+00:13:30.200 --> 00:13:35.200
+of what makes it so interesting you know is you
+can get 99% approximation of Hollywood qualities
+
+00:13:35.200 --> 00:13:39.200
+stuff from these other things but if you need to
+cross that 1% threshold you're bringing in your
+
+00:13:39.200 --> 00:13:44.200
+team and you're running GPUs and you're learning
+about open source source libraries and yeah it's
+
+00:13:44.200 --> 00:13:51.200
+it's it's very akin to a workflow situation
+once again you know uh most of the pieces
+
+00:13:51.200 --> 00:13:55.200
+that you see out there um that that are really
+hitting the mark especially in a viral sense
+
+00:13:55.200 --> 00:14:02.200
+even kind of like the the um the really popular
+uh V3 pieces like there's a handful that have
+
+00:14:02.200 --> 00:14:07.200
+been entirely generated in V3 and that's that's
+incredible like to leverage one engine to get the
+
+00:14:07.200 --> 00:14:17.200
+entire previously it was like a combination of
+like luma cling uh miniax um you know on the
+
+00:14:17.200 --> 00:14:21.200
+dimension and bringing into after effects doing
+your compositing doing your color correction then
+
+00:14:21.200 --> 00:14:27.200
+you know really doing film making after you've
+generated a an asset or essentially exactly I
+
+00:14:27.200 --> 00:14:32.200
+think that last finish line piece of of conforming
+in Da Vinci or Premiier whichever your favorite
+
+00:14:32.200 --> 00:14:40.200
+editor is or or Final Cut um is still necessary to
+to get the look all together and to get that you
+
+00:14:40.200 --> 00:14:45.200
+know the editor's timing into there that's still I
+think that's going to be necessary for a long time
+
+00:14:45.200 --> 00:14:51.200
+until there's an engine that like really knows
+fine narrative edit editing and that may arrive
+
+00:14:51.200 --> 00:14:57.200
+in the next year who knows u maybe cat cut will
+will surprise everyone and do that probably yeah
+
+00:14:57.200 --> 00:14:59.200
+or or you know Resolve is doing tremendous
+things in uh in AI auto cutting for you know

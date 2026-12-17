@@ -1,0 +1,148 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:34:41.000 --> 00:34:41.000
+trying to help them. So our solutions
+
+00:34:41.000 --> 00:34:46.000
+trying to help them. So our solutions thus far use a Python notebook-based ETL
+
+00:34:46.000 --> 00:34:46.000
+thus far use a Python notebook-based ETL
+
+00:34:46.000 --> 00:34:48.000
+thus far use a Python notebook-based ETL pipeline to ingest the backlog of
+
+00:34:48.000 --> 00:34:48.000
+pipeline to ingest the backlog of
+
+00:34:48.000 --> 00:34:50.000
+pipeline to ingest the backlog of critical incident forms, a database to
+
+00:34:50.000 --> 00:34:50.000
+critical incident forms, a database to
+
+00:34:50.000 --> 00:34:53.000
+critical incident forms, a database to simplify querying, and a dashboard tool
+
+00:34:53.000 --> 00:34:53.000
+simplify querying, and a dashboard tool
+
+00:34:53.000 --> 00:34:56.000
+simplify querying, and a dashboard tool for uh generating statistical summaries.
+
+00:34:56.000 --> 00:34:56.000
+for uh generating statistical summaries.
+
+00:34:56.000 --> 00:34:57.000
+for uh generating statistical summaries. Uh future work is going to include
+
+00:34:57.000 --> 00:34:58.000
+Uh future work is going to include
+
+00:34:58.000 --> 00:34:59.000
+Uh future work is going to include automating and simplifying the form
+
+00:34:59.000 --> 00:34:59.000
+automating and simplifying the form
+
+00:34:59.000 --> 00:35:01.000
+automating and simplifying the form completion so we don't have to have
+
+00:35:01.000 --> 00:35:01.000
+completion so we don't have to have
+
+00:35:01.000 --> 00:35:04.000
+completion so we don't have to have emailing documents to and fro. Uh and
+
+00:35:04.000 --> 00:35:04.000
+emailing documents to and fro. Uh and
+
+00:35:04.000 --> 00:35:06.000
+emailing documents to and fro. Uh and also extending some of this to other
+
+00:35:06.000 --> 00:35:06.000
+also extending some of this to other
+
+00:35:06.000 --> 00:35:09.000
+also extending some of this to other categories of forms they handle.
+
+00:35:09.000 --> 00:35:09.000
+categories of forms they handle.
+
+00:35:09.000 --> 00:35:12.000
+categories of forms they handle. So the question to this audience then in
+
+00:35:12.000 --> 00:35:12.000
+So the question to this audience then in
+
+00:35:12.000 --> 00:35:15.000
+So the question to this audience then in 2026 is how could we have used AI
+
+00:35:15.000 --> 00:35:15.000
+2026 is how could we have used AI
+
+00:35:15.000 --> 00:35:17.000
+2026 is how could we have used AI systems to help us out with this? Uh
+
+00:35:17.000 --> 00:35:18.000
+systems to help us out with this? Uh
+
+00:35:18.000 --> 00:35:19.000
+systems to help us out with this? Uh there's significant highly sensitive
+
+00:35:19.000 --> 00:35:19.000
+there's significant highly sensitive
+
+00:35:19.000 --> 00:35:22.000
+there's significant highly sensitive privacy concerns that we have to respect
+
+00:35:22.000 --> 00:35:22.000
+privacy concerns that we have to respect
+
+00:35:22.000 --> 00:35:25.000
+privacy concerns that we have to respect and we're not entirely confident of our
+
+00:35:25.000 --> 00:35:25.000
+and we're not entirely confident of our
+
+00:35:25.000 --> 00:35:28.000
+and we're not entirely confident of our ability to use off-the-shelf AI tools.
+
+00:35:28.000 --> 00:35:28.000
+ability to use off-the-shelf AI tools.
+
+00:35:28.000 --> 00:35:31.000
+ability to use off-the-shelf AI tools. Uh we have very capable data engineer
+
+00:35:31.000 --> 00:35:31.000
+Uh we have very capable data engineer
+
+00:35:31.000 --> 00:35:33.000
+Uh we have very capable data engineer volunteers that were very carefully
+
+00:35:33.000 --> 00:35:33.000
+volunteers that were very carefully
+
+00:35:33.000 --> 00:35:35.000
+volunteers that were very carefully screened, but everything was still built
+
+00:35:35.000 --> 00:35:35.000
+screened, but everything was still built
+
+00:35:35.000 --> 00:35:38.000
+screened, but everything was still built by hand. So the question to you all is
+
+00:35:38.000 --> 00:35:38.000
+by hand. So the question to you all is
+
+00:35:38.000 --> 00:35:40.000
+by hand. So the question to you all is how could we have are there better ways
+
+00:35:40.000 --> 00:35:40.000
+how could we have are there better ways
+
+00:35:40.000 --> 00:35:42.000
+how could we have are there better ways we could have approached this. So with
+
