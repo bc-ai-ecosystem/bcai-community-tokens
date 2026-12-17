@@ -1,0 +1,1490 @@
+{
+  "task": "issue-129",
+  "generated": "2026-12-17",
+  "license": "CC BY 4.0 (see disclosure block in reviewer-notes.md)",
+  "private_audio_used": false,
+  "note": "All sources are public YouTube videos from the #100 authorized list. Captions pulled with yt-dlp --write-auto-subs; split into timestamped chunks at speaker-turn gaps (>=1.5s), grouped into <=60s windows. Only documented mishearings repaired (\"Kevin Fel\" -> \"Kevin Friel\").",
+  "recordings": [
+    {
+      "video_id": "jPoBdeOwM4Q",
+      "title": "Vancouver AI Community Meetup July 2026: AI Innovations and FutureProof Festival of AI Insights",
+      "url": "https://www.youtube.com/watch?v=jPoBdeOwM4Q",
+      "source_track": "cap.en-en.vtt",
+      "source_track_cues_raw": 217,
+      "total_duration": "00:20:38.000",
+      "chunks": [
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-000-00-00-00.vtt",
+          "index": 0,
+          "start_source_time": "00:00:00.000",
+          "end_source_time": "00:01:02.000",
+          "cue_count": 10
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-001-00-01-02.vtt",
+          "index": 1,
+          "start_source_time": "00:01:02.000",
+          "end_source_time": "00:02:07.000",
+          "cue_count": 11
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-002-00-02-07.vtt",
+          "index": 2,
+          "start_source_time": "00:02:07.000",
+          "end_source_time": "00:03:09.000",
+          "cue_count": 11
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-003-00-03-09.vtt",
+          "index": 3,
+          "start_source_time": "00:03:09.000",
+          "end_source_time": "00:04:12.000",
+          "cue_count": 10
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-004-00-04-12.vtt",
+          "index": 4,
+          "start_source_time": "00:04:12.000",
+          "end_source_time": "00:05:15.000",
+          "cue_count": 10
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-005-00-05-15.vtt",
+          "index": 5,
+          "start_source_time": "00:05:15.000",
+          "end_source_time": "00:06:20.000",
+          "cue_count": 12
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-006-00-06-20.vtt",
+          "index": 6,
+          "start_source_time": "00:06:20.000",
+          "end_source_time": "00:07:20.000",
+          "cue_count": 11
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-007-00-07-20.vtt",
+          "index": 7,
+          "start_source_time": "00:07:20.000",
+          "end_source_time": "00:08:21.000",
+          "cue_count": 11
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-008-00-08-21.vtt",
+          "index": 8,
+          "start_source_time": "00:08:21.000",
+          "end_source_time": "00:09:25.000",
+          "cue_count": 12
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-009-00-09-25.vtt",
+          "index": 9,
+          "start_source_time": "00:09:25.000",
+          "end_source_time": "00:10:30.000",
+          "cue_count": 11
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-010-00-10-30.vtt",
+          "index": 10,
+          "start_source_time": "00:10:30.000",
+          "end_source_time": "00:11:34.000",
+          "cue_count": 10
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-011-00-11-34.vtt",
+          "index": 11,
+          "start_source_time": "00:11:34.000",
+          "end_source_time": "00:12:38.000",
+          "cue_count": 10
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-012-00-12-38.vtt",
+          "index": 12,
+          "start_source_time": "00:12:38.000",
+          "end_source_time": "00:13:40.000",
+          "cue_count": 12
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-013-00-13-40.vtt",
+          "index": 13,
+          "start_source_time": "00:13:40.000",
+          "end_source_time": "00:14:41.000",
+          "cue_count": 10
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-014-00-14-41.vtt",
+          "index": 14,
+          "start_source_time": "00:14:41.000",
+          "end_source_time": "00:15:44.000",
+          "cue_count": 12
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-015-00-15-44.vtt",
+          "index": 15,
+          "start_source_time": "00:15:44.000",
+          "end_source_time": "00:16:48.000",
+          "cue_count": 11
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-016-00-16-48.vtt",
+          "index": 16,
+          "start_source_time": "00:16:48.000",
+          "end_source_time": "00:17:48.000",
+          "cue_count": 10
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-017-00-17-48.vtt",
+          "index": 17,
+          "start_source_time": "00:17:48.000",
+          "end_source_time": "00:18:53.000",
+          "cue_count": 12
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-018-00-18-53.vtt",
+          "index": 18,
+          "start_source_time": "00:18:53.000",
+          "end_source_time": "00:19:54.000",
+          "cue_count": 13
+        },
+        {
+          "file": "chunks/jPoBdeOwM4Q-chunk-019-00-19-54.vtt",
+          "index": 19,
+          "start_source_time": "00:19:54.000",
+          "end_source_time": "00:20:38.000",
+          "cue_count": 8
+        }
+      ],
+      "repairs_applied": [
+        {
+          "find": "\\bKevin Fel\\b",
+          "replace": "Kevin Friel",
+          "count": 1,
+          "reason": "DATA-02 documented: YouTube auto-captions render \"Kevin Friel\" as \"Kevin Fel\"",
+          "source_time": "00:00:06.000"
+        }
+      ],
+      "curated_trial": "caption-trial.vtt"
+    },
+    {
+      "video_id": "TrFhKXyJJ7M",
+      "title": "Canada's AI Future + Data for Good with Taleeb Noormohamed (Vancouver AI Meetup #32)",
+      "url": "https://www.youtube.com/watch?v=TrFhKXyJJ7M",
+      "source_track": "trFhKXyJJ7M.en.vtt",
+      "source_track_cues_raw": 10137,
+      "total_duration": "03:05:56.000",
+      "chunks": [
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-000-00-00-00.vtt",
+          "index": 0,
+          "start_source_time": "00:00:00.000",
+          "end_source_time": "00:01:01.000",
+          "cue_count": 61
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-001-00-01-01.vtt",
+          "index": 1,
+          "start_source_time": "00:01:01.000",
+          "end_source_time": "00:02:02.000",
+          "cue_count": 51
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-002-00-02-02.vtt",
+          "index": 2,
+          "start_source_time": "00:02:02.000",
+          "end_source_time": "00:03:03.000",
+          "cue_count": 33
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-003-00-03-03.vtt",
+          "index": 3,
+          "start_source_time": "00:03:03.000",
+          "end_source_time": "00:04:10.000",
+          "cue_count": 16
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-004-00-04-10.vtt",
+          "index": 4,
+          "start_source_time": "00:04:10.000",
+          "end_source_time": "00:05:12.000",
+          "cue_count": 14
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-005-00-05-12.vtt",
+          "index": 5,
+          "start_source_time": "00:05:12.000",
+          "end_source_time": "00:06:13.000",
+          "cue_count": 37
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-006-00-06-13.vtt",
+          "index": 6,
+          "start_source_time": "00:06:13.000",
+          "end_source_time": "00:07:13.000",
+          "cue_count": 41
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-007-00-07-13.vtt",
+          "index": 7,
+          "start_source_time": "00:07:13.000",
+          "end_source_time": "00:08:20.000",
+          "cue_count": 26
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-008-00-08-20.vtt",
+          "index": 8,
+          "start_source_time": "00:08:20.000",
+          "end_source_time": "00:09:25.000",
+          "cue_count": 20
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-009-00-09-25.vtt",
+          "index": 9,
+          "start_source_time": "00:09:25.000",
+          "end_source_time": "00:10:25.000",
+          "cue_count": 33
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-010-00-10-25.vtt",
+          "index": 10,
+          "start_source_time": "00:10:25.000",
+          "end_source_time": "00:11:25.000",
+          "cue_count": 48
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-011-00-11-25.vtt",
+          "index": 11,
+          "start_source_time": "00:11:25.000",
+          "end_source_time": "00:12:26.000",
+          "cue_count": 59
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-012-00-12-26.vtt",
+          "index": 12,
+          "start_source_time": "00:12:26.000",
+          "end_source_time": "00:13:26.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-013-00-13-26.vtt",
+          "index": 13,
+          "start_source_time": "00:13:26.000",
+          "end_source_time": "00:14:27.000",
+          "cue_count": 61
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-014-00-14-27.vtt",
+          "index": 14,
+          "start_source_time": "00:14:27.000",
+          "end_source_time": "00:15:29.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-015-00-15-29.vtt",
+          "index": 15,
+          "start_source_time": "00:15:29.000",
+          "end_source_time": "00:16:29.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-016-00-16-29.vtt",
+          "index": 16,
+          "start_source_time": "00:16:29.000",
+          "end_source_time": "00:17:30.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-017-00-17-30.vtt",
+          "index": 17,
+          "start_source_time": "00:17:30.000",
+          "end_source_time": "00:18:31.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-018-00-18-31.vtt",
+          "index": 18,
+          "start_source_time": "00:18:31.000",
+          "end_source_time": "00:19:31.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-019-00-19-31.vtt",
+          "index": 19,
+          "start_source_time": "00:19:31.000",
+          "end_source_time": "00:20:31.000",
+          "cue_count": 37
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-020-00-20-31.vtt",
+          "index": 20,
+          "start_source_time": "00:20:31.000",
+          "end_source_time": "00:21:31.000",
+          "cue_count": 45
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-021-00-21-31.vtt",
+          "index": 21,
+          "start_source_time": "00:21:31.000",
+          "end_source_time": "00:22:31.000",
+          "cue_count": 43
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-022-00-22-31.vtt",
+          "index": 22,
+          "start_source_time": "00:22:31.000",
+          "end_source_time": "00:23:34.000",
+          "cue_count": 42
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-023-00-23-34.vtt",
+          "index": 23,
+          "start_source_time": "00:23:34.000",
+          "end_source_time": "00:24:34.000",
+          "cue_count": 37
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-024-00-24-34.vtt",
+          "index": 24,
+          "start_source_time": "00:24:34.000",
+          "end_source_time": "00:25:36.000",
+          "cue_count": 46
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-025-00-25-36.vtt",
+          "index": 25,
+          "start_source_time": "00:25:36.000",
+          "end_source_time": "00:26:36.000",
+          "cue_count": 42
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-026-00-26-36.vtt",
+          "index": 26,
+          "start_source_time": "00:26:36.000",
+          "end_source_time": "00:27:37.000",
+          "cue_count": 42
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-027-00-27-37.vtt",
+          "index": 27,
+          "start_source_time": "00:27:37.000",
+          "end_source_time": "00:28:41.000",
+          "cue_count": 40
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-028-00-28-41.vtt",
+          "index": 28,
+          "start_source_time": "00:28:41.000",
+          "end_source_time": "00:29:41.000",
+          "cue_count": 42
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-029-00-29-41.vtt",
+          "index": 29,
+          "start_source_time": "00:29:41.000",
+          "end_source_time": "00:30:41.000",
+          "cue_count": 45
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-030-00-30-41.vtt",
+          "index": 30,
+          "start_source_time": "00:30:41.000",
+          "end_source_time": "00:31:41.000",
+          "cue_count": 39
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-031-00-31-41.vtt",
+          "index": 31,
+          "start_source_time": "00:31:41.000",
+          "end_source_time": "00:32:41.000",
+          "cue_count": 39
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-032-00-32-41.vtt",
+          "index": 32,
+          "start_source_time": "00:32:41.000",
+          "end_source_time": "00:33:41.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-033-00-33-41.vtt",
+          "index": 33,
+          "start_source_time": "00:33:41.000",
+          "end_source_time": "00:34:41.000",
+          "cue_count": 50
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-034-00-34-41.vtt",
+          "index": 34,
+          "start_source_time": "00:34:41.000",
+          "end_source_time": "00:35:42.000",
+          "cue_count": 48
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-035-00-35-42.vtt",
+          "index": 35,
+          "start_source_time": "00:35:42.000",
+          "end_source_time": "00:36:44.000",
+          "cue_count": 40
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-036-00-36-44.vtt",
+          "index": 36,
+          "start_source_time": "00:36:44.000",
+          "end_source_time": "00:37:46.000",
+          "cue_count": 45
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-037-00-37-46.vtt",
+          "index": 37,
+          "start_source_time": "00:37:46.000",
+          "end_source_time": "00:38:46.000",
+          "cue_count": 46
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-038-00-38-46.vtt",
+          "index": 38,
+          "start_source_time": "00:38:46.000",
+          "end_source_time": "00:39:46.000",
+          "cue_count": 37
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-039-00-39-46.vtt",
+          "index": 39,
+          "start_source_time": "00:39:46.000",
+          "end_source_time": "00:40:46.000",
+          "cue_count": 43
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-040-00-40-46.vtt",
+          "index": 40,
+          "start_source_time": "00:40:46.000",
+          "end_source_time": "00:41:47.000",
+          "cue_count": 49
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-041-00-41-47.vtt",
+          "index": 41,
+          "start_source_time": "00:41:47.000",
+          "end_source_time": "00:42:47.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-042-00-42-47.vtt",
+          "index": 42,
+          "start_source_time": "00:42:47.000",
+          "end_source_time": "00:43:48.000",
+          "cue_count": 57
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-043-00-43-48.vtt",
+          "index": 43,
+          "start_source_time": "00:43:48.000",
+          "end_source_time": "00:44:49.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-044-00-44-49.vtt",
+          "index": 44,
+          "start_source_time": "00:44:49.000",
+          "end_source_time": "00:45:49.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-045-00-45-49.vtt",
+          "index": 45,
+          "start_source_time": "00:45:49.000",
+          "end_source_time": "00:46:50.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-046-00-46-50.vtt",
+          "index": 46,
+          "start_source_time": "00:46:50.000",
+          "end_source_time": "00:47:51.000",
+          "cue_count": 54
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-047-00-47-51.vtt",
+          "index": 47,
+          "start_source_time": "00:47:51.000",
+          "end_source_time": "00:48:53.000",
+          "cue_count": 54
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-048-00-48-53.vtt",
+          "index": 48,
+          "start_source_time": "00:48:53.000",
+          "end_source_time": "00:49:53.000",
+          "cue_count": 46
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-049-00-49-53.vtt",
+          "index": 49,
+          "start_source_time": "00:49:53.000",
+          "end_source_time": "00:50:55.000",
+          "cue_count": 50
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-050-00-50-55.vtt",
+          "index": 50,
+          "start_source_time": "00:50:55.000",
+          "end_source_time": "00:51:56.000",
+          "cue_count": 51
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-051-00-51-56.vtt",
+          "index": 51,
+          "start_source_time": "00:51:56.000",
+          "end_source_time": "00:52:56.000",
+          "cue_count": 51
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-052-00-52-56.vtt",
+          "index": 52,
+          "start_source_time": "00:52:56.000",
+          "end_source_time": "00:53:57.000",
+          "cue_count": 48
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-053-00-53-57.vtt",
+          "index": 53,
+          "start_source_time": "00:53:57.000",
+          "end_source_time": "00:54:57.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-054-00-54-57.vtt",
+          "index": 54,
+          "start_source_time": "00:54:57.000",
+          "end_source_time": "00:55:59.000",
+          "cue_count": 40
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-055-00-55-59.vtt",
+          "index": 55,
+          "start_source_time": "00:55:59.000",
+          "end_source_time": "00:57:00.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-056-00-57-00.vtt",
+          "index": 56,
+          "start_source_time": "00:57:00.000",
+          "end_source_time": "00:58:01.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-057-00-58-01.vtt",
+          "index": 57,
+          "start_source_time": "00:58:01.000",
+          "end_source_time": "00:59:04.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-058-00-59-04.vtt",
+          "index": 58,
+          "start_source_time": "00:59:04.000",
+          "end_source_time": "01:00:04.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-059-01-00-04.vtt",
+          "index": 59,
+          "start_source_time": "01:00:04.000",
+          "end_source_time": "01:01:04.000",
+          "cue_count": 54
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-060-01-01-04.vtt",
+          "index": 60,
+          "start_source_time": "01:01:04.000",
+          "end_source_time": "01:02:06.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-061-01-02-06.vtt",
+          "index": 61,
+          "start_source_time": "01:02:06.000",
+          "end_source_time": "01:03:06.000",
+          "cue_count": 50
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-062-01-03-06.vtt",
+          "index": 62,
+          "start_source_time": "01:03:06.000",
+          "end_source_time": "01:04:06.000",
+          "cue_count": 70
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-063-01-04-06.vtt",
+          "index": 63,
+          "start_source_time": "01:04:06.000",
+          "end_source_time": "01:05:07.000",
+          "cue_count": 48
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-064-01-05-07.vtt",
+          "index": 64,
+          "start_source_time": "01:05:07.000",
+          "end_source_time": "01:06:08.000",
+          "cue_count": 47
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-065-01-06-08.vtt",
+          "index": 65,
+          "start_source_time": "01:06:08.000",
+          "end_source_time": "01:07:09.000",
+          "cue_count": 51
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-066-01-07-09.vtt",
+          "index": 66,
+          "start_source_time": "01:07:09.000",
+          "end_source_time": "01:08:10.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-067-01-08-10.vtt",
+          "index": 67,
+          "start_source_time": "01:08:10.000",
+          "end_source_time": "01:09:10.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-068-01-09-10.vtt",
+          "index": 68,
+          "start_source_time": "01:09:10.000",
+          "end_source_time": "01:10:12.000",
+          "cue_count": 50
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-069-01-10-12.vtt",
+          "index": 69,
+          "start_source_time": "01:10:12.000",
+          "end_source_time": "01:11:13.000",
+          "cue_count": 47
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-070-01-11-13.vtt",
+          "index": 70,
+          "start_source_time": "01:11:13.000",
+          "end_source_time": "01:12:14.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-071-01-12-14.vtt",
+          "index": 71,
+          "start_source_time": "01:12:14.000",
+          "end_source_time": "01:13:15.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-072-01-13-15.vtt",
+          "index": 72,
+          "start_source_time": "01:13:15.000",
+          "end_source_time": "01:14:15.000",
+          "cue_count": 51
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-073-01-14-15.vtt",
+          "index": 73,
+          "start_source_time": "01:14:15.000",
+          "end_source_time": "01:15:17.000",
+          "cue_count": 61
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-074-01-15-17.vtt",
+          "index": 74,
+          "start_source_time": "01:15:17.000",
+          "end_source_time": "01:16:18.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-075-01-16-18.vtt",
+          "index": 75,
+          "start_source_time": "01:16:18.000",
+          "end_source_time": "01:17:19.000",
+          "cue_count": 55
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-076-01-17-19.vtt",
+          "index": 76,
+          "start_source_time": "01:17:19.000",
+          "end_source_time": "01:18:21.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-077-01-18-21.vtt",
+          "index": 77,
+          "start_source_time": "01:18:21.000",
+          "end_source_time": "01:19:22.000",
+          "cue_count": 50
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-078-01-19-22.vtt",
+          "index": 78,
+          "start_source_time": "01:19:22.000",
+          "end_source_time": "01:20:23.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-079-01-20-23.vtt",
+          "index": 79,
+          "start_source_time": "01:20:23.000",
+          "end_source_time": "01:21:25.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-080-01-21-25.vtt",
+          "index": 80,
+          "start_source_time": "01:21:25.000",
+          "end_source_time": "01:22:25.000",
+          "cue_count": 46
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-081-01-22-25.vtt",
+          "index": 81,
+          "start_source_time": "01:22:25.000",
+          "end_source_time": "01:23:25.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-082-01-23-25.vtt",
+          "index": 82,
+          "start_source_time": "01:23:25.000",
+          "end_source_time": "01:24:25.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-083-01-24-25.vtt",
+          "index": 83,
+          "start_source_time": "01:24:25.000",
+          "end_source_time": "01:25:25.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-084-01-25-25.vtt",
+          "index": 84,
+          "start_source_time": "01:25:25.000",
+          "end_source_time": "01:26:25.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-085-01-26-25.vtt",
+          "index": 85,
+          "start_source_time": "01:26:25.000",
+          "end_source_time": "01:27:25.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-086-01-27-25.vtt",
+          "index": 86,
+          "start_source_time": "01:27:25.000",
+          "end_source_time": "01:28:25.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-087-01-28-25.vtt",
+          "index": 87,
+          "start_source_time": "01:28:25.000",
+          "end_source_time": "01:29:27.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-088-01-29-27.vtt",
+          "index": 88,
+          "start_source_time": "01:29:27.000",
+          "end_source_time": "01:30:29.000",
+          "cue_count": 50
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-089-01-30-29.vtt",
+          "index": 89,
+          "start_source_time": "01:30:29.000",
+          "end_source_time": "01:31:29.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-090-01-31-29.vtt",
+          "index": 90,
+          "start_source_time": "01:31:29.000",
+          "end_source_time": "01:32:29.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-091-01-32-29.vtt",
+          "index": 91,
+          "start_source_time": "01:32:29.000",
+          "end_source_time": "01:33:30.000",
+          "cue_count": 67
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-092-01-33-30.vtt",
+          "index": 92,
+          "start_source_time": "01:33:30.000",
+          "end_source_time": "01:34:30.000",
+          "cue_count": 70
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-093-01-34-30.vtt",
+          "index": 93,
+          "start_source_time": "01:34:30.000",
+          "end_source_time": "01:35:30.000",
+          "cue_count": 72
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-094-01-35-30.vtt",
+          "index": 94,
+          "start_source_time": "01:35:30.000",
+          "end_source_time": "01:36:30.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-095-01-36-30.vtt",
+          "index": 95,
+          "start_source_time": "01:36:30.000",
+          "end_source_time": "01:37:30.000",
+          "cue_count": 68
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-096-01-37-30.vtt",
+          "index": 96,
+          "start_source_time": "01:37:30.000",
+          "end_source_time": "01:38:32.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-097-01-38-32.vtt",
+          "index": 97,
+          "start_source_time": "01:38:32.000",
+          "end_source_time": "01:39:32.000",
+          "cue_count": 70
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-098-01-39-32.vtt",
+          "index": 98,
+          "start_source_time": "01:39:32.000",
+          "end_source_time": "01:40:32.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-099-01-40-32.vtt",
+          "index": 99,
+          "start_source_time": "01:40:32.000",
+          "end_source_time": "01:41:33.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-100-01-41-33.vtt",
+          "index": 100,
+          "start_source_time": "01:41:33.000",
+          "end_source_time": "01:42:34.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-101-01-42-34.vtt",
+          "index": 101,
+          "start_source_time": "01:42:34.000",
+          "end_source_time": "01:43:35.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-102-01-43-35.vtt",
+          "index": 102,
+          "start_source_time": "01:43:35.000",
+          "end_source_time": "01:44:35.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-103-01-44-35.vtt",
+          "index": 103,
+          "start_source_time": "01:44:35.000",
+          "end_source_time": "01:45:35.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-104-01-45-35.vtt",
+          "index": 104,
+          "start_source_time": "01:45:35.000",
+          "end_source_time": "01:46:35.000",
+          "cue_count": 43
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-105-01-46-35.vtt",
+          "index": 105,
+          "start_source_time": "01:46:35.000",
+          "end_source_time": "01:47:36.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-106-01-47-36.vtt",
+          "index": 106,
+          "start_source_time": "01:47:36.000",
+          "end_source_time": "01:48:37.000",
+          "cue_count": 70
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-107-01-48-37.vtt",
+          "index": 107,
+          "start_source_time": "01:48:37.000",
+          "end_source_time": "01:49:37.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-108-01-49-37.vtt",
+          "index": 108,
+          "start_source_time": "01:49:37.000",
+          "end_source_time": "01:50:39.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-109-01-50-39.vtt",
+          "index": 109,
+          "start_source_time": "01:50:39.000",
+          "end_source_time": "01:51:39.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-110-01-51-39.vtt",
+          "index": 110,
+          "start_source_time": "01:51:39.000",
+          "end_source_time": "01:52:40.000",
+          "cue_count": 72
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-111-01-52-40.vtt",
+          "index": 111,
+          "start_source_time": "01:52:40.000",
+          "end_source_time": "01:53:40.000",
+          "cue_count": 68
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-112-01-53-40.vtt",
+          "index": 112,
+          "start_source_time": "01:53:40.000",
+          "end_source_time": "01:54:40.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-113-01-54-40.vtt",
+          "index": 113,
+          "start_source_time": "01:54:40.000",
+          "end_source_time": "01:55:40.000",
+          "cue_count": 47
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-114-01-55-40.vtt",
+          "index": 114,
+          "start_source_time": "01:55:40.000",
+          "end_source_time": "01:56:40.000",
+          "cue_count": 68
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-115-01-56-40.vtt",
+          "index": 115,
+          "start_source_time": "01:56:40.000",
+          "end_source_time": "01:57:41.000",
+          "cue_count": 67
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-116-01-57-41.vtt",
+          "index": 116,
+          "start_source_time": "01:57:41.000",
+          "end_source_time": "01:58:43.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-117-01-58-43.vtt",
+          "index": 117,
+          "start_source_time": "01:58:43.000",
+          "end_source_time": "01:59:44.000",
+          "cue_count": 46
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-118-01-59-44.vtt",
+          "index": 118,
+          "start_source_time": "01:59:44.000",
+          "end_source_time": "02:00:44.000",
+          "cue_count": 55
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-119-02-00-44.vtt",
+          "index": 119,
+          "start_source_time": "02:00:44.000",
+          "end_source_time": "02:01:44.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-120-02-01-44.vtt",
+          "index": 120,
+          "start_source_time": "02:01:44.000",
+          "end_source_time": "02:02:44.000",
+          "cue_count": 50
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-121-02-02-44.vtt",
+          "index": 121,
+          "start_source_time": "02:02:44.000",
+          "end_source_time": "02:03:45.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-122-02-03-45.vtt",
+          "index": 122,
+          "start_source_time": "02:03:45.000",
+          "end_source_time": "02:04:46.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-123-02-04-46.vtt",
+          "index": 123,
+          "start_source_time": "02:04:46.000",
+          "end_source_time": "02:05:46.000",
+          "cue_count": 59
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-124-02-05-46.vtt",
+          "index": 124,
+          "start_source_time": "02:05:46.000",
+          "end_source_time": "02:06:46.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-125-02-06-46.vtt",
+          "index": 125,
+          "start_source_time": "02:06:46.000",
+          "end_source_time": "02:07:47.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-126-02-07-47.vtt",
+          "index": 126,
+          "start_source_time": "02:07:47.000",
+          "end_source_time": "02:08:49.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-127-02-08-49.vtt",
+          "index": 127,
+          "start_source_time": "02:08:49.000",
+          "end_source_time": "02:09:49.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-128-02-09-49.vtt",
+          "index": 128,
+          "start_source_time": "02:09:49.000",
+          "end_source_time": "02:10:49.000",
+          "cue_count": 59
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-129-02-10-49.vtt",
+          "index": 129,
+          "start_source_time": "02:10:49.000",
+          "end_source_time": "02:11:51.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-130-02-11-51.vtt",
+          "index": 130,
+          "start_source_time": "02:11:51.000",
+          "end_source_time": "02:12:51.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-131-02-12-51.vtt",
+          "index": 131,
+          "start_source_time": "02:12:51.000",
+          "end_source_time": "02:13:51.000",
+          "cue_count": 68
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-132-02-13-51.vtt",
+          "index": 132,
+          "start_source_time": "02:13:51.000",
+          "end_source_time": "02:14:51.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-133-02-14-51.vtt",
+          "index": 133,
+          "start_source_time": "02:14:51.000",
+          "end_source_time": "02:15:52.000",
+          "cue_count": 53
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-134-02-15-52.vtt",
+          "index": 134,
+          "start_source_time": "02:15:52.000",
+          "end_source_time": "02:16:52.000",
+          "cue_count": 48
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-135-02-16-52.vtt",
+          "index": 135,
+          "start_source_time": "02:16:52.000",
+          "end_source_time": "02:17:54.000",
+          "cue_count": 69
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-136-02-17-54.vtt",
+          "index": 136,
+          "start_source_time": "02:17:54.000",
+          "end_source_time": "02:18:55.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-137-02-18-55.vtt",
+          "index": 137,
+          "start_source_time": "02:18:55.000",
+          "end_source_time": "02:19:55.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-138-02-19-55.vtt",
+          "index": 138,
+          "start_source_time": "02:19:55.000",
+          "end_source_time": "02:20:56.000",
+          "cue_count": 51
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-139-02-20-56.vtt",
+          "index": 139,
+          "start_source_time": "02:20:56.000",
+          "end_source_time": "02:21:57.000",
+          "cue_count": 74
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-140-02-21-57.vtt",
+          "index": 140,
+          "start_source_time": "02:21:57.000",
+          "end_source_time": "02:22:58.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-141-02-22-58.vtt",
+          "index": 141,
+          "start_source_time": "02:22:58.000",
+          "end_source_time": "02:24:01.000",
+          "cue_count": 51
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-142-02-24-01.vtt",
+          "index": 142,
+          "start_source_time": "02:24:01.000",
+          "end_source_time": "02:25:02.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-143-02-25-02.vtt",
+          "index": 143,
+          "start_source_time": "02:25:02.000",
+          "end_source_time": "02:26:02.000",
+          "cue_count": 65
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-144-02-26-02.vtt",
+          "index": 144,
+          "start_source_time": "02:26:02.000",
+          "end_source_time": "02:27:02.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-145-02-27-02.vtt",
+          "index": 145,
+          "start_source_time": "02:27:02.000",
+          "end_source_time": "02:28:02.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-146-02-28-02.vtt",
+          "index": 146,
+          "start_source_time": "02:28:02.000",
+          "end_source_time": "02:29:02.000",
+          "cue_count": 41
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-147-02-29-02.vtt",
+          "index": 147,
+          "start_source_time": "02:29:02.000",
+          "end_source_time": "02:30:02.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-148-02-30-02.vtt",
+          "index": 148,
+          "start_source_time": "02:30:02.000",
+          "end_source_time": "02:31:03.000",
+          "cue_count": 68
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-149-02-31-03.vtt",
+          "index": 149,
+          "start_source_time": "02:31:03.000",
+          "end_source_time": "02:32:03.000",
+          "cue_count": 62
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-150-02-32-03.vtt",
+          "index": 150,
+          "start_source_time": "02:32:03.000",
+          "end_source_time": "02:33:03.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-151-02-33-03.vtt",
+          "index": 151,
+          "start_source_time": "02:33:03.000",
+          "end_source_time": "02:34:05.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-152-02-34-05.vtt",
+          "index": 152,
+          "start_source_time": "02:34:05.000",
+          "end_source_time": "02:35:07.000",
+          "cue_count": 72
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-153-02-35-07.vtt",
+          "index": 153,
+          "start_source_time": "02:35:07.000",
+          "end_source_time": "02:36:08.000",
+          "cue_count": 68
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-154-02-36-08.vtt",
+          "index": 154,
+          "start_source_time": "02:36:08.000",
+          "end_source_time": "02:37:08.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-155-02-37-08.vtt",
+          "index": 155,
+          "start_source_time": "02:37:08.000",
+          "end_source_time": "02:38:08.000",
+          "cue_count": 47
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-156-02-38-08.vtt",
+          "index": 156,
+          "start_source_time": "02:38:08.000",
+          "end_source_time": "02:39:08.000",
+          "cue_count": 70
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-157-02-39-08.vtt",
+          "index": 157,
+          "start_source_time": "02:39:08.000",
+          "end_source_time": "02:40:08.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-158-02-40-08.vtt",
+          "index": 158,
+          "start_source_time": "02:40:08.000",
+          "end_source_time": "02:41:10.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-159-02-41-10.vtt",
+          "index": 159,
+          "start_source_time": "02:41:10.000",
+          "end_source_time": "02:42:10.000",
+          "cue_count": 46
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-160-02-42-10.vtt",
+          "index": 160,
+          "start_source_time": "02:42:10.000",
+          "end_source_time": "02:43:10.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-161-02-43-10.vtt",
+          "index": 161,
+          "start_source_time": "02:43:10.000",
+          "end_source_time": "02:44:10.000",
+          "cue_count": 54
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-162-02-44-10.vtt",
+          "index": 162,
+          "start_source_time": "02:44:10.000",
+          "end_source_time": "02:45:10.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-163-02-45-10.vtt",
+          "index": 163,
+          "start_source_time": "02:45:10.000",
+          "end_source_time": "02:46:11.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-164-02-46-11.vtt",
+          "index": 164,
+          "start_source_time": "02:46:11.000",
+          "end_source_time": "02:47:12.000",
+          "cue_count": 72
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-165-02-47-12.vtt",
+          "index": 165,
+          "start_source_time": "02:47:12.000",
+          "end_source_time": "02:48:12.000",
+          "cue_count": 61
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-166-02-48-12.vtt",
+          "index": 166,
+          "start_source_time": "02:48:12.000",
+          "end_source_time": "02:49:12.000",
+          "cue_count": 54
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-167-02-49-12.vtt",
+          "index": 167,
+          "start_source_time": "02:49:12.000",
+          "end_source_time": "02:50:13.000",
+          "cue_count": 66
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-168-02-50-13.vtt",
+          "index": 168,
+          "start_source_time": "02:50:13.000",
+          "end_source_time": "02:51:14.000",
+          "cue_count": 64
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-169-02-51-14.vtt",
+          "index": 169,
+          "start_source_time": "02:51:14.000",
+          "end_source_time": "02:52:14.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-170-02-52-14.vtt",
+          "index": 170,
+          "start_source_time": "02:52:14.000",
+          "end_source_time": "02:53:15.000",
+          "cue_count": 59
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-171-02-53-15.vtt",
+          "index": 171,
+          "start_source_time": "02:53:15.000",
+          "end_source_time": "02:54:15.000",
+          "cue_count": 56
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-172-02-54-15.vtt",
+          "index": 172,
+          "start_source_time": "02:54:15.000",
+          "end_source_time": "02:55:16.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-173-02-55-16.vtt",
+          "index": 173,
+          "start_source_time": "02:55:16.000",
+          "end_source_time": "02:56:16.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-174-02-56-16.vtt",
+          "index": 174,
+          "start_source_time": "02:56:16.000",
+          "end_source_time": "02:57:16.000",
+          "cue_count": 69
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-175-02-57-16.vtt",
+          "index": 175,
+          "start_source_time": "02:57:16.000",
+          "end_source_time": "02:58:18.000",
+          "cue_count": 52
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-176-02-58-18.vtt",
+          "index": 176,
+          "start_source_time": "02:58:18.000",
+          "end_source_time": "02:59:20.000",
+          "cue_count": 48
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-177-02-59-20.vtt",
+          "index": 177,
+          "start_source_time": "02:59:20.000",
+          "end_source_time": "03:00:22.000",
+          "cue_count": 67
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-178-03-00-22.vtt",
+          "index": 178,
+          "start_source_time": "03:00:22.000",
+          "end_source_time": "03:01:23.000",
+          "cue_count": 60
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-179-03-01-23.vtt",
+          "index": 179,
+          "start_source_time": "03:01:23.000",
+          "end_source_time": "03:02:23.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-180-03-02-23.vtt",
+          "index": 180,
+          "start_source_time": "03:02:23.000",
+          "end_source_time": "03:03:23.000",
+          "cue_count": 49
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-181-03-03-23.vtt",
+          "index": 181,
+          "start_source_time": "03:03:23.000",
+          "end_source_time": "03:04:24.000",
+          "cue_count": 70
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-182-03-04-24.vtt",
+          "index": 182,
+          "start_source_time": "03:04:24.000",
+          "end_source_time": "03:05:26.000",
+          "cue_count": 58
+        },
+        {
+          "file": "chunks/TrFhKXyJJ7M-chunk-183-03-05-26.vtt",
+          "index": 183,
+          "start_source_time": "03:05:26.000",
+          "end_source_time": "03:05:56.000",
+          "cue_count": 32
+        }
+      ],
+      "repairs_applied": [
+        {
+          "find": "\\bKevin Fel\\b",
+          "replace": "Kevin Friel",
+          "count": 1,
+          "reason": "DATA-02 documented: YouTube auto-captions render \"Kevin Friel\" as \"Kevin Fel\"",
+          "source_time": "00:52:11.000"
+        },
+        {
+          "find": "\\bKevin Fel\\b",
+          "replace": "Kevin Friel",
+          "count": 1,
+          "reason": "DATA-02 documented: YouTube auto-captions render \"Kevin Friel\" as \"Kevin Fel\"",
+          "source_time": "00:52:13.000"
+        },
+        {
+          "find": "\\bKevin Fel\\b",
+          "replace": "Kevin Friel",
+          "count": 1,
+          "reason": "DATA-02 documented: YouTube auto-captions render \"Kevin Friel\" as \"Kevin Fel\"",
+          "source_time": "00:52:13.000"
+        }
+      ]
+    }
+  ]
+}
