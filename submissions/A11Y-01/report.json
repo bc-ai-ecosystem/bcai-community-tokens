@@ -1,0 +1,554 @@
+{
+  "crawledAt": "2026-12-17",
+  "loopTask": "A11Y-LOOP (#87)",
+  "generalizes": "CT-07",
+  "pagesChecked": 50,
+  "missingAlt": [
+    {
+      "url": "https://bc-ai.ca",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-ecosystem-logo-colour-v1.0-20261106.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2Ft1p15XJ0kkU%2Fhqdefault.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FT-s_snhR9M4%2Fhqdefault.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FtN6R2JvqHMg%2Fhqdefault.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-vancouver-ai-courtyard-v1.0-20261117.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-vancouver-ai-auditorium-v1.0-20261117.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-film-club-audience-v1.0-20261117.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-vancouver-ai-meetup-30-v1.0-20261117.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-kris-krug-headshot-web-v1.0-20261117.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-ecosystem-logo-colour-v1.0-20261106.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=%2Fpress-kit%2Fbcai-presskit-ecosystem-logo-white-on-black-v1.0-20261106.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FaxVFBjvLEQw%2Fhqdefault.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FmRqBjKFyfLc%2Fhqdefault.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/press-kit",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2F9tgbeJBGKwY%2Fhqdefault.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/squatchy-awards",
+      "src": "/_next/image?url=%2Fimages%2Fawards%2Fsquatchy-awards-embroidered-masthead.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/prompt-challenge",
+      "src": "https://i.ytimg.com/vi/9ziYWOuLf2g/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/prompt-challenge",
+      "src": "https://i.ytimg.com/vi/8Ccb2f6f3KY/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/prompt-challenge",
+      "src": "https://i.ytimg.com/vi/X39Jnl8vZUA/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2FdDV3Ud4M7z1dnWDtpX3SYvC6qbedm0SpkklAabjC-3szPi1JIAcT5kMw4gOuL8XvIj8dJYWVj0w%3Ds320-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2FMAoEuXTWCUkot8tWBkrooZHEXNB9cwZnIOaVUO4AiUZzgL2sCODg5-GPpSZUwfig-_5vbjiZ6A%3Ds320-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "https://i.ytimg.com/vi/I9rIq2eSFGs/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2F7naTXeV-GZJl-bR7oXN5bxN7z8PC7btFe0AxsIVlHwwwSL1RveuANLxlkSOkD-xQ7i3cclduAjk%3Ds320-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2FIrHRgRLPMUlC-ZP_rN-pG2vGgREuwGMBLFGsy2HPQ04h-mQoMY_iT-jcMU03HByR57yuRHKYkw%3Ds900-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2Fytc%2FAIdro_m2iAR0wL8YYahz5M8dtrWEvYaBAtPqjc8bmVHlU-qGK-g%3Ds320-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "https://i.ytimg.com/vi/7XrYaRST0u0/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2Fytc%2FAIdro_m5evfCF_YxC_lDCZai6PdDPi8RLB_PVhrL3a1ARTLFBM2x9-KClsWFWW2FfUzwIrVBkQ%3Ds320-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2F77jRLCVlxIEgu2kotahmBDByocDUrI4GDyE1kMbYGcx4UI-YsklZ2cguIFAQqc_oZFIXN8Vweg%3Ds900-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2FSDzv62EtWFkIDwDYUapOjPKIB51p4LinV-YR1M9Zu-EYCPXF6XEWo7bVnHVI68mJqO58xM7zNQ%3Ds900-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "/_next/image?url=https%3A%2F%2Fyt3.googleusercontent.com%2FRqi6oUDmqELvFV22jGNJU8sZXFPTS5L_ampc2WOiqZyo9zzfI2rxSMdStPoXt7i3wrWiGqAVX9s%3Ds320-c-k-c0x00ffffff-no-rj&amp;w=256&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/communities/film-club/creators",
+      "src": "https://i.ytimg.com/vi/uVqU53l4N4c/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/vancouver-civic-ai-voter-guide-2026",
+      "src": "/_next/image?url=%2Fimages%2Fpublic-compute%2Fai-heavy-industry-atlas.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/membership",
+      "src": "/_next/image?url=%2Fimages%2Ffutureproof%2Fday-three%2FFPD3-250-thumb.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/membership",
+      "src": "/_next/image?url=%2Fimages%2Ffutureproof%2Fday-two%2FFPD2-293-thumb.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/membership",
+      "src": "/_next/image?url=%2Fimages%2Ffutureproof%2Fday-three%2FFPD3-453-thumb.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/membership",
+      "src": "/_next/image?url=%2Fimages%2Ffutureproof%2Fday-two%2FFPD2-071-thumb.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/certification",
+      "src": "/_next/image?url=%2Fprograms%2Frap%2F2027%2Frap-course-instructors-certification.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/certification",
+      "src": "/_next/image?url=%2Fprograms%2Fanimation-accelerator%2Fround-2.jpeg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/certification",
+      "src": "/_next/image?url=%2Fprograms%2Flocal-ai-fundamentals%2Fworkbench-card-labelled.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/resources",
+      "src": "/_next/image?url=%2Fresources%2Ftraining-your-own-models%2Fcover.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/resources",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FsK3kNVBrYjA%2Fhq2.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/resources",
+      "src": "/_next/image?url=https%3A%2F%2Fi.ytimg.com%2Fvi%2FCzgrAM_12cs%2Fhq2.jpg&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/ai-community-british-columbia",
+      "src": "/_next/image?url=https%3A%2F%2Fpub-163cd0d1569e46f48b869a9070f97d71.r2.dev%2Fevents%2Fvancouver-ai-meetup-2026-08%2Flarge%2Fe246a2a4930b.webp&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/ai-community-british-columbia",
+      "src": "https://i.ytimg.com/vi/w4RYPYqrh2U/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/ai-community-british-columbia",
+      "src": "https://i.ytimg.com/vi/vLLTCXiqiqQ/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/ai-community-british-columbia",
+      "src": "https://i.ytimg.com/vi/YCUPwUsXa9w/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/ai-community-british-columbia",
+      "src": "https://i.ytimg.com/vi/TrFhKXyJJ7M/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/ai-community-british-columbia",
+      "src": "https://i.ytimg.com/vi/MYrDfo-rF6Q/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/t1p15XJ0kkU/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/T-s_snhR9M4/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/tN6R2JvqHMg/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/EFOqC4GG1Sg/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/kPKDwQeImZ4/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/ruF9NsagQXM/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/NPsoTP3hr6k/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/u9cmPUYRpdY/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/_4c3y3xUKj4/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/w4RYPYqrh2U/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/QpFCGBJ5Jbs/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/dE8HdDaVvAM/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/4RB_YT26dOM/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/q8rynfTisYQ/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/7arinkaWmIw/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/c8uIAG1HmGE/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/x4DqXJfEXnc/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/in-the-room",
+      "src": "https://i.ytimg.com/vi/TwHPb5K3-dM/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/fellowship",
+      "src": "/_next/image?url=%2Ffellowship%2Fdesign%2Fpublic-memory-survey.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/fellowship",
+      "src": "/images/futureproof/opening-night/ai-builders-fellows-showcase.webp",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/fellowship",
+      "src": "/_next/image?url=%2Ftextures%2Farchival-scale.webp&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/fellowship",
+      "src": "/fellowship/people/andrea-wayback.webp",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/bbf60585-c12d-4dbb-b667-424a47f9bbf5/2026-09-30-vancouver-ai-meetup-33-cover.jpg?t=1795812967",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/6932c0ee-2277-4b0a-b8e5-a5cd052927e8/2026-08-26-vancouver-ai-meetup-32-cover.jpg?t=1795813932",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/78620ea7-65f7-4da2-ae35-1e8eed4ef93d/2026-07-29-vancouver-ai-meetup-31-cover.jpg?t=1795810464",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/52be6384-58dc-44a7-9e70-e234dd1a20b3/2026-06-24-vancouver-ai-meetup-30-cover.jpg?t=1795810411",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/13027a35-ab9c-4cb0-ad5e-e7dcf17ec3d5/2026-05-27-vancouver-ai-meetup-29-cover.jpg?t=1795809909",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/41f77666-f846-4362-bb4f-88702e821b96/2026-04-29-vancouver-ai-meetup-28-cover.jpg?t=1795809839",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/1b6afec2-3465-4e2a-8d5f-f8d5672ca82d/2026-03-25-vancouver-ai-meetup-27-cover.jpg?t=1795809808",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/eb252c31-8922-4111-98fa-6c3e153ed471/2026-02-25-vancouver-ai-meetup-26-cover.jpg?t=1795809763",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9a88a45e-95a6-4afe-9474-0147cedefdea/2026-01-28-meetup-25-cover.jpg?t=1795831603",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2cd78fab-6d63-4810-9f40-b5598eb159ba/2026-01-08-film-club-launch-cover.jpg?t=1795831632",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a4425acc-c422-4091-b6dd-2b2a1e9760b7/2025-12-17-squatchies-awards-cover.jpg?t=1795831575",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/792b428f-f00e-4cce-9680-04ed67fdf7fd/2025-11-26-meetup-23-cover.jpg?t=1795831546",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/33ae19b2-b9a5-4426-99c5-f69c930b33a3/2025-10-29-meetup-22-cover.jpg?t=1795831482",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2495b9e6-65e8-435d-8682-630dcd78711e/2025-09-24-meetup-21-cover.jpg?t=1795831418",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/ec811b4d-252b-4830-9ddc-6694af8c2dfd/2025-09-16-surrey-ai-cover.jpg?t=1795831453",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3212f1e1-1c32-4bc7-9cbb-4bea7ab8ca93/2025-08-27-meetup-20-cover.jpg?t=1795831380",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/a0478845-46c7-465a-8cfe-da3217d5df1f/2025-07-30-meetup-19-cover.jpg?t=1795831332",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2285bdb4-f684-42b3-a6c1-175e8d092f56/2025-06-25-meetup-18-cover.jpg?t=1795831283",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/cbe1a5f4-8099-409e-93e9-bec76d9a0376/2025-05-28-meetup-17-cover.jpg?t=1795831251",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3aea7cf9-d4d3-4bc0-ab4d-4e8d26b5396d/2025-04-30-meetup-16-cover.jpg?t=1795831207",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/podcast",
+      "src": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/432d1acf-722e-4ac2-854b-2cf20a58ed6d/2025-03-26-meetup-15-cover.jpg?t=1795831075",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "/_next/image?url=https%3A%2F%2Fpub-163cd0d1569e46f48b869a9070f97d71.r2.dev%2Fevents%2Fvancouver-ai-meetup-2026-01%2Fgrid%2F732d47264a7c.webp&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "/_next/image?url=https%3A%2F%2Fpub-163cd0d1569e46f48b869a9070f97d71.r2.dev%2Fevents%2F2026-05-05-life-sciences-meetup%2Fgrid%2Fbb80244639fa.webp&amp;w=3840&amp;q=75",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "/_next/image?url=%2Fimages%2Fevents%2Fcomox-valley-ai-2026-10-06%2Fdiscussion-circle.jpg&amp;w=3840&amp;q=75&amp;dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "https://i.ytimg.com/vi/sK3kNVBrYjA/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "https://i.ytimg.com/vi/TrFhKXyJJ7M/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "https://i.ytimg.com/vi/YitQ4fNEDW8/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "https://i.ytimg.com/vi/t1p15XJ0kkU/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "https://i.ytimg.com/vi/T-s_snhR9M4/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/events",
+      "src": "https://i.ytimg.com/vi/tN6R2JvqHMg/hqdefault.jpg",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/indigenous-tech-conference-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/indigenous-tech-conference-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/vancouver-startup-week-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/vancouver-ai-summit-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/canadian-ai-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/tmls-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/startupfest-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/all-in-2027.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    },
+    {
+      "url": "https://bc-ai.ca/conferences",
+      "src": "/images/conferences/neurips.webp?dpl=dpl_5HRbTGianXKbeUyptcGs7WpL9KDV",
+      "problem": "empty-alt"
+    }
+  ],
+  "brokenLinks": [],
+  "notes": [
+    "Polite crawl: max one request per second, public sitemap pages only.",
+    "missingAlt entries carry the exact page and image src so a volunteer can fix them without re-crawling.",
+    "Diff-style weekly loop: compare report.json against the previous week to see what changed."
+  ]
+}
