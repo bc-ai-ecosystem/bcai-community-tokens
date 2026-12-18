@@ -1,0 +1,152 @@
+[
+  {
+    "event": "TOJam 2025: We're All Gettin' Out Alive!",
+    "organizer": "Toronto Game Jam (TOJam)",
+    "format": "game-jam",
+    "length": "Three-day event format; 2025 itch.io upload window is separate",
+    "rulesOnAI": "not stated",
+    "sourceUrl": "https://itch.io/jam/tojam2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Pause a one-hour build at the halfway mark for an asset check. Each team opens its game on someone else's laptop before making the final handoff."
+  },
+  {
+    "event": "GAMERella Game Jam 2025",
+    "organizer": "GAMERella / Concordia University",
+    "format": "game-jam",
+    "length": "Two-day weekend (Nov. 15–16, 2025); submission deadline later",
+    "rulesOnAI": "not stated",
+    "sourceUrl": "https://itch.io/jam/gamerella2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Run 15 minutes of mentor-led team matching before the jam. Put each team's idea, available roles and one decision on a shared index card."
+  },
+  {
+    "event": "UdeM Game Jam 2025",
+    "organizer": "UdeMGameDev / Université de Montréal",
+    "format": "game-jam",
+    "length": "32-hour itch.io jam window (May 3–4, 2025)",
+    "rulesOnAI": "not stated",
+    "sourceUrl": "https://itch.io/jam/udem-game-jam-2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Swap builds for a 15-minute peer check. Ask another team to name what the game teaches, spot one confusing instruction and verify the credits."
+  },
+  {
+    "event": "Alberta Game Jam 2025",
+    "organizer": "Alberta Game Jam",
+    "format": "game-jam",
+    "length": "48 hours (Sept. 26–28, 2025)",
+    "rulesOnAI": "not stated",
+    "sourceUrl": "https://itch.io/jam/alberta-game-jam-2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Reveal a secret theme after ten minutes of mingling. Run a 45-minute sprint and let teams demo a paper or digital prototype in two minutes."
+  },
+  {
+    "event": "Le Game Jam Behaviour Interactif",
+    "organizer": "Behaviour Interactive",
+    "format": "game-jam",
+    "length": "Weekend (Apr. 11–13, 2025); itch.io showcase uploads extended beyond it",
+    "rulesOnAI": "not stated",
+    "sourceUrl": "https://itch.io/jam/behaviour-game-jam",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Run the night like a small studio review: hosts rotate between tables and leave one playability note, then invite teams to show the change they made."
+  },
+  {
+    "event": "Canada GamePop! 2025",
+    "organizer": "MRU Game Design and Development Club",
+    "format": "game-jam",
+    "length": "48 hours (Mar. 14–16, 2025 MDT)",
+    "rulesOnAI": "not stated",
+    "sourceUrl": "https://itch.io/jam/gamepop-2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Collect three themes from students and vote at kickoff. Match a first-timer with a returning maker and give both a named role in the closing demo."
+  },
+  {
+    "event": "GMTK Game Jam 2025",
+    "organizer": "Game Maker's Toolkit",
+    "format": "game-jam",
+    "length": "About four days (Jul. 30–Aug. 3, 2025)",
+    "rulesOnAI": "Generative AI art and audio for the game or itch.io page are disqualifying; organizers ask participants to avoid AI generally but say active policing is limited to art/audio.",
+    "sourceUrl": "https://itch.io/jam/gmtk-2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Freeze the build when demos start. Have each team play two others and record one thing that worked and one rule that wasn't clear."
+  },
+  {
+    "event": "Kenney Jam 2025",
+    "organizer": "Kenney",
+    "format": "game-jam",
+    "length": "48 hours",
+    "rulesOnAI": "not stated",
+    "sourceUrl": "https://itch.io/jam/kenney-jam-2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Set out one cleared starter art pack and a printed credit card. Let teams use any engine and spend their hour making different mechanics from the same assets."
+  },
+  {
+    "event": "SCREAM JAM 2026",
+    "organizer": "SCREAM ZONE",
+    "format": "game-jam",
+    "length": "Seven days (Oct. 16–23, 2026)",
+    "rulesOnAI": "All generative AI technologies are banned.",
+    "sourceUrl": "https://itch.io/jam/scream-jam-2026",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Hold a rough-cut horror playtest. Welcome incomplete builds, label mature material before anyone opts in and ask each tester where the tension first worked."
+  },
+  {
+    "event": "Brackeys Game Jam 2026.2",
+    "organizer": "Brackeys, AquaXV, Yasahiro and Duxez",
+    "format": "game-jam",
+    "length": "Seven days (Aug. 23–30, 2026)",
+    "rulesOnAI": "No AI-generated content.",
+    "sourceUrl": "https://itch.io/jam/brackeys-16",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Let makers close the night by rating each other's prototypes. Allow a short bug-fix window for broken launches only, and post the fixes beside the original build."
+  },
+  {
+    "event": "Shovel Jam 2025",
+    "organizer": "Shovel",
+    "format": "game-jam",
+    "length": "Nine days and eight hours in its listed upload window (Jul. 11–21, 2025 UTC)",
+    "rulesOnAI": "Organizer asks participants not to use generative AI for game art or music; wording is a request rather than an explicit ban.",
+    "sourceUrl": "https://itch.io/jam/shovel-jam-2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Set a beginner-friendly asset gate: teams check the art and music permissions on a one-line credit sheet before trading builds. Provide cleared substitutes at the table."
+  },
+  {
+    "event": "GitHub Game Off 2025",
+    "organizer": "GitHub",
+    "format": "game-jam",
+    "length": "One month (Nov. 1–Dec. 1, 2025)",
+    "rulesOnAI": "AI-assisted development is allowed.",
+    "sourceUrl": "https://github.blog/company/github-game-off-2025-theme-announcement/",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Ask teams to demo a two-minute game loop and show one source file that explains it. Share code afterward only if every contributor clears it."
+  },
+  {
+    "event": "Godot Wild Jam #96",
+    "organizer": "Godot Wild Jam",
+    "format": "game-jam",
+    "length": "Nine days (Aug. 14–23, 2026)",
+    "rulesOnAI": "No AI-generated content, including vibe-coded code, art, music, dialogue and other assets.",
+    "sourceUrl": "https://itch.io/jam/godot-wild-jam-96",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Offer a wildcard card such as 'one button' or 'no text' to teams that want a constraint. Save the last 15 minutes for testing someone else's build."
+  },
+  {
+    "event": "Pirate Software Game Jam 16",
+    "organizer": "Pirate Software",
+    "format": "game-jam",
+    "length": "14 days (Jan. 17–31, 2025)",
+    "rulesOnAI": "No AI-generated content.",
+    "sourceUrl": "https://itch.io/jam/pirate16",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Ask each team to bring a browser build or a no-install demo plus a one-page design sheet. Test one round before hosts start timed demos."
+  },
+  {
+    "event": "BYOG 2025",
+    "organizer": "GameDev India / Yadu Rajiv",
+    "format": "game-jam",
+    "length": "72 hours (Oct. 9–12, 2025)",
+    "rulesOnAI": "Organizers discourage use of generative AI for code, art or music and explain why; the cited FAQ does not state a blanket ban.",
+    "sourceUrl": "https://itch.io/jam/byog-2025",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Give each team one entry and let it be digital or print-and-play. Require one page of instructions that a remote playtester can use without the designer."
+  }
+]
