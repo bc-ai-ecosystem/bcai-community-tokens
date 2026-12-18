@@ -1,0 +1,110 @@
+[
+  {
+    "institute": "Amii",
+    "program": "AI for Earth",
+    "whoItServes": "Post-secondary students in environmental sciences and meteorology",
+    "howItIsFunded": "Environment and Climate Change Canada support",
+    "whatBCCouldBorrow": "A scholarship program that provides foundational AI literacy to help future professionals tackle complex environmental challenges",
+    "sourceUrl": "https://www.amii.ca/courses-literacy/ai-for-earth",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "Amii",
+    "program": "AI Pathways: Energizing Canada's Low-Carbon Workforce",
+    "whoItServes": "Workers in the energy sector facing transformation",
+    "howItIsFunded": "Government of Canada Sectoral Workforce Solutions Program (partial funding)",
+    "whatBCCouldBorrow": "A workforce development initiative placing artificial intelligence at the centre of a low-carbon energy future",
+    "sourceUrl": "https://www.amii.ca/updates-insights/amii-launches-ai-pathways",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "The Alan Turing Institute",
+    "program": "A smart city that works for all: A case study of Leicester",
+    "whoItServes": "People across Leicester, including community members engaging with local policy and smart city development",
+    "howItIsFunded": "Receipt of the 2022 Public Engagement Grant award",
+    "whatBCCouldBorrow": "Training community reporters to co-produce content that helps residents understand AI's role in public policy, resource planning, data privacy, and consent",
+    "sourceUrl": "https://www.turing.ac.uk/learn-explore-and-participate/public-engagement-grant-award-2022",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "The Alan Turing Institute",
+    "program": "Learning experiments in computer vision and visual literacy",
+    "whoItServes": "Secondary Art & Design teachers, trainee teachers, and their pupils affected by computer vision technologies",
+    "howItIsFunded": "Receipt of the 2022 Public Engagement Grant award",
+    "whatBCCouldBorrow": "Using hands-on dataset curation and machine training experiments to help educators and students understand algorithmic decision-making risks and benefits",
+    "sourceUrl": "https://www.lsbu.ac.uk/research/centres-groups/digital-and-data-research-centre/projects/ways-of-machine-seeing",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "The Alan Turing Institute",
+    "program": "Performing AI",
+    "whoItServes": "Young people aged 18-30 interested in AI art and alternative futures",
+    "howItIsFunded": "2022 Public Engagement Grant award",
+    "whatBCCouldBorrow": "Interactive audiovisual performance and online game set within a real-time 3D simulation to train deep-learning AI systems, featuring an AI character with monologue co-written by an AI language model",
+    "sourceUrl": "https://www.coventry.ac.uk/research/research-directories/current-projects/2022/performing-ai/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "The Alan Turing Institute",
+    "program": "People-powered AI",
+    "whoItServes": "Marginalised communities in Greater Manchester",
+    "howItIsFunded": "2022 Public Engagement Grant award",
+    "whatBCCouldBorrow": "Establishment of a People's Panel for AI to empower local citizens to contribute recommendations on AI research and development practices",
+    "sourceUrl": "https://www.turing.ac.uk/people-powered-ai",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "The Alan Turing Institute",
+    "program": "The ethics of digital immortality and digital bodies",
+    "whoItServes": "Wider demographic beyond typical theatre audiences, including podcast listeners and social media users",
+    "howItIsFunded": "2022 Public Engagement Grant award",
+    "whatBCCouldBorrow": "A play presenting an ethical dilemma about using AI to rebuild a deceased relative versus accepting death, expanded through podcasts, social media content, interactive conversational AI, and gender workshops",
+    "sourceUrl": "https://www.jbs.cam.ac.uk/2022/what-if-people-could-download-a-version-of-themselves/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "The Alan Turing Institute",
+    "program": "PIE for women roadshow: Robotics and AI for STEAM-H",
+    "whoItServes": "Women and girls interested in robotics and AI",
+    "howItIsFunded": "2022 Public Engagement Grant award",
+    "whatBCCouldBorrow": "Roadshow format delivering accessible insights into robotics with hands-on demonstrations to foster communities encouraging women and girls to participate in AI",
+    "sourceUrl": "https://www.atlantis-press.com/proceedings/invent-24/126005587",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "Mila",
+    "program": "Indigenous Pathfinders in AI",
+    "whoItServes": "First Nations, Inuit and Métis talent",
+    "howItIsFunded": "McConnell Foundation funds Indigenous participants with travel, lodging, meals, and stipends for reconciliation initiatives.",
+    "whatBCCouldBorrow": "This approach supports Indigenous-led programs by integrating travel and stipends into the budget.",
+    "sourceUrl": "https://www.mcconnellfoundation.ca/funding-database/mila/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "Mila",
+    "program": "AI4Good Lab",
+    "whoItServes": "women and gender-diverse participants across Canada",
+    "howItIsFunded": "Manulife as title sponsor and Google DeepMind as key sponsor for the 2025 cohort",
+    "whatBCCouldBorrow": "Project-based machine learning training and mentoring with named corporate sponsors",
+    "sourceUrl": "https://mila.quebec/en/news/ai4good-lab-2025-14-ai-projects-for-social-impact",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "Vector Institute",
+    "program": "Vector Scholarship in Artificial Intelligence",
+    "whoItServes": "Ontario AI master's students",
+    "howItIsFunded": "Government of Ontario supporting the parent AI Master's initiative which includes the scholarship",
+    "whatBCCouldBorrow": "Entrance scholarships embedded within broader graduate training initiatives",
+    "sourceUrl": "https://vectorinstitute.ai/vector-scholarship-in-ai-announcement/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "institute": "Vector Institute",
+    "program": "Applied Internship Program",
+    "whoItServes": "Black and Indigenous trainees",
+    "howItIsFunded": "Vector interns received support through the CIFAR Inclusive AI Scholarship Program for Black and Indigenous students.",
+    "whatBCCouldBorrow": "Targeted bursary design option for underrepresented groups rather than a broad policy commitment",
+    "sourceUrl": "https://vectorinstitute.ai/research-talent/students/applied-ai-internships/",
+    "accessed": "2026-12-13"
+  }
+]
