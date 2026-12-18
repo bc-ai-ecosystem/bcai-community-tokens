@@ -1,0 +1,482 @@
+[
+  {
+    "outlet": "Abbotsford Downtown Business Association",
+    "region": "fraser-valley",
+    "kind": "community-calendar",
+    "howToSubmit": "Choose Submit an Event on the events page. Only events within the downtown BIA bylaw area can be approved for its calendar.",
+    "sourceUrl": "https://downtownabbotsford.ca/events-landing/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Chilliwack",
+    "region": "fraser-valley",
+    "kind": "community-calendar",
+    "howToSubmit": "Complete Add an Event for an event within Chilliwack open to the community. Commercial gain is generally excluded except at listed city facilities or for nonprofit fundraisers hosted at a business. City review applies.",
+    "sourceUrl": "https://www.chilliwack.com/main/page.cfm?id=278",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Mission",
+    "region": "fraser-valley",
+    "kind": "community-calendar",
+    "howToSubmit": "Send event details to the City Communications inbox listed on the page. Community-hosted events must be free to attend, take place in Mission, appeal broadly, be non-partisan and meet city policies.",
+    "sourceUrl": "https://www.mission.ca/community-environment/community-events",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Discover Langley City",
+    "region": "fraser-valley",
+    "kind": "tourism",
+    "howToSubmit": "Email the tourism inbox listed on the page for a free calendar listing for a tourism-related event in Langley City. Include event name, date, time, venue, website and a short description.",
+    "sourceUrl": "https://www.discoverlangleycity.com/play/events/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Go! Abbotsford",
+    "region": "fraser-valley",
+    "kind": "tourism",
+    "howToSubmit": "Use the Community Submissions form for a public event in Abbotsford, free to attend or ticketed. Review the policy first and obtain or start any required permit. Tourism Abbotsford reviews submissions.",
+    "sourceUrl": "https://goabbotsford.ca/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Hen House Project Fraser Valley",
+    "region": "fraser-valley",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the free online form for a Fraser Valley event. The site excludes garage sales and restaurant or bar promo nights, but allows bar bands.",
+    "sourceUrl": "https://fraservalley.henhouseproject.com/fraser-valley-event-submission/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Chilliwack",
+    "region": "fraser-valley",
+    "kind": "tourism",
+    "howToSubmit": "Use the Submit an Event link on the calendar for a Chilliwack festival, market or community gathering. The tourism office usually reviews submissions within two to three business days.",
+    "sourceUrl": "https://tourismchilliwack.com/events/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Langley",
+    "region": "fraser-valley",
+    "kind": "tourism",
+    "howToSubmit": "Use the public event form at least 10 business days ahead. The event must be in the Township of Langley, be public without membership, have a tourism focus and attract visitors from outside the Township. Include a landscape photo without text. Use an organizational phone and email for the public contact fields.",
+    "sourceUrl": "https://www.tourism-langley.ca/events/event-submission-form/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Trail",
+    "region": "kootenays",
+    "kind": "community-calendar",
+    "howToSubmit": "Submit at least two weeks ahead using the form. Events must be public and take place in or around Trail. Image optional; publication not guaranteed.",
+    "sourceUrl": "https://trail.ca/whats-happening/events/submit-and-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Community Connections Society of Southeast BC",
+    "region": "kootenays",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the form with a description, registration information and poster or image. Allow two business days for review; put recurring frequency and end date in the description.",
+    "sourceUrl": "https://www.ccscranbrook.ca/events/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Fernie Fix",
+    "region": "kootenays",
+    "kind": "local-news",
+    "howToSubmit": "Use the event-calendar form for a Fernie event; provide event details. For a recurring listing, give both a start and an end date.",
+    "sourceUrl": "https://www.ferniefix.com/submit-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Kootenay Co-op Radio",
+    "region": "kootenays",
+    "kind": "radio",
+    "howToSubmit": "Check the shared Kootenay Calendar for duplicates, then choose Add Event for Nelson or West Kootenay. Use the site's events inbox if the upload fails.",
+    "sourceUrl": "https://www.kootenaycoopradio.com/events/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Rogers tv Cranbrook",
+    "region": "kootenays",
+    "kind": "other",
+    "howToSubmit": "Use the Cranbrook station community event form with event details and a follow-up contact that is not displayed.",
+    "sourceUrl": "https://www.rogerstv.com/cranbrook/events/postevent",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Rossland",
+    "region": "kootenays",
+    "kind": "tourism",
+    "howToSubmit": "Use the public event form for Rossland and surrounding areas. Add full details, venue and date; the tourism team reviews fit before publishing.",
+    "sourceUrl": "https://www.tourismrossland.com/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Visit Cranbrook",
+    "region": "kootenays",
+    "kind": "tourism",
+    "howToSubmit": "Use the submission form or listed organizational mailbox. Event must be in Cranbrook or at a current member business location and open to the public or tourism-related businesses; approval is discretionary.",
+    "sourceUrl": "https://www.cranbrookbc.com/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "doro",
+    "region": "kootenays",
+    "kind": "community-calendar",
+    "howToSubmit": "Choose Add Event from the home page and fill out the public community calendar form. The site covers Nelson and other West Kootenay areas, including Kaslo and the Boundary.",
+    "sourceUrl": "https://www.doro.place/about",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Burrard Bulletin",
+    "region": "metro-vancouver",
+    "kind": "newsletter",
+    "howToSubmit": "Choose the free submission on the form at least one week ahead. Covers Vancouver, the North Shore and Sea to Sky. Link the organizer's page showing date, time, place and price. Featured placement is optional and paid.",
+    "sourceUrl": "https://burrardbulletin.ca/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of New Westminster",
+    "region": "metro-vancouver",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the form for a public one- or two-day event in New Westminster organized by a nonprofit. Submit separate forms for recurring dates. Publication is discretionary and may take one week.",
+    "sourceUrl": "https://www.newwestcity.ca/submit-your-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of North Vancouver",
+    "region": "metro-vancouver",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the city form for a local cultural, environmental, creative, family or educational event hosted by an organization in the City. Free or low-cost events are emphasized; staff review and may edit.",
+    "sourceUrl": "https://www.cnv.org/Parks-Recreation/Events/Submit-Event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Port Coquitlam",
+    "region": "metro-vancouver",
+    "kind": "community-calendar",
+    "howToSubmit": "Submit the form between 10 business days and two months before a Port Coquitlam event. The calendar is for public, non-membership events from registered charities or nonprofits, mainly for entertainment rather than sales.",
+    "sourceUrl": "https://www.portcoquitlam.ca/explore-poco/events/community-calendar/submit-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Surrey",
+    "region": "metro-vancouver",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the City form 10 business days to two months before a public Surrey event. Eligible events are free or nonprofit, need no membership, focus primarily on entertainment or leisure, and are one-time or annual rather than recurring sessions. Events focused on selling goods or services are excluded.",
+    "sourceUrl": "https://www.surrey.ca/news-events/events/list-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "District Local",
+    "region": "metro-vancouver",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the free form at least two weeks in advance. Include full date and time, a description, an event or ticket URL and a 16:9 image. Submissions are screened for fit.",
+    "sourceUrl": "https://districtlocal.com/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Family Fun Vancouver",
+    "region": "metro-vancouver",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the form at least two weeks ahead for a family-appropriate event. Include location, dates, admission and event link. Editors decide whether it qualifies for a free listing.",
+    "sourceUrl": "https://www.familyfuncanada.com/vancouver/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Georgia Straight",
+    "region": "metro-vancouver",
+    "kind": "local-news",
+    "howToSubmit": "Use the event form with event name, dates, description and event type. The event can also be considered for the print edition, where near-term events take precedence and placement is not guaranteed.",
+    "sourceUrl": "https://www.straight.com/listings/event-submission",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Scenegoer",
+    "region": "metro-vancouver",
+    "kind": "community-calendar",
+    "howToSubmit": "Submit a public Metro Vancouver event free, one date per form, with venue, city and a ticket or event link. Add extra dates in notes. Usual review takes a couple of days.",
+    "sourceUrl": "https://scenegoer.com/submit/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Stir",
+    "region": "metro-vancouver",
+    "kind": "local-news",
+    "howToSubmit": "Follow Submit your event for a Metro Vancouver arts or culture event. Calendar listings are free, require a photograph rather than a poster, and are subject to editing and selection.",
+    "sourceUrl": "https://www.createastir.ca/events-calendar",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Coquitlam",
+    "region": "metro-vancouver",
+    "kind": "tourism",
+    "howToSubmit": "Submit a visitor-oriented Coquitlam event 10 business days ahead. It must be public without membership and feature sport, culture, arts, food and drink, or entertainment. Free events get preference.",
+    "sourceUrl": "https://visitcoquitlam.ca/whats-on/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Fort St. John",
+    "region": "north",
+    "kind": "community-calendar",
+    "howToSubmit": "Local groups submit via the city form with title, date and time, venue, description and recurrence if relevant. Staff review and may edit; only Fort St. John and area listings qualify.",
+    "sourceUrl": "https://www.fortstjohn.ca/community-and-culture/community-events/submit-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Kitimat Chamber of Commerce",
+    "region": "north",
+    "kind": "chamber",
+    "howToSubmit": "Choose Submit an Event from the Chamber calendar to reach its listing route. Check eligibility there before preparing a Kitimat community listing.",
+    "sourceUrl": "https://kitimatchamber.ca/events-calendar/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "My Prince George Now",
+    "region": "north",
+    "kind": "local-news",
+    "howToSubmit": "Use its community event form with public event details; select single day, recurring or multiple days. Provide a location and optional image for approval.",
+    "sourceUrl": "https://www.myprincegeorgenow.com/event-submission/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "NortheastBC Events",
+    "region": "north",
+    "kind": "community-calendar",
+    "howToSubmit": "Follow the organizer event submission form. The service states that listing is free and reviewed events are typically published within 24 hours.",
+    "sourceUrl": "https://northeastbcevents.com/contact/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Rogers tv Prince George",
+    "region": "north",
+    "kind": "other",
+    "howToSubmit": "Use the Prince George station community event form with event details and a follow-up contact, which the station says it will not display.",
+    "sourceUrl": "https://rogerstv.com/prince-george/events/postevent",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Visit Prince Rupert",
+    "region": "north",
+    "kind": "tourism",
+    "howToSubmit": "Use the event submission form with title, description, date and times, venue and price; provide an image and event website if available.",
+    "sourceUrl": "https://visitprincerupert.com/submit-your-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Vernon",
+    "region": "okanagan",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the City calendar submission link for recurring or annual, limited-duration, inclusive public events in Greater Vernon or the North Okanagan. Supply an organizing contact; free events receive preference.",
+    "sourceUrl": "https://www.vernon.ca/activities-events/news-events/events-calendar",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "My North Okanagan Now",
+    "region": "okanagan",
+    "kind": "local-news",
+    "howToSubmit": "Submit the event calendar form with event details and whether it is single-day, recurring or multi-day. Optional images must be at least 800 pixels wide and are reviewed.",
+    "sourceUrl": "https://www.mynorthokanagannow.com/event-submission/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Okanagan Roam",
+    "region": "okanagan",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the form with event category, date, location, price and link. Submit only as an authorized organizer; the editorial team reviews submissions before publication.",
+    "sourceUrl": "https://okanaganroam.com/list-an-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Osoyoos News",
+    "region": "okanagan",
+    "kind": "local-news",
+    "howToSubmit": "Choose Submit an Event and include event name, organizer, date, time, venue, public contact, price and accessibility details for a South Okanagan event.",
+    "sourceUrl": "https://osoyoosnews.com/community-submissions/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Kelowna",
+    "region": "okanagan",
+    "kind": "tourism",
+    "howToSubmit": "Submit the calendar form with a public event in the Central Okanagan, full details and a suitable high-quality image. Tourism staff review each listing.",
+    "sourceUrl": "https://www.tourismkelowna.com/events/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "What's Up Summerland?",
+    "region": "okanagan",
+    "kind": "community-calendar",
+    "howToSubmit": "Submit a public Summerland event for free with organizer, category, date, time and venue address. The form asks for a reply email that is not published.",
+    "sourceUrl": "https://whatsupsummerland.ca/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Squamish",
+    "region": "sea-to-sky",
+    "kind": "tourism",
+    "howToSubmit": "Use the form with a third-person description and a 2400 × 1148 landscape JPG or PNG, maximum 5 MB. Approved events are added to the calendar.",
+    "sourceUrl": "https://www.exploresquamish.com/festivals-events/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Whistler",
+    "region": "sea-to-sky",
+    "kind": "tourism",
+    "howToSubmit": "Use the online form and allow one week for publication. Include an event or ticket link if useful. No separate listings for sub-events and no drink or menu promotions.",
+    "sourceUrl": "https://members.whistler.com/forms/events/add/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Coast Cultural Alliance",
+    "region": "sunshine-coast",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the form for Sunshine Coast events only. Include title, description of up to 1,700 characters, dates and a private contact email. Members can log in first to edit later.",
+    "sourceUrl": "https://coastculture.com/event-calendar/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Sunshine Coast Tourism",
+    "region": "sunshine-coast",
+    "kind": "tourism",
+    "howToSubmit": "Submit the free form for a limited-time public event in either Sunshine Coast regional district with appeal to overnight visitors or day trippers; submissions are reviewed.",
+    "sourceUrl": "https://www.sunshinecoastcanada.com/events/submit-your-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "qathet 365",
+    "region": "sunshine-coast",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the free event form for the Powell River and qathet area. Send the event details; include a poster if opting for social sharing.",
+    "sourceUrl": "https://qathet365.ca/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Cariboo Radio",
+    "region": "thompson-cariboo",
+    "kind": "radio",
+    "howToSubmit": "Use the Submit Your Event form for the station's Cariboo calendar; enter event details and contact information for the listing team.",
+    "sourceUrl": "https://caribooradio.com/event-submission-page/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Kamloops",
+    "region": "thompson-cariboo",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the city form only for a city-led or sponsored, Tournament Capital, or large community-impact event. It must be public, physically accessible and have a website or contact for details.",
+    "sourceUrl": "https://www.kamloops.ca/our-community/news-events/events-calendar/submit-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Hen House Project Kamloops",
+    "region": "thompson-cariboo",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the free Kamloops form with title, date and details; no garage sales or routine restaurant or bar promotions.",
+    "sourceUrl": "https://kamloops.henhouseproject.com/Kamloops-event-submission/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Shuswap Tourism",
+    "region": "thompson-cariboo",
+    "kind": "tourism",
+    "howToSubmit": "Use Add New Event for a Shuswap listing. Supply title, description, dates and venue; attach a JPG, PNG or GIF under 50 MB if using an image.",
+    "sourceUrl": "https://www.shuswaptourism.ca/calendar/community/add/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "The Wren",
+    "region": "thompson-cariboo",
+    "kind": "local-news",
+    "howToSubmit": "Open Submit An Event on the Kamloops calendar and choose the free submission route. Paid newsletter or feature placement is separate.",
+    "sourceUrl": "https://thewrennews.ca/events/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "97.3 The Eagle",
+    "region": "vancouver-island",
+    "kind": "radio",
+    "howToSubmit": "Use the submission form or the station's promotions inbox for local events around Courtenay, Campbell River and Comox. Online submissions may also be considered for the Eagle Eye on-air feature.",
+    "sourceUrl": "https://www.973theeagle.com/eagle-eye-on-the-street/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "City of Campbell River",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "Follow Submit Your Event on the city calendar. The calendar includes city-produced or supported events and qualifying community events, such as free public events or events hosted by registered nonprofits, community groups or partner organizations.",
+    "sourceUrl": "https://www.campbellriver.ca/parks-recreation-culture/community-events-calendar",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Comox Valley Commons",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "Check the calendar for duplicates, then choose Submit an Event for an upcoming Comox Valley gathering, festival or workshop.",
+    "sourceUrl": "https://comoxvalley.community/submit/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "DIG FM",
+    "region": "vancouver-island",
+    "kind": "radio",
+    "howToSubmit": "Use the station’s form for a community performance, exhibit or meeting. Provide title, date, time, location and event details.",
+    "sourceUrl": "https://digfm.ca/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Destination Greater Victoria",
+    "region": "vancouver-island",
+    "kind": "tourism",
+    "howToSubmit": "Submit the event through the calendar form with an external event link and representative image, ideally an authentic 1200 × 900 JPEG. Events must be in Greater Victoria and of interest to visitors, not ongoing business promotions. Staff review before listing.",
+    "sourceUrl": "https://www.tourismvictoria.com/events-calendar/submit-an-event",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Experience Comox Valley",
+    "region": "vancouver-island",
+    "kind": "tourism",
+    "howToSubmit": "Submit an event open to the public within the Comox Valley through the form. Upload a landscape 2400 × 984 JPG or PNG. Listings are free and subject to approval.",
+    "sourceUrl": "https://experiencecomoxvalley.ca/submit-an-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Explore Sidney",
+    "region": "vancouver-island",
+    "kind": "tourism",
+    "howToSubmit": "Send details, graphics and photos to the events inbox listed under Promote Your Event. The Sidney BIA lists events for both local audiences and visitors.",
+    "sourceUrl": "https://www.exploresidney.ca/sidney-event-support-program/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Tourism Nanaimo",
+    "region": "vancouver-island",
+    "kind": "tourism",
+    "howToSubmit": "Use Submit an Event for a gathering, festival, performance or other event in Nanaimo. Allow up to two business days for administrator review.",
+    "sourceUrl": "https://tourismnanaimo.com/events-calendar/submit-event/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "Township of Esquimalt",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "Use Submit Your Event on the community calendar. The township limits free listings to free community or charity-driven events in Esquimalt or events benefiting Esquimalt nonprofits.",
+    "sourceUrl": "https://www.esquimalt.ca/culture-heritage/community-events-calendar",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "VanIsleLocal",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "Use the online form for an Island event. Supply the date and community; add venue, address, event type and a link if available. An editor reviews each submission.",
+    "sourceUrl": "https://vanislelocal.ca/events/submit",
+    "accessed": "2026-12-12"
+  },
+  {
+    "outlet": "What’s On Vancouver Island",
+    "region": "vancouver-island",
+    "kind": "community-calendar",
+    "howToSubmit": "Register and confirm your email, or log in if you already have an account, then submit an upcoming Island event. Events are reviewed before publication; no listing fee is stated on the submission page.",
+    "sourceUrl": "https://whatsonvancouverisland.com/submit-an-event/",
+    "accessed": "2026-12-12"
+  }
+]
