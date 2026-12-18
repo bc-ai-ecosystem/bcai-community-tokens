@@ -1,0 +1,5 @@
+# WORK-03 review notes
+
+Twelve operator sources checked Dec. 12, 2026. The examples span community classifieds, paid placements and paid training, co-op, apprenticeship and project finance. These are mechanisms to adapt, not a list of vacancies. An employer pays wages in several examples; an agency or institution administers a subsidy or award in some, and a board charges for listings in others. Don't label a grant or board fee as pay to a member. The NSI example is paid participation with named sponsors, not proof of who runs payroll. Telefilm covers eligible project costs and mentorship; it isn't an employment guarantee. BioTalent and TECHNATION are distinct delivery routes under the same federal student work programme, not cumulative awards. Recheck operator intake and eligibility before referring a real business.
+
+Qwen 3.8 27B on Kris's MacBook Pro through CommunityTokens.org drafted 12 ways to borrow the mechanics. ChatGPT researched the operator pages, preserved the sourced fields and tightened the suggestions so BC + AI isn't promising wages, funding or introductions. No private data were sent.

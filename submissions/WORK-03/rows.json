@@ -1,0 +1,122 @@
+[
+  {
+    "org": "Association of Registered Graphic Designers: Job Board",
+    "country": "Canada",
+    "model": "job-board",
+    "howItWorks": "A professional design association publishes employer-submitted design roles, with member-only and public options and posting rules.",
+    "whoPays": "Hiring organizations cover the jobs’ remuneration; RGD’s posting terms say nonmembers pay for member-only postings, while some postings are a member benefit. These are listing fees, not wages.",
+    "sourceUrl": "https://rgd.ca/hiring-designers/post-a-job",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Publish one opt-in listing form that asks employers for a pay range, a deadline and a link to their own posting."
+  },
+  {
+    "org": "BC Alliance for Arts + Culture: Job Board",
+    "country": "Canada",
+    "model": "job-board",
+    "howItWorks": "An arts network hosts time-limited classifieds and removes listings after their application deadlines.",
+    "whoPays": "BC Alliance members can post classifieds free; nonmembers pay a posting fee. Employers, not the network, offer each listing's compensation.",
+    "sourceUrl": "https://www.allianceforarts.com/job-board",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Have a volunteer remove listings on their closing date and label every posting as paid, volunteer or pay not provided."
+  },
+  {
+    "org": "Creative Pathways: Setwork",
+    "country": "Canada",
+    "model": "paid-placement",
+    "howItWorks": "A B.C. motion-picture recruitment partner connects emerging workers to paid entry-level positions; productions and guilds or unions share onboarding and mentorship.",
+    "whoPays": "The partner production or studio hires for paid work. The program page does not specify whether or how employer wages are subsidized.",
+    "sourceUrl": "https://creativepathwayscanada.com/programs/setwork/",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "At a meetup, invite one production or studio with an approved paid opening to explain its application and onboarding steps."
+  },
+  {
+    "org": "National Screen Institute: CBC New Indigenous Voices",
+    "country": "Canada",
+    "model": "paid-placement",
+    "howItWorks": "A 2026 cohort of Indigenous creators took screen-industry instruction, rotated through crew roles and completed an industry internship.",
+    "whoPays": "Participants are paid during the program. CBC is the title, presenting and tuition sponsor and named partners help fund the program; source does not itemize each sponsor's share or identify the payroll administrator.",
+    "sourceUrl": "https://nsi-canada.ca/media_release/cbc-new-indigenous-voices-2026-participants/",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Host a crew-role sampler, then point participants who want paid training to the programme's own application page."
+  },
+  {
+    "org": "Telefilm Canada: Talent to Watch",
+    "country": "Canada",
+    "model": "other",
+    "howItWorks": "Emerging filmmakers seek production and post-production financing for a first feature, along with a required mentor program.",
+    "whoPays": "Telefilm makes a non-repayable contribution toward eligible production costs and covers mentorship fees. This funds the project rather than guaranteeing wages or employment.",
+    "sourceUrl": "https://telefilm.ca/wp-content/uploads/2026/03/Guidelines_Talent_to_Watch_26-27.pdf#page=12",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Run a proposal clinic where creators identify a production budget and a paid role, then check the funder's eligibility directly."
+  },
+  {
+    "org": "SkilledTradesBC: Registered Apprenticeship",
+    "country": "Canada",
+    "model": "apprenticeship",
+    "howItWorks": "Apprentices combine supervised work hours with technical training. A sponsor reports hours and helps organize learning; it does not have to be the employer.",
+    "whoPays": "The employer hires and pays the apprentice for work. Do not assume the employer must pay classroom tuition or that class time is paid.",
+    "sourceUrl": "https://skilledtradesbc.ca/start-an-apprenticeship",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Ask a local employer to describe the paid work, supervisor and learning milestones in a one-page apprenticeship example."
+  },
+  {
+    "org": "UBC Co-op Programs: Science and other disciplines",
+    "country": "Canada",
+    "model": "co-op",
+    "howItWorks": "UBC organizes fixed-term co-op recruiting; employer terms include a learning experience, supervision and work requirements.",
+    "whoPays": "The hiring employer sets and pays a salary suited to the work and industry in compliance with employment law. UBC coordinates rather than funding employer payroll.",
+    "sourceUrl": "https://coop.ubc.ca/employers/how-ubc-co-op-works",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Hold an employer Q&A on fixed-term roles. Ask each employer to bring one scoped deliverable and name the supervisor."
+  },
+  {
+    "org": "Mitacs Accelerate",
+    "country": "Canada",
+    "model": "paid-placement",
+    "howItWorks": "A partner and university jointly define a research internship for a student or postdoc; an academic institution administers the award.",
+    "whoPays": "The partner contributes to Mitacs, Mitacs forwards the award after receiving payment, and the institution pays the intern a salary or stipend according to policy.",
+    "sourceUrl": "https://www.mitacs.ca/our-programs/accelerate/",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Make a sample employer research brief with a question, sponsor and university contact before suggesting an internship route."
+  },
+  {
+    "org": "BioTalent Canada: Student Work Placement Program",
+    "country": "Canada",
+    "model": "paid-placement",
+    "howItWorks": "Bioeconomy or health employers can hire eligible post-secondary students into paid work-integrated learning and seek reimbursement.",
+    "whoPays": "Employer enrolls the student directly in payroll and pays wages; BioTalent administers a wage subsidy from Canada's Student Work Placement Program. Avoid using expired subsidy ceilings.",
+    "sourceUrl": "https://explore.biotalent.ca/hire-a-student",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Add a referral link for employers hiring students and make clear that employers, not BC + AI, run payroll and apply."
+  },
+  {
+    "org": "TECHNATION: Career Ready",
+    "country": "Canada",
+    "model": "paid-placement",
+    "howItWorks": "Eligible employers offer technology-intensive placements tied to a post-secondary student’s field of study and apply for a wage subsidy.",
+    "whoPays": "Employer hires and pays the student; Government of Canada Student Work Placement Program funding supports a portion of eligible wages through TECHNATION. Same federal umbrella as BioTalent but distinct delivery stream.",
+    "sourceUrl": "https://technationcanada.ca/en/our-work/talent-and-skills/career-ready-program/employer-information-resources/",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Give employers one checklist for a technology placement and link to the official delivery options without implying subsidies can be combined."
+  },
+  {
+    "org": "National Research Council: IRAP Youth Employment Program",
+    "country": "Canada",
+    "model": "paid-placement",
+    "howItWorks": "Eligible small and medium-sized firms hire young graduates to work on technology innovation, subject to program terms.",
+    "whoPays": "Employers hire and pay the graduate; NRC IRAP cost-shares part of salary under the federal Youth Employment and Skills Strategy; not a full salary reimbursement.",
+    "sourceUrl": "https://nrc.canada.ca/en/support-technology-innovation/nrc-irap-funding-hire-young-graduates",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Invite a small firm to show a graduate-sized innovation project and the job description it would advertise in its own name."
+  },
+  {
+    "org": "WorkBC: Wage Subsidy",
+    "country": "Canada",
+    "model": "paid-placement",
+    "howItWorks": "WorkBC helps employers hire eligible participants who need on-the-job experience and training; employers work with a WorkBC Centre.",
+    "whoPays": "Hiring employer pays wages; eligible employers get coverage of part of those wages for an approved period. Not guaranteed or automatically applicable to a job posted by BC + AI.",
+    "sourceUrl": "https://www.workbc.ca/employers-industry/wage-subsidy",
+    "accessed": "2026-12-12",
+    "whatWeCouldBorrow": "Place a link to WorkBC next to the employer brief so employers can check eligibility before building a subsidy into a budget."
+  }
+]
