@@ -1,0 +1,178 @@
+[
+  {
+    "org": "Association of Registered Graphic Designers",
+    "country": "Canada",
+    "kind": "professional-association",
+    "model": "Affiliate",
+    "priceRange": "$300/year",
+    "whatMembersGet": "Access to a video library of recorded presentations, discounts on conferences and insurance, and special offers for members.",
+    "whatWeCouldBorrow": "We could provide access to a large library of recorded professional presentations for members to view at any time.",
+    "sourceUrl": "https://rgd.ca/membership/membership-categories/affiliate-membership",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "BC Museums Association",
+    "country": "Canada",
+    "kind": "professional-association",
+    "model": "Individual",
+    "priceRange": "$59/year",
+    "whatMembersGet": "Discounts on events and courses, access to webinar archives and grants, voting rights, and a digital card for free admission to participating cultural sites.",
+    "whatWeCouldBorrow": "We could offer a digital membership card that provides complimentary entry to partner institutions across the province.",
+    "sourceUrl": "https://museum.bc.ca/membership/individuals/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "BIG Little Science Centre",
+    "country": "Canada",
+    "kind": "science",
+    "sourceUrl": "https://blscs.org/memberships",
+    "model": "Annual Membership",
+    "priceRange": "$55.00 to $85.00 /year",
+    "whatMembersGet": "Unlimited access to the Hands-on Room, early news about new programming, discounts to camp, clubs, and parties, free or reduced admission to science centres across Canada including Science World, and a monthly newsletter.",
+    "whatWeCouldBorrow": "We could borrow their reciprocal agreement structure to gain free or discounted admission to participating science centres across Canada.",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Canadian Open Data Society",
+    "country": "Canada",
+    "kind": "tech-community",
+    "model": "organisational membership",
+    "priceRange": "CAD $350 annually for nonprofits; CAD $600 annually for government/business",
+    "whatMembersGet": "All Individual Member Benefits (up to 10 people); Access to Team Training Plans",
+    "whatWeCouldBorrow": "Offering identical team training benefits across different pricing tiers could simplify administrative overhead.",
+    "sourceUrl": "https://www.opendatasociety.ca/join-us",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Cineworks",
+    "country": "Canada",
+    "kind": "arts",
+    "model": "production membership",
+    "priceRange": "CAD $145/year or $90/year for students and recent grads, both plus tax",
+    "whatMembersGet": "50% off facilities and equipment rentals; 24h access to Howe Street Facilities with facilities rental; voting rights at AGM; discounts on workshops, film processing, scanning, and Kodak film; $50 discount on Front Row insurance; 50% discount off gear at Birns and Sawyer; eligibility for Telefilm Canada Talent-to-Watch Program after first month",
+    "whatWeCouldBorrow": "The requirement for an orientation session with the Facilities & Equipment Manager could be adapted for onboarding new members to complex equipment.",
+    "sourceUrl": "https://www.cineworks.ca/join",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "HackLab.TO",
+    "country": "Canada",
+    "kind": "tech-community",
+    "model": "Monthly subscription with sponsorship",
+    "priceRange": "CAD $75/month",
+    "whatMembersGet": "24/7 access to space and resources after a sponsorship and waiting period",
+    "whatWeCouldBorrow": "Implement a member sponsorship and waiting period to ensure new members are vetted by the community.",
+    "sourceUrl": "https://hacklab.to/membership/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Liaison of Independent Filmmakers of Toronto",
+    "country": "Canada",
+    "kind": "arts",
+    "model": "general_and_production_tiers",
+    "priceRange": "CAD 75-175/year",
+    "whatMembersGet": "Weekly ebulletin access; unlimited cast/crew and project listings; discounted workshops, store items, and screenings; character reference requirement for higher tier.",
+    "whatWeCouldBorrow": "Introduce a specific 'Production Student' tier with reduced fees to explicitly support early-career filmmakers without requiring extensive professional references.",
+    "sourceUrl": "https://lift.ca/lift-membership/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Protospace",
+    "country": "Canada",
+    "kind": "makerspace",
+    "model": "Individual",
+    "priceRange": "$55/month",
+    "whatMembersGet": "24/7 access to the facility, use of various workshops and tools, storage space, and voting rights in a volunteer-run community.",
+    "whatWeCouldBorrow": "We could adopt a probationary period requiring supervised access and orientation before granting full 24/7 entry.",
+    "sourceUrl": "https://protospace.ca/join-us/index.html",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Quickdraw Animation Society",
+    "country": "Canada",
+    "kind": "arts",
+    "model": "Associate",
+    "priceRange": "$25/year",
+    "whatMembersGet": "Access to studios during open hours, free classroom use, library item checkout, and discounts on courses and screenings.",
+    "whatWeCouldBorrow": "We could allow members to check out items from a shared library of equipment or materials for personal use.",
+    "sourceUrl": "https://quickdrawanimation.ca/associate-membership",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Science World",
+    "country": "Canada",
+    "kind": "science",
+    "model": "1-year individual and family tiers",
+    "priceRange": "Individual $149; Family (2 adults, 2 children) $275",
+    "whatMembersGet": "Unlimited visits; early access to the dome at 9:30am; one free guest pass; special member pricing for select exhibitions; exclusive members-only events; monthly e-newsletter",
+    "whatWeCouldBorrow": "The concept of a 'Members Shopping Week' could be used to drive engagement during low-traffic periods.",
+    "sourceUrl": "https://www.scienceworld.ca/membership/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Vancouver Hack Space",
+    "country": "Canada",
+    "kind": "makerspace",
+    "model": "membership",
+    "priceRange": "$75/month",
+    "whatMembersGet": "Limited access privileges initially; keyholder status (24/7 access) after 1 month probation. Access to members-only areas (laser cutter, woodshop), occasional open times, and member-only forum section.",
+    "whatWeCouldBorrow": "Probationary period model to vet trustworthiness before granting 24/7 keys.",
+    "sourceUrl": "https://vanhack.ca/membership",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Vancouver Post Alliance",
+    "country": "Canada",
+    "kind": "professional-association",
+    "model": "Tiered annual memberships with payment plan options",
+    "priceRange": "CAD $55–$500",
+    "whatMembersGet": "Networking events, educational workshops, training sessions, and voting rights for professional members",
+    "whatWeCouldBorrow": "We could borrow the quarterly payment plan structure to lower the barrier to entry for new members.",
+    "sourceUrl": "https://vancouverpostalliance.com/join/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "VIVO Media Arts",
+    "country": "Canada",
+    "kind": "arts",
+    "model": "tiered_equipment_access",
+    "priceRange": "CAD 15-160/year",
+    "whatMembersGet": "Access to production equipment, facilities, post-production suite, and workshops at subsidized rates; voting privileges at AGM; ability to donate work to archive while retaining copyright.",
+    "whatWeCouldBorrow": "Consider implementing a sliding scale fee structure where lower tiers receive reduced equipment rental discounts to ensure accessibility for emerging artists.",
+    "sourceUrl": "https://www.vivomediaarts.com/memberships",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Western Front",
+    "country": "Canada",
+    "kind": "arts",
+    "model": "membership",
+    "priceRange": "$5/year",
+    "whatMembersGet": "Voting rights at the annual general meeting (AGM).",
+    "whatWeCouldBorrow": "Strict separation of governance dues from high-tier patronage examples; ignoring donation/patron tiers to focus solely on dues-based voting membership.",
+    "sourceUrl": "https://www.westernfront.ca/pages/support",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "Dallas Makerspace",
+    "country": "United States",
+    "kind": "makerspace",
+    "sourceUrl": "https://dallasmakerspace.org/join/",
+    "model": "Monthly Membership with Annual Discount",
+    "priceRange": "USD $72/month (2026) and 10% off annual",
+    "whatMembersGet": "24/7 access to tools and workspace outside of public training, workshops, and classes, a voice in how the organization is run, and permission to hold events, use the space for meetings, and have guests over.",
+    "whatWeCouldBorrow": "We could borrow their policy allowing members to hold events and use the space for meetings with guests who sign liability waivers.",
+    "accessed": "2026-12-12"
+  },
+  {
+    "org": "London Hackspace",
+    "country": "United Kingdom",
+    "kind": "tech-community",
+    "model": "single_monthly_flexible",
+    "priceRange": "20 GBP monthly (flexible arrangements available via email)",
+    "whatMembersGet": "24/7 space access and a hand in the running of the non-profit association",
+    "whatWeCouldBorrow": "Implement a flexible payment discussion protocol for members unable to meet the standard monthly fee.",
+    "sourceUrl": "https://london.hackspace.org.uk/signup.php",
+    "accessed": "2026-12-12"
+  }
+]
