@@ -1240,7 +1240,8 @@
         "rainbow gradients, glowing brains, robot hands and other AI clichés",
         "AI-generated or AI-redrawn faces of real people. If a real person is in it, use the real photo untouched and build the art around them",
         "cloning anyone's voice. Use a stock voice from the tool or your own"
-      ]
+      ],
+      "status": "done"
     },
     {
       "tier": "standard",
@@ -1563,7 +1564,8 @@
         "made-up conversion numbers. If nobody published a result, say so in notes.md",
         "ideas that need paid staff we do not have"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "GRO-02",
@@ -1615,7 +1617,8 @@
         "prices from memory or from third-party write-ups",
         "fifteen versions of the same kind of organization"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "GRO-03",
@@ -1652,7 +1655,8 @@
         "inventing BC + AI policies, fees or promises of support",
         "advice that only works in a big city"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "PAR-01",
@@ -1852,7 +1856,8 @@
         "tools that are \"open core\" where the part we need is paid, unless risk says so",
         "vendor marketing copy"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "OSS-02",
@@ -1890,7 +1895,8 @@
         "copy-pasted install docs with no judgement",
         "a plan that needs a full-time admin"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "DATA-04",
@@ -2105,7 +2111,8 @@
         "dollar figures without a source",
         "research programs with no community side"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "WORK-01",
@@ -2192,7 +2199,8 @@
         "salary numbers without a source",
         "course affiliate links or vendor marketing",
         "telling people a certificate guarantees a job"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "WORK-03",
@@ -2244,7 +2252,8 @@
       "notOk": [
         "big commercial job sites",
         "programs that closed, unless the row says why"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "WORK-04",
@@ -2278,7 +2287,8 @@
       "notOk": [
         "legal contract language. This is a conversation starter",
         "an example that reads like a real company's project"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "IMP-01",
@@ -2418,7 +2428,8 @@
         "member counts, revenue or attendance figures that are not on a public page",
         "superlatives. Say what happened",
         "naming anyone who is not named on a public BC + AI page"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "CIV-01",
@@ -2592,7 +2603,8 @@
         "personal emails, phone numbers or anything about a private individual. Organizations and public pages only",
         "outlets that have shut down",
         "paid advertising listed as free listings"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "ARC-01",
@@ -2792,7 +2804,8 @@
       "notOk": [
         "events that have not run since 2024",
         "rules paraphrased into something the event did not say"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "FUND-01",
@@ -2835,7 +2848,8 @@
         "windows that have already closed",
         "deadlines from news stories or grant-listing sites instead of the funder",
         "guessing a date. Use \"unknown\" and say so in notes.md"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "CON-01",
