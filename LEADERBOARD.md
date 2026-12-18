@@ -1,14 +1,14 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-18 08:15 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-18 23:06 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
 | Rank | Who | Points | Tasks merged | Ran locally |
 |---|---|---|---|---|
-| 1 | @domdoss | 58 | 22 | 20 |
-| 2 | @WalksWithASwagger | 12 | 3 | 2 |
-| 3 | @dev-dyoo | 3 | 1 | 0 |
+| 1 | @domdoss | 66 | 23 | 20 |
+| 2 | @WalksWithASwagger | 39 | 12 | 11 |
+| 3 | @dev-dyoo | 6 | 2 | 0 |
 
 ## Being worked on right now
 
@@ -18,18 +18,23 @@ Updated 2026-12-18 08:15 UTC. Points come from merged tasks only: local lab 1, s
 | CIV-01: Track what Vancouver's new mayor and council have said and done on AI | @domdoss | frontier |
 | CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
 | GAME-01: Build Vancouver as a game world: 8 isometric scenes for Games + AI | @WalksWithASwagger | standard |
-| GAME-04: Collect 15 game jam and showcase formats Games + AI could run | @WalksWithASwagger | standard |
-| GRO-03: Write a starter kit for launching a + AI meetup in your own town | @WalksWithASwagger | standard |
-| OSS-01: Shortlist open source tools BC + AI could run itself instead of renting | @WalksWithASwagger | standard |
-| REG-01: Find where to list a community AI night in five BC regions | @WalksWithASwagger | standard |
 | WORK-01: Find 25 BC employers publicly hiring or commissioning AI work right now | @domdoss | standard |
-| WORK-02: Write a plain guide to getting AI work in BC | @WalksWithASwagger | standard |
-| WORK-03: Collect 12 ways communities connect members to paid work | @WalksWithASwagger | standard |
 
 ## Finished work
 
 | Task | Who | Points | Model | Merged |
 |---|---|---|---|---|
+| OSS-02 | @domdoss | 8 | warden task loop | 2026-12-18 (#166) |
+| FUND-01 | @dev-dyoo | 3 | claude-opus-5-5, claude-sonnet-5-5 | 2026-12-18 (#140) |
+| ART-01 | @WalksWithASwagger | 3 | z-image-turbo, qwen3.5:9b-q4_k_m | 2026-12-18 (#125) |
+| DATA-06 | @WalksWithASwagger | 3 | qwen3:4b, qwen3.5:9b-q4_k_m | 2026-12-18 (#122) |
+| OSS-01 | @WalksWithASwagger | 3 | qwen3.8:27b, chatgpt | 2026-12-18 (#117) |
+| REG-01 | @WalksWithASwagger | 3 | qwen3.8:27b, qwen3.5:9b-q4_k_m, chatgpt | 2026-12-18 (#116) |
+| GRO-02 | @WalksWithASwagger | 3 | qwen3.8:27b, qwen3.5:9b-q4_k_m | 2026-12-18 (#115) |
+| WORK-03 | @WalksWithASwagger | 3 | qwen3.8:27b, chatgpt (public source research and editing) | 2026-12-18 (#113) |
+| GRO-03 | @WalksWithASwagger | 3 | qwen3.8:27b, chatgpt (public source research and editing) | 2026-12-18 (#112) |
+| GAME-04 | @WalksWithASwagger | 3 | qwen3.8:27b, chatgpt (public source research and editing) | 2026-12-18 (#111) |
+| WORK-02 | @WalksWithASwagger | 3 | qwen3.8:27b, chatgpt (public source research and editing) | 2026-12-18 (#110) |
 | IMP-03 | @WalksWithASwagger | 8 | gpt-6 (codex) | 2026-12-14 (#134) |
 | GRO-01 | @WalksWithASwagger | 3 | qwen4:35b-a3b | 2026-12-13 (#109) |
 | WORK-04 | @WalksWithASwagger | 1 | qwen4:35b-a3b | 2026-12-13 (#108) |
@@ -64,7 +69,7 @@ Merged work that ran on hardware in somebody's house, office or dumpster find.
 | Who | Local tasks merged |
 |---|---|
 | @domdoss | 20 |
-| @WalksWithASwagger | 2 |
+| @WalksWithASwagger | 11 |
 
 ## Models
 
@@ -73,16 +78,23 @@ Self-reported in each PR. Which models are doing community work that survives re
 | Model | Tasks merged | People using it |
 |---|---|---|
 | strata/qwen4-35b-a3b-unlocked | 17 | 1 |
+| qwen3.8:27b | 7 | 1 |
+| chatgpt (public source research and editing) | 4 | 1 |
+| qwen3.5:9b-q4_k_m | 4 | 1 |
 | mercury (warden) | 3 | 1 |
+| chatgpt | 2 | 1 |
+| claude-opus-5-5 | 2 | 1 |
+| claude-sonnet-5-5 | 2 | 1 |
 | qwen4:35b-a3b | 2 | 1 |
 | undisclosed | 2 | 1 |
-| claude-opus-5-5 | 1 | 1 |
-| claude-sonnet-5-5 | 1 | 1 |
 | gpt-6 (codex) | 1 | 1 |
+| qwen3:4b | 1 | 1 |
+| warden task loop | 1 | 1 |
+| z-image-turbo | 1 | 1 |
 
 ## Break the board hall of fame
 
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-35 task(s) still open on the board.
+24 task(s) still open on the board.
