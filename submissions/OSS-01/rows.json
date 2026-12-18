@@ -1,0 +1,233 @@
+[
+  {
+    "need": "analytics",
+    "tool": "Plausible Community Edition",
+    "license": "AGPL-3.0-only (application)",
+    "lastRelease": "2026-11-23",
+    "whatItReplaces": "Hosted privacy-focused web analytics",
+    "hostingNeeds": "Docker Compose with Plausible, PostgreSQL and ClickHouse.",
+    "risk": "Two databases add operational work. Do not assume hosted feature parity or migrate before comparing event counts.",
+    "sourceUrl": "https://github.com/plausible/analytics",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "analytics",
+    "tool": "Umami",
+    "license": "MIT",
+    "lastRelease": "2026-12-02",
+    "whatItReplaces": "Hosted site traffic and event tracking",
+    "hostingNeeds": "Node.js app with PostgreSQL, or the supported Docker setup.",
+    "risk": "Version upgrades and backups are local responsibilities. Compare retention and custom events with current reports.",
+    "sourceUrl": "https://github.com/umami-software/umami",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "automation",
+    "tool": "Mautic",
+    "license": "GPL-3.0-or-later",
+    "lastRelease": "2026-12-10",
+    "whatItReplaces": "Hosted marketing automation and email campaigns",
+    "hostingNeeds": "PHP with Composer, web server, MySQL or MariaDB, workers or cron and an email transport.",
+    "risk": "Campaign automation needs scheduled workers, database maintenance and deliverability monitoring.",
+    "sourceUrl": "https://github.com/mautic/mautic",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "automation",
+    "tool": "Node-RED",
+    "license": "Apache-2.0",
+    "lastRelease": "2026-11-17",
+    "whatItReplaces": "Hosted low-code event and webhook workflows",
+    "hostingNeeds": "Node.js or a Docker container with persistent flow data and configured authentication.",
+    "risk": "Community nodes introduce separate dependencies. Configure editor access and scope credentials.",
+    "sourceUrl": "https://github.com/node-red/node-red",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "community-chat",
+    "tool": "Zulip",
+    "license": "Apache-2.0",
+    "lastRelease": "2026-12-11",
+    "whatItReplaces": "Paid workspaces and topic-based discussion",
+    "hostingNeeds": "Dedicated Linux server with the official installer or Docker; requires persistence and an email service.",
+    "risk": "Topic-based conversation takes onboarding. Scope migration, retention and moderation before inviting members.",
+    "sourceUrl": "https://github.com/zulip/zulip",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "crm",
+    "tool": "EspoCRM",
+    "license": "AGPL-3.0-or-later",
+    "lastRelease": "2026-12-11",
+    "whatItReplaces": "Paid relationship and contact management",
+    "hostingNeeds": "PHP web app with web server, supported SQL database and cron; Docker is an alternative.",
+    "risk": "Some reporting and automation features are paid extensions. Check each required workflow before migrating.",
+    "sourceUrl": "https://github.com/espocrm/espocrm",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "crm",
+    "tool": "SuiteCRM",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-07-31",
+    "whatItReplaces": "Hosted sales and partnership pipeline tracking",
+    "hostingNeeds": "PHP web application and supported relational database; configure cron for scheduled jobs.",
+    "risk": "The linked repository is the 7.x line, not a comparison to SuiteCRM 8. Price migration and admin effort separately.",
+    "sourceUrl": "https://github.com/SuiteCRM/SuiteCRM",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "events-ticketing",
+    "tool": "Hi.Events",
+    "license": "AGPL-3.0-only with attribution terms",
+    "lastRelease": "2026-11-07",
+    "whatItReplaces": "Hosted ticketing and checkout",
+    "hostingNeeds": "Docker Compose; PHP/Laravel backend, PostgreSQL and Redis; configure SMTP and Stripe if charging.",
+    "risk": "Keep required attribution. Payment fees, email delivery and refunds still need an owner.",
+    "sourceUrl": "https://github.com/HiEventsDev/Hi.Events",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "events-ticketing",
+    "tool": "pretix Community",
+    "license": "AGPL-3.0-only with additional terms",
+    "lastRelease": "2026-12-10",
+    "whatItReplaces": "Hosted ticketing, check-in and event checkout",
+    "hostingNeeds": "Python/Django service or the official Docker image, external PostgreSQL or MariaDB, and Redis; set up email.",
+    "risk": "Check which payment and check-in add-ons are Community features. Chargebacks, email and upgrades are operator work.",
+    "sourceUrl": "https://pretix.eu/about/en/blog/20261210-release-2026-10-1/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "forms-surveys",
+    "tool": "HeyForm",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-11-23",
+    "whatItReplaces": "Hosted form builder",
+    "hostingNeeds": "Docker Compose application plus MongoDB and Redis.",
+    "risk": "Confirm email and integrations, then test response export and deletion before collecting member data.",
+    "sourceUrl": "https://github.com/heyform/heyform",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "link-in-bio",
+    "tool": "LinkStack",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-10-22",
+    "whatItReplaces": "Hosted multi-user link pages",
+    "hostingNeeds": "PHP web deployment or the supported Docker image; persist the application data.",
+    "risk": "More moving parts than static hosting. Keep software and themes up to date if user registration is enabled.",
+    "sourceUrl": "https://github.com/LinkStackOrg/LinkStack",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "link-in-bio",
+    "tool": "LittleLink",
+    "license": "MIT",
+    "lastRelease": "2026-07-29",
+    "whatItReplaces": "Hosted link-in-bio page",
+    "hostingNeeds": "Static HTML and CSS hosted on any web server or static hosting service.",
+    "risk": "Content edits are file changes unless a separate editor is added. It does not replace a full CMS.",
+    "sourceUrl": "https://github.com/sethcottle/littlelink",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "newsletter",
+    "tool": "listmonk",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-06-26",
+    "whatItReplaces": "Hosted newsletters and mailing-list management",
+    "hostingNeeds": "Single Go binary or Docker, PostgreSQL and an SMTP provider.",
+    "risk": "Sender reputation, suppression lists and unsubscribe handling stay with the operator. No built-in hosted delivery.",
+    "sourceUrl": "https://github.com/knadh/listmonk",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "other",
+    "tool": "Documenso",
+    "license": "AGPL-3.0-only (community)",
+    "lastRelease": "2026-12-11",
+    "whatItReplaces": "Hosted document signature workflow",
+    "hostingNeeds": "Docker images plus PostgreSQL; set up outbound email and an appropriate signing certificate.",
+    "risk": "Some features are enterprise-only; independently check signing workflow and retention before using legal records.",
+    "sourceUrl": "https://github.com/documenso/documenso",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "other",
+    "tool": "Gitea",
+    "license": "MIT",
+    "lastRelease": "2026-11-15",
+    "whatItReplaces": "Hosted Git repositories and issue tracking",
+    "hostingNeeds": "Container or binary with SQLite or supported external database; persist Git and app data.",
+    "risk": "Backups must include repositories and database. Hosted Actions is not identical; runners need separate work.",
+    "sourceUrl": "https://github.com/go-gitea/gitea",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "other",
+    "tool": "Nextcloud",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-12-10",
+    "whatItReplaces": "Hosted team file sharing and document storage",
+    "hostingNeeds": "PHP, web server and supported database; Redis is recommended for locking on busier installs.",
+    "risk": "Managed updates turn into operator work. Scope storage, recovery time and collaboration add-ons first.",
+    "sourceUrl": "https://github.com/nextcloud/server",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "scheduling",
+    "tool": "Easy!Appointments",
+    "license": "GPL-3.0-only",
+    "lastRelease": "2026-10-19",
+    "whatItReplaces": "Hosted one-on-one appointment booking",
+    "hostingNeeds": "PHP web server with MySQL and configured email; use the supplied deployment options.",
+    "risk": "Test calendar conflicts, timezone behaviour and reminders before pointing members at the booking page.",
+    "sourceUrl": "https://github.com/alextselegidis/easyappointments",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "scheduling",
+    "tool": "Rallly",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-11-23",
+    "whatItReplaces": "Hosted group date polls",
+    "hostingNeeds": "The current Docker Compose stack includes Traefik, PostgreSQL and Garage object storage.",
+    "risk": "The project asks for a purchased licence for multi-user installations. Consider only a single registered organiser until eligible use is confirmed.",
+    "sourceUrl": "https://github.com/lukevella/rallly",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "video-archive",
+    "tool": "PeerTube",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-12-03",
+    "whatItReplaces": "Hosted video archives and embeds",
+    "hostingNeeds": "Linux service with Node.js, PostgreSQL, Redis, FFmpeg, reverse proxy and persistent video storage.",
+    "risk": "Transcoding and egress can dominate cost. Federation adds moderation and policy decisions.",
+    "sourceUrl": "https://github.com/Chocobozzz/PeerTube",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "wiki-docs",
+    "tool": "BookStack",
+    "license": "MIT",
+    "lastRelease": "2026-12-08",
+    "whatItReplaces": "Hosted internal wiki and handbook",
+    "hostingNeeds": "PHP application with web server and MySQL or MariaDB; official install scripts are available.",
+    "risk": "The upstream project moved to Codeberg. Compare import fidelity and test both database and upload backups.",
+    "sourceUrl": "https://www.bookstackapp.com/blog/bookstack-release-v26-12/",
+    "accessed": "2026-12-12"
+  },
+  {
+    "need": "wiki-docs",
+    "tool": "Wiki.js",
+    "license": "AGPL-3.0-only",
+    "lastRelease": "2026-12-08",
+    "whatItReplaces": "Hosted knowledge base and documentation",
+    "hostingNeeds": "Node.js or a container with a supported database; the project recommends PostgreSQL.",
+    "risk": "Check version-specific requirements and migration path before using it for the only copy of a handbook.",
+    "sourceUrl": "https://github.com/requarks/wiki",
+    "accessed": "2026-12-12"
+  }
+]
