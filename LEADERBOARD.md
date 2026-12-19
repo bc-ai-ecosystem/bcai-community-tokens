@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-19 17:09 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-19 18:12 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -14,15 +14,28 @@ Updated 2026-12-19 17:09 UTC. Points come from merged tasks only: local lab 1, s
 
 | Task | Who | Tier |
 |---|---|---|
+| ARC-01: Write chapter markers for five more full meetup recordings | @domdoss | local-lab |
 | ART-02: Turn three past Vancouver AI posters into 15-second vertical promo clips | @domdoss | standard |
 | ART-03: Compose intro and outro stings for the BC + AI podcast and videos | @domdoss | standard |
 | ART-04: Voice a 60 to 90 second audio explainer for Community Tokens | @domdoss | standard |
 | ART-05: Make three short bumpers for BC + AI Film Club screenings | @domdoss | standard |
 | ART-06: Illustrate the 20 Start Here terms in the Living Lexicon | @WalksWithASwagger | standard |
+| ART-07: Design YouTube thumbnails for 10 BC + AI talks from real frames | @domdoss | local-lab |
 | CIV-01: Track what Vancouver's new mayor and council have said and done on AI | @domdoss | frontier |
+| CIV-02: List what 12 BC city councils have decided about AI and data centres | @domdoss | standard |
+| CON-01: Find every open government consultation on AI that BC can answer | @domdoss | standard |
 | CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
 | CT-04: Local lab bake-off: run one lexicon batch through local models and report what passes | @domdoss | local-lab |
+| DATA-04: Map the data centres in BC: operating, under construction and proposed | @domdoss | frontier |
+| DATA-05: Find 40 organizations working with AI in BC outside Metro Vancouver | @domdoss | standard |
 | GAME-01: Build Vancouver as a game world: 8 isometric scenes for Games + AI | @WalksWithASwagger | standard |
+| GAME-02: Compose a start-screen theme and a short sting for Games + AI nights | @domdoss | standard |
+| GAME-03: Find 30 BC studios and indie developers using AI to make games | @domdoss | standard |
+| IMP-01: Count BC + AI's 2026: every public event, by community and city | @domdoss | standard |
+| IMP-02: Find 20 places BC + AI showed up in the press and in public in 2026 | @domdoss | standard |
+| PAR-01: List 30 BC organizations that publicly sponsor tech, arts and community events | @domdoss | standard |
+| PAR-02: Benchmark 12 sponsorship packages from comparable community organizations | @domdoss | standard |
+| PAR-03: Draft a sponsor and partner playbook: tiers, benefits and what we will not sell | @domdoss | frontier |
 | WORK-01: Find 25 BC employers publicly hiring or commissioning AI work right now | @domdoss | standard |
 
 ## Finished work
