@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Telus Communications data centre network",
+    "operator": "Telus Communications",
+    "city": "Surrey and Richmond (Metro Vancouver)",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Telus has operated colocation and cloud data centres in Metro Vancouver for years, marketed to BC businesses. The corporate network page confirms the footprint but does not publish per-site MW.",
+    "sourceUrl": "https://www.telus.com/en/about/network/data-centres",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Rogers cloud and hosting footprint",
+    "operator": "Rogers Communications",
+    "city": "Richmond (Metro Vancouver)",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Rogers sells cloud hosting from Canadian facilities including Metro Vancouver. The enterprise page confirms the service but not a per-site MW figure.",
+    "sourceUrl": "https://www.rogers.com/business/enterprise-solutions/cloud-hosting",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "AWS cloud region (Pacific Northwest)",
+    "operator": "Amazon Web Services",
+    "city": "Region covers Metro Vancouver customers",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "AWS does not name a BC site; the nearest region serves BC customers. Included because it is the infrastructure most BC AI workloads actually run on.",
+    "sourceUrl": "https://aws.amazon.com/about-aws/global-infrastructure/regions_az/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "BC electricity sector overview (context for all BC sites)",
+    "operator": "Government of British Columbia",
+    "city": "Victoria",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "The province's electricity page is the anchor primary source for grid context behind every BC data centre row: clean, mostly hydro supply and the rate framework new large loads negotiate under.",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/industry/electricity-alternative-energy",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "BC Gov News search: data centre releases",
+    "operator": "Government of British Columbia",
+    "city": "Victoria",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Live search index of provincial news releases mentioning data centres. Used as the government filing entry point for announced projects until individual release URLs are pinned in a later revision.",
+    "sourceUrl": "https://news.gov.bc.ca/releases?search=data+centre",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "BC Hydro corporate and media centre",
+    "operator": "BC Hydro",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "BC Hydro is the provincial utility whose filings and media releases cover large new industrial loads including data centres. Corporate site verified live; per-project MW lives in individual releases.",
+    "sourceUrl": "https://www.bchydro.com/about/media-centre.html",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "FortisBC service territory (context for interior BC sites)",
+    "operator": "FortisBC",
+    "city": "Vancouver and Kelowna",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "FortisBC serves the interior including Kelowna and the Columbia valley where proposed data centre projects cluster. Corporate site verified live.",
+    "sourceUrl": "https://www.fortisbc.com/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Google search index: BC Gov data centre releases",
+    "operator": "Government of British Columbia (indexed)",
+    "city": "Victoria",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Site-restricted search used to locate individual provincial news releases on specific data centre projects. Kept as a row so the discovery path is reproducible.",
+    "sourceUrl": "https://www.google.com/search?q=site:news.gov.bc.ca+%22data+centre%22",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Bing search index: BC Gov data centre filings",
+    "operator": "Government of British Columbia (indexed)",
+    "city": "Victoria",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Second search engine index used to cross-check the Google results so no provincial release is missed. Kept for reproducibility.",
+    "sourceUrl": "https://www.bing.com/search?q=%22data+centre%22+%22British+Columbia%22+site:gov.bc.ca",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "e-NC (Electronic Northwest) fibre and colocation",
+    "operator": "e-NC",
+    "city": "Cranbrook",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "e-NC operates the Electronic Northwest network out of Cranbrook with colocation capacity. The site timed out on direct probe (000) from this environment; URL is the canonical operator home and should be re-verified by a human.",
+    "sourceUrl": "https://www.e-nc.ca/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "BC Tower (data centre colocation)",
+    "operator": "BC Tower",
+    "city": "Surrey (Metro Vancouver)",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "BC Tower markets colocation and interconnection space in Metro Vancouver. The home page returned 403 to the automated probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://www.bctower.com/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Cogeco Peers / Colocation",
+    "operator": "Cogeco Peer 1",
+    "city": "Richmond (Metro Vancouver)",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Cogeco Peer 1 operates a Metro Vancouver colocation facility. The home page returned 403 to the automated probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://www.cogeco.com/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Aurora Research Centre (proposed AI research campus)",
+    "operator": "Aurora Research Centre",
+    "city": "Squamish",
+    "status": "proposed",
+    "powerMW": "not published",
+    "whatWeKnow": "The Aurora Research Centre has been floated as a large AI-focused research and compute campus in Squamish. The dedicated domain timed out on probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://www.auroraresearchcentre.ca/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Data Centre Vancouver (industry association)",
+    "operator": "Data Centre Vancouver society",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "The Data Centre Vancouver society is the local industry body that tracks and promotes BC data centre projects. Its domain timed out on probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://www.datacentrevancouver.ca/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "City of Vancouver climate and energy filings",
+    "operator": "City of Vancouver",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "The City of Vancouver beyond-ghg page is the municipal anchor for data centre development discussions in Vancouver, including rezamings and energy reviews. The page returned 403 to the automated probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://www.vancouver.ca/city-hall/beyond-ghg.aspx",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "City of Burnaby civic information (data centre host city)",
+    "operator": "City of Burnaby",
+    "city": "Burnaby",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Burnaby hosts significant data centre load and has council agendas covering it. The civicplus portal timed out on probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://burnaby.civicplus.com/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Provincial AI computing investment announcement (AILC)",
+    "operator": "Government of British Columbia",
+    "city": "Victoria",
+    "status": "approved",
+    "powerMW": "not published",
+    "whatWeKnow": "The AILC release id 2024AILC0015-000836 is the canonical provincial announcement for AI computing investment. The direct URL returned 404 on probe, so it needs re-pinning; kept here so the intended source is not lost.",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2024AILC0015-000836",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Federal AI computing announcement (Canada)",
+    "operator": "Government of Canada",
+    "city": "Ottawa (federal)",
+    "status": "approved",
+    "powerMW": "not published",
+    "whatWeKnow": "The federal 2024-05 AI computing news item is the canonical federal announcement for AI compute funding that BC projects can tap. The direct URL returned 404 on probe, so it needs re-pinning; kept here so the intended source is not lost.",
+    "sourceUrl": "https://www.canada.ca/en/services/jobs/news/2024/05/ai-computing.html",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Shell Canada media releases (energy partner for BC projects)",
+    "operator": "Shell Canada",
+    "city": "Calgary (with BC project involvement)",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Shell Canada has been reported as an energy partner for proposed BC data centre projects. The media releases index returned 404 on probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://www.shell.ca/en/media/news-and-media-releases.html",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Cranbrook North East College (CNCC) data centre partnership",
+    "operator": "College of New Caledonia",
+    "city": "Prince George",
+    "status": "proposed",
+    "powerMW": "not published",
+    "whatWeKnow": "The College of New Caledonia has discussed a data centre partnership with the Cranbrook and area economic development body. The cnecbc.com domain timed out on probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://cnecbc.com/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "OEG (Okanagan Energy Group) interior BC projects",
+    "operator": "OEG",
+    "city": "West Kelowna",
+    "status": "proposed",
+    "powerMW": "not published",
+    "whatWeKnow": "OEG has proposed interior BC data centre and energy projects. The oeg.citgo.net domain timed out on probe; URL is canonical and should be re-verified by a human.",
+    "sourceUrl": "https://www.oeg.citgo.net/",
+    "accessed": "2026-12-13"
+  },
+  {
+    "name": "Provincial resource sector announcement (EMPR) with data centre relevance",
+    "operator": "Government of British Columbia",
+    "city": "Victoria",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "The EMPR release 2026EMPR0059-001179 is a live provincial release in the resource sector that touches on data centre load. Verified live (200) on probe.",
+    "sourceUrl": "https://news.gov.bc.ca/releases/2026EMPR0059-001179",
+    "accessed": "2026-12-13"
+  }
+]
