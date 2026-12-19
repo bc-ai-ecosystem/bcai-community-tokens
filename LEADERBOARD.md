@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-18 23:06 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-19 10:11 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -17,6 +17,7 @@ Updated 2026-12-18 23:06 UTC. Points come from merged tasks only: local lab 1, s
 | ART-06: Illustrate the 20 Start Here terms in the Living Lexicon | @WalksWithASwagger | standard |
 | CIV-01: Track what Vancouver's new mayor and council have said and done on AI | @domdoss | frontier |
 | CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
+| CT-04: Local lab bake-off: run one lexicon batch through local models and report what passes | @domdoss | local-lab |
 | GAME-01: Build Vancouver as a game world: 8 isometric scenes for Games + AI | @WalksWithASwagger | standard |
 | WORK-01: Find 25 BC employers publicly hiring or commissioning AI work right now | @domdoss | standard |
 
