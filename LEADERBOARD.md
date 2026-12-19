@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-19 10:11 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-19 17:09 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -14,6 +14,10 @@ Updated 2026-12-19 10:11 UTC. Points come from merged tasks only: local lab 1, s
 
 | Task | Who | Tier |
 |---|---|---|
+| ART-02: Turn three past Vancouver AI posters into 15-second vertical promo clips | @domdoss | standard |
+| ART-03: Compose intro and outro stings for the BC + AI podcast and videos | @domdoss | standard |
+| ART-04: Voice a 60 to 90 second audio explainer for Community Tokens | @domdoss | standard |
+| ART-05: Make three short bumpers for BC + AI Film Club screenings | @domdoss | standard |
 | ART-06: Illustrate the 20 Start Here terms in the Living Lexicon | @WalksWithASwagger | standard |
 | CIV-01: Track what Vancouver's new mayor and council have said and done on AI | @domdoss | frontier |
 | CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
