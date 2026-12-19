@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Games + AI start-screen theme loop",
+    "kind": "audio",
+    "file": "loop.wav",
+    "seconds": 64,
+    "tool": "ffmpeg aevalsrc (original chiptune-style composition, hand-coded notes)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental, no speech"
+  },
+  {
+    "title": "Games + AI night sting (top of recordings)",
+    "kind": "audio",
+    "file": "sting.wav",
+    "seconds": 7,
+    "tool": "ffmpeg aevalsrc (same tune as loop.wav, trimmed to 7s with a fade-out)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental, no speech"
+  }
+]
