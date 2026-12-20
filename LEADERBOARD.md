@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-19 18:12 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-20 18:14 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -36,6 +36,7 @@ Updated 2026-12-19 18:12 UTC. Points come from merged tasks only: local lab 1, s
 | PAR-01: List 30 BC organizations that publicly sponsor tech, arts and community events | @domdoss | standard |
 | PAR-02: Benchmark 12 sponsorship packages from comparable community organizations | @domdoss | standard |
 | PAR-03: Draft a sponsor and partner playbook: tiers, benefits and what we will not sell | @domdoss | frontier |
+| POL-01: Track 20 AI laws, bills, strategies and consultations that touch BC | @domdoss | frontier |
 | WORK-01: Find 25 BC employers publicly hiring or commissioning AI work right now | @domdoss | standard |
 
 ## Finished work
