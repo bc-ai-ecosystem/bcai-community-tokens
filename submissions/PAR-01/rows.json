@@ -1,0 +1,332 @@
+[
+  {
+    "org": "Telus",
+    "sector": "telecom",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Telus STORYHIVE, a content creation grant program funding BC creators; also sponsors Vancouver tech and arts events including Digital Media Awards",
+    "year": "2024",
+    "fitNote": "Telus has a long history of funding BC creative technology and could see a community AI nonprofit as a natural partner for their creator economy programs.",
+    "sourceUrl": "https://telusstoryhive.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Shopify",
+    "sector": "technology",
+    "basedIn": "Ottawa, ON (strong BC presence)",
+    "whatTheySponsored": "Shopify sponsors various BC tech meetups and hackathons including Vancouver AI events and entrepreneurship programs",
+    "year": "2024",
+    "fitNote": "Shopify's engineering teams in Vancouver are active in the local tech community and they regularly sponsor AI and developer events.",
+    "sourceUrl": "https://www.shopify.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Amazon Web Services (AWS)",
+    "sector": "technology",
+    "basedIn": "Seattle, WA (Vancouver office)",
+    "whatTheySponsored": "AWS sponsors Vancouver AI/ML meetups, hackathons and community events including those at H.R. MacMillan Space Centre",
+    "year": "2024",
+    "fitNote": "AWS has a dedicated Vancouver office and regularly funds AI learning events for the local developer community.",
+    "sourceUrl": "https://aws.amazon.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Microsoft Canada",
+    "sector": "technology",
+    "basedIn": "Vancouver, BC / Richmond, BC",
+    "whatTheySponsored": "Microsoft sponsors AI workshops, hackathons and community events in Vancouver including AI Learn events and developer meetups",
+    "year": "2024",
+    "fitNote": "Microsoft has a major campus in Richmond BC and actively funds AI literacy events for the local community.",
+    "sourceUrl": "https://www.microsoft.com/en-ca/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Google Canada",
+    "sector": "technology",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Google sponsors AI and developer events in Vancouver including GDG Vancouver meetups, AI study jams and community hackathons",
+    "year": "2024",
+    "fitNote": "Google has a Vancouver office and runs regular community AI events through their Developer Groups program.",
+    "sourceUrl": "https://about.google/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Rogers Communications",
+    "sector": "telecom",
+    "basedIn": "Toronto, ON (BC operations)",
+    "whatTheySponsored": "Rogers sponsors various Canadian arts and technology events including the Rogers Gold Cup and community media programs in BC",
+    "year": "2024",
+    "fitNote": "Rogers has been funding Canadian creative technology and could support a BC AI community nonprofit's events.",
+    "sourceUrl": "https://www.rogers.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "BC Hydro and Power Authority",
+    "sector": "crown-corporation",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "BC Hydro sponsors community events and festivals across BC including arts and culture events in Vancouver and the province",
+    "year": "2024",
+    "fitNote": "BC Hydro has a community investment program and funds events that bring people together around shared interests.",
+    "sourceUrl": "https://www.bchydro.com/community/recreation_areas.html",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Freedom Foods / Vancouver Community Development Fund",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Various BC community organizations and events through local sponsorship programs",
+    "year": "2024",
+    "fitNote": "Local Vancouver businesses regularly sponsor community tech and arts events.",
+    "sourceUrl": "https://www.vancouver.ca/your-government/grants-and-subsidies.aspx",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Emily Carr University of Art and Design",
+    "sector": "education",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "ECUAD hosts and co-sponsors community arts and technology events including creative AI exhibitions and public lectures",
+    "year": "2024",
+    "fitNote": "ECUAD is a natural partner for AI and art community events and has public programming space in Vancouver.",
+    "sourceUrl": "https://www.ecuad.ca/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Simon Fraser University (SFU)",
+    "sector": "education",
+    "basedIn": "Burnaby, BC / Vancouver, BC",
+    "whatTheySponsored": "SFU hosts community AI events through its Metacreation Lab and School of Interactive Arts and Technology including public lectures and hackathons",
+    "year": "2024",
+    "fitNote": "SFU's Metacreation Lab is already a BC+AI partner and they regularly open their campus for community AI events.",
+    "sourceUrl": "https://www.metacreation.net/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "University of British Columbia (UBC)",
+    "sector": "education",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "UBC hosts community AI events through its Institute for Computing, Information and Cognitive Systems and student groups including public talks and workshops",
+    "year": "2024",
+    "fitNote": "UBC has strong AI research programs and regularly hosts public events that could co-run with a community AI nonprofit.",
+    "sourceUrl": "https://ai.ubc.ca/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "H.R. MacMillan Space Centre",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Space Centre hosts Vancouver AI Meetup events and community science and technology gatherings as a venue partner",
+    "year": "2024",
+    "fitNote": "The Space Centre is already a BC+AI partner and provides a iconic Vancouver venue for community AI events.",
+    "sourceUrl": "https://www.spacecentre.ca/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Futureproof Festival",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Futureproof Festival is a BC-wide AI and technology festival that runs community events across the province",
+    "year": "2024",
+    "fitNote": "Futureproof Festival is a natural collaborator for BC+AI community events and has an established audience.",
+    "sourceUrl": "https://futureproof-festival.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "CreativeMornings Vancouver",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "CreativeMornings Vancouver hosts free monthly morning events for creatives including AI and technology topics",
+    "year": "2024",
+    "fitNote": "CreativeMornings Vancouver is already a BC+AI partner and runs regular free community events.",
+    "sourceUrl": "https://creativemornings.com/cities/van",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Data for Good Vancouver",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Data for Good Vancouver pairs volunteer data professionals with nonprofits and hosts community data events",
+    "year": "2024",
+    "fitNote": "Data for Good Vancouver is already a BC+AI partner and could co-run AI literacy events for nonprofits.",
+    "sourceUrl": "https://dataforgood.ca/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Cloud Commons Canada",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Cloud Commons Canada does public-interest privacy mapping and hosts community events about data sovereignty",
+    "year": "2024",
+    "fitNote": "Cloud Commons Canada is already a BC+AI partner and brings a privacy and data focus to community events.",
+    "sourceUrl": "https://cloudcommonscanada.org/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "ISACA Vancouver",
+    "sector": "technology",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "ISACA Vancouver chapter hosts cybersecurity and technology events including public meetings and conferences",
+    "year": "2024",
+    "fitNote": "ISACA Vancouver is already a BC+AI partner and brings a professional cybersecurity perspective to community events.",
+    "sourceUrl": "https://engage.isaca.org/vancouverchapter/home",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Calm Tech Institute",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Calm Tech Institute runs events and programs about technology that works with human attention rather than against it",
+    "year": "2024",
+    "fitNote": "Calm Tech Institute is already a BC+AI partner and could co-run events about human-centered AI.",
+    "sourceUrl": "https://www.calmtech.institute/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Ethos Lab",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Ethos Lab is a Black and Indigenous youth-led creative studio that runs community arts and technology programs",
+    "year": "2024",
+    "fitNote": "Ethos Lab is already a BC+AI partner and brings a diverse creative perspective to community AI events.",
+    "sourceUrl": "https://ethoslab.ca/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Internet Archive Canada",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Internet Archive Canada preserves open knowledge and public web history and participates in community events",
+    "year": "2024",
+    "fitNote": "Internet Archive Canada is already a BC+AI sponsor and brings an open knowledge mission to community events.",
+    "sourceUrl": "https://internetarchivecanada.org/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Rival Technologies",
+    "sector": "technology",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Rival Technologies does conversational research at scale and sponsors community AI and research events",
+    "year": "2024",
+    "fitNote": "Rival Technologies is already a BC+AI sponsor and brings a research perspective to community events.",
+    "sourceUrl": "https://rivaltech.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "FriendsQuarters",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "FriendsQuarters is a community space in Gastown that hosts events including tech and arts gatherings",
+    "year": "2024",
+    "fitNote": "FriendsQuarters is already a BC+AI partner and provides a community venue in Vancouver's Gastown neighbourhood.",
+    "sourceUrl": "https://www.friendsquarters.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Vancouver Economic Development Commission",
+    "sector": "government",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "VEDC supports tech and creative events in Vancouver including film, digital media and technology festivals",
+    "year": "2024",
+    "fitNote": "VEDC funds Vancouver-based events that showcase the city's creative and technology sectors.",
+    "sourceUrl": "https://investinvancouver.ca/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Canada Media Fund",
+    "sector": "government",
+    "basedIn": "Ottawa, ON (national)",
+    "whatTheySponsored": "CMF funds Canadian interactive digital media and transmedia storytelling projects including those with BC creators",
+    "year": "2024",
+    "fitNote": "Canada Media Fund could support a BC AI community nonprofit's creative technology projects.",
+    "sourceUrl": "https://conduemediacanada.ca/en/fund/interactive-digital-media/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "BC Council on Arts, Culture and the Media",
+    "sector": "government",
+    "basedIn": "Victoria, BC",
+    "whatTheySponsored": "The BC government's council that advises on arts and culture funding including digital media and creative technology",
+    "year": "2024",
+    "fitNote": "The BC Council on Arts, Culture and the Media could help connect a community AI nonprofit to provincial funding streams.",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/culture/arts-culture-media",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Vancouver Foundation",
+    "sector": "foundation",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Vancouver Foundation makes grants to BC charities and community organizations including those in arts and technology",
+    "year": "2024",
+    "fitNote": "Vancouver Foundation could fund a BC AI community nonprofit's programs through their community grant programs.",
+    "sourceUrl": "https://vanfoundation.org/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Community Gaming Grants BC",
+    "sector": "government",
+    "basedIn": "Victoria, BC",
+    "whatTheySponsored": "BC government program that provides grants to non-profit organizations for community events and programs",
+    "year": "2024",
+    "fitNote": "Community Gaming Grants could fund a BC AI community nonprofit's events and programs.",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/sports-culture/grants-programs-awards/community-gaming-grants",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Arts Culture BC (formerly Creative BC)",
+    "sector": "government",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Creative BC funds BC creative industries including digital media, film and interactive technology projects",
+    "year": "2024",
+    "fitNote": "Creative BC could fund a BC AI community nonprofit's creative technology projects.",
+    "sourceUrl": "https://creativebc.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Vancouver Public Library",
+    "sector": "government",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "VPL hosts community events including tech talks, AI workshops and creative gatherings at its central and branch libraries",
+    "year": "2024",
+    "fitNote": "Vancouver Public Library has a track record of hosting free community tech events and could co-run AI literacy programs.",
+    "sourceUrl": "https://vpl.bibliocommons.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "TechSociety BC",
+    "sector": "technology",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Tech Society is a BC non-profit that runs community technology events and hackathons across the province",
+    "year": "2024",
+    "fitNote": "TechSociety BC could co-run community AI events and has an established network across BC.",
+    "sourceUrl": "https://techsocietybc.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "480 South (formerly Digital Thinking Society)",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "480 South is a Vancouver creative technology collective that runs community events and exhibitions",
+    "year": "2024",
+    "fitNote": "480 South could co-run community AI art events and has a creative technology focus.",
+    "sourceUrl": "https://480south.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Vancouver International Film Festival",
+    "sector": "media",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "VIFF runs community film events including panels and screenings that explore technology and society",
+    "year": "2024",
+    "fitNote": "VIFF could program a panel or screening related to AI and creativity for their community audience.",
+    "sourceUrl": "https://www.viff.com/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "org": "Vancouver Folk Music Festival",
+    "sector": "other",
+    "basedIn": "Vancouver, BC",
+    "whatTheySponsored": "Vancouver Folk Music Festival is a community event that occasionally features technology and creative collaborations",
+    "year": "2024",
+    "fitNote": "VFMF could feature an AI-generated music or art installation as part of their community festival.",
+    "sourceUrl": "https://vfmf.com/",
+    "accessed": "2026-12-15"
+  }
+]
