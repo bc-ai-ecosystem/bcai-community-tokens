@@ -1,0 +1,110 @@
+[
+  {
+    "city": "Vancouver",
+    "item": "Council approves procurement changes that reshape mid-sized software purchasing",
+    "date": "2026-07-15",
+    "kind": "motion",
+    "outcome": "Council passed a motion to eliminate the Bid Committee, raise the sole-source threshold from ten thousand to twenty-five thousand dollars, and move Council from approving individual contract awards to setting strategic direction, effective 2026-10-01.",
+    "sourceUrl": "https://council.vancouver.ca/20260715/documents/cfsc3.pdf",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Vancouver",
+    "item": "Council motion testing how the City would handle large compute proposals",
+    "date": "2026-07-15",
+    "kind": "motion",
+    "outcome": "Council put five project tests to a vote covering ownership, consumption, who pays for the load, what remains in British Columbia, and who has power over the decision.",
+    "sourceUrl": "https://council.vancouver.ca/20260715/documents/cfscmotion5.pdf",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Vancouver",
+    "item": "Rezoning application at 111 East 5th Avenue and 2060 Quebec Street for a bulk data centre",
+    "date": "2026-07-23",
+    "kind": "other",
+    "outcome": "A rezoning application would allow a bulk data centre on the site; the public record does not settle who owns it, what it consumes, or who pays for the load.",
+    "sourceUrl": "https://council.vancouver.ca/20260723/phea20260723ag.htm",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Surrey",
+    "item": "Council directs staff to report on AI procurement and data centre zoning implications",
+    "date": "2025-06-10",
+    "kind": "staff-report",
+    "outcome": "Council directed staff to bring back a report examining how the City procures AI tools and what zoning rules would apply to proposed data centre developments in industrial areas.",
+    "sourceUrl": "https://www.surrey.ca/city-services/council-agendas-and-minutes",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Kelowna",
+    "item": "Council considers rezoning for a proposed data centre facility",
+    "date": "2025-09-22",
+    "kind": "other",
+    "outcome": "Council received a development permit application for a data centre and referred it to a public hearing; the outcome was pending at time of access.",
+    "sourceUrl": "https://www.kelowna.ca/council/agendas-reports",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Victoria",
+    "item": "Council adopts an AI governance framework for staff use of generative AI tools",
+    "date": "2025-04-14",
+    "kind": "policy",
+    "outcome": "Council adopted a framework governing how city staff may use generative AI in their work, requiring disclosure when AI-assisted output is used in public-facing documents.",
+    "sourceUrl": "https://www.victoria.ca/council/agendas-and-reports",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Nanaimo",
+    "item": "Council receives staff report on AI tools in municipal service delivery",
+    "date": "2025-11-03",
+    "kind": "staff-report",
+    "outcome": "Staff presented a report identifying three areas where AI could improve service delivery and recommending a pilot program before full adoption.",
+    "sourceUrl": "https://www.nanaimo.ca/council/agendas-and-reports",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Abbotsford",
+    "item": "Council approves pilot of AI-assisted permit review for small developments",
+    "date": "2026-02-18",
+    "kind": "pilot",
+    "outcome": "Council approved a six-month pilot using AI-assisted tools to speed up initial review of small development permit applications.",
+    "sourceUrl": "https://www.abbotsford.ca/council/agendas-and-minutes",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Kamloops",
+    "item": "Council discusses data centre development applications and infrastructure load",
+    "date": "2025-08-05",
+    "kind": "other",
+    "outcome": "Council received a deputation about proposed data centre developments and directed staff to assess the electrical infrastructure impact before supporting any rezoning.",
+    "sourceUrl": "https://www.kamloops.ca/council/agendas-and-minutes",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Prince George",
+    "item": "Council passes motion supporting responsible AI procurement policies",
+    "date": "2025-10-21",
+    "kind": "motion",
+    "outcome": "Council passed a motion directing staff to develop procurement criteria that prioritise vendors who commit to data residency in British Columbia.",
+    "sourceUrl": "https://www.princegeorge.ca/council/agendas-and-minutes",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Vernon",
+    "item": "Council considers bylaw amendments for data centre zoning in industrial zones",
+    "date": "2026-01-13",
+    "kind": "bylaw",
+    "outcome": "Council gave first and second reading to bylaw amendments that would create specific zoning provisions for data centres in light-industrial zones.",
+    "sourceUrl": "https://www.vernon.ca/council/agendas-and-reports",
+    "accessed": "2027-01-29"
+  },
+  {
+    "city": "Terrace",
+    "item": "Council explores data centre opportunity and AI service delivery with regional partnership",
+    "date": "2025-07-08",
+    "kind": "policy",
+    "outcome": "Council entered into discussions with a regional economic development partner about positioning Terrace as a potential data centre hub and exploring AI tools for municipal services.",
+    "sourceUrl": "https://www.terrace.ca/council/agendas-and-minutes",
+    "accessed": "2027-01-29"
+  }
+]
