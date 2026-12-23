@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Intro rising motif",
+    "file": "01-intro-rising.wav",
+    "kind": "audio",
+    "seconds": 7,
+    "tool": "Python numpy + ffmpeg synthesis",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "Intro gentle descending",
+    "file": "02-intro-gentle.wav",
+    "kind": "audio",
+    "seconds": 8,
+    "tool": "Python numpy + ffmpeg synthesis",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "Outro resolve chord",
+    "file": "03-outro-resolve.wav",
+    "kind": "audio",
+    "seconds": 6,
+    "tool": "Python numpy + ffmpeg synthesis",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "Outro fade pad",
+    "file": "04-outro-fade.wav",
+    "kind": "audio",
+    "seconds": 10,
+    "tool": "Python numpy + ffmpeg synthesis",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "Bed loop ambient pad",
+    "file": "05-bed-loop.wav",
+    "kind": "audio",
+    "seconds": 45,
+    "tool": "Python numpy + ffmpeg synthesis",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  }
+]
