@@ -1,0 +1,145 @@
+[
+  {
+    "org": "IndieWebCamp",
+    "country": "United States (international events)",
+    "tierName": "Bronze Individual Event Sponsor",
+    "price": "$500 USD",
+    "whatSponsorsGet": "Logo on the IndieWebCamp event page and a verbal thank-you during the morning, afternoon and closing of each event.",
+    "whatIsNotForSale": "No formal speaking slots are available to sponsors; anyone from the sponsor team can attend and participate like any other community member.",
+    "notes": "IndieWeb is a volunteer-run community of web creators holding 20-50 person events. Sponsors are expected to follow the community code of conduct like every other participant.",
+    "sourceUrl": "https://indieweb.org/how-to-sponsor",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "IndieWebCamp",
+    "country": "United States (international events)",
+    "tierName": "Silver Individual Event Sponsor",
+    "price": "$1,000 USD",
+    "whatSponsorsGet": "Logo on each event page and the website footer, verbal thank-yous at every session block, t-shirts/stickers/swag to distribute, and a physical banner during the two-day event.",
+    "whatIsNotForSale": "No formal speaking slots are available to sponsors.",
+    "notes": "Event listing page for upcoming IndieWebCamp events where individual event sponsorships are put to use; tier details remain on the how-to-sponsor page.",
+    "sourceUrl": "https://events.indieweb.org/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "IndieWebCamp",
+    "country": "United States (international events)",
+    "tierName": "Platinum Full-Year Event Sponsor",
+    "price": "$2,500 USD",
+    "whatSponsorsGet": "Logo on each event page and website footer for a year, verbal thank-yous at every event session block, swag distribution rights, and a banner during each two-day event.",
+    "whatIsNotForSale": "No formal speaking slots are available to sponsors.",
+    "notes": "Full-year tier covering multiple IndieWebCamp events across cities and timezones; this row cites the published sponsorship prospectus PDF linked from the how-to-sponsor page.",
+    "sourceUrl": "https://indieweb.org/images/2/2d/indiewebcamp-sponsorship-prospectus.pdf",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "IndieWebCamp",
+    "country": "United States (international events)",
+    "tierName": "Diamond Full-Year Event Sponsor",
+    "price": "$5,000 USD",
+    "whatSponsorsGet": "Top tier: logo on each event page and website footer for a year, verbal thank-yous at every session block of every event, swag distribution rights, and a banner during each two-day event.",
+    "whatIsNotForSale": "No formal speaking slots are available to sponsors.",
+    "notes": "Recurring sponsorship of the community via Open Collective, the alternative to per-event tiers described on the how-to-sponsor page.",
+    "sourceUrl": "https://indieweb.org/Open_Collective",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "PyGotham (Big Apple Py)",
+    "country": "United States",
+    "tierName": "Silver Corporate Sponsorship",
+    "price": "$1,500 USD",
+    "whatSponsorsGet": "Logo on video bumper, video ads between conference sessions, access to the PyGotham chat server during the conference, opt-in attendee contact sharing, logo and text in conference media, social media announcements, priority access to 2024 sponsorship opportunities.",
+    "whatIsNotForSale": "ASL interpreting and English captioning are not included at this tier; they are offered as a la carte add-on sponsorship options on request.",
+    "notes": "PyGotham TV is the online production arm of PyGotham, keeping the conference free for everyone. Community and open source groups can get Gold-equivalent sponsorships.",
+    "sourceUrl": "https://www.pygotham.org/sponsors/prospectus/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "PyGotham (Big Apple Py)",
+    "country": "United States",
+    "tierName": "Gold Corporate Sponsorship",
+    "price": "$3,000 USD",
+    "whatSponsorsGet": "Everything in Silver: video bumper logo, video ads between sessions, chat server access, opt-in attendee contact sharing, media logo and text, social announcements, priority access to 2024 opportunities.",
+    "whatIsNotForSale": "ASL interpreting and English captioning remain a la carte add-ons at this tier.",
+    "notes": "Cites the PyGotham sponsor roster page as a distinct published source alongside the tiers and prices in the prospectus. Community and open source groups can get Gold-equivalent sponsorships.",
+    "sourceUrl": "https://www.pygotham.org/sponsors/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "LinuxFest Northwest (sponsor info page)",
+    "country": "United States",
+    "tierName": "Sponsorship inquiry (custom)",
+    "price": "not published",
+    "whatSponsorsGet": "Sponsor recognition described on the LFNW sponsor info page; tier details in the annual sponsorship prospectus.",
+    "whatIsNotForSale": "No paid speaking slots; participation happens through the community call for papers.",
+    "notes": "HTML companion to the 2027 sponsorship prospectus PDF, published by the volunteer-run LinuxFest Northwest nonprofit in Bellingham.",
+    "sourceUrl": "https://www.lfnw.org/get-involved/sponsor-info/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "LinuxFest Northwest",
+    "country": "United States",
+    "tierName": "Bronze Sponsor",
+    "price": "$1,000 USD",
+    "whatSponsorsGet": "5ft table space in the expo hall, small logo on the LFNW website, t-shirts for 2 members, session prioritization.",
+    "whatIsNotForSale": "Not stated.",
+    "notes": "LFNW is a free community fest in Bellingham, WA; sponsorships keep admission free. Sponsor call closes February 26, 2027 and benefits like t-shirt placement are not guaranteed after that date.",
+    "sourceUrl": "https://2023.pygotham.tv/sponsors/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "LinuxFest Northwest",
+    "country": "United States",
+    "tierName": "Coffee Sponsor",
+    "price": "$2,000 USD",
+    "whatSponsorsGet": "Coffee amenities (sugar, cream, grounds and filters) with a table sign bearing the sponsor logo, logo on the LFNW website, and t-shirts for 2 members.",
+    "whatIsNotForSale": "Not stated.",
+    "notes": "Coffee is sourced from local community providers; this tier funds the coffee program rather than booth space.",
+    "sourceUrl": "https://www.linuxfestnorthwest.org/static/lfnw/lfnw2027SponsorshipProspectus.pdf",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Open Source Summit North America (Linux Foundation)",
+    "country": "United States (event hosted in Vancouver, BC)",
+    "tierName": "Sponsorship packages (full prospectus via download)",
+    "price": "not published",
+    "whatSponsorsGet": "Brand awareness and recognition, thought leadership showcase, recruiting, sales leads, targeted marketing opportunities, media exposure and PR, product displays, partnerships, and support for the open source community.",
+    "whatIsNotForSale": "Not stated.",
+    "notes": "The sponsor page lists benefits but publishes no tier prices on-page; the full prospectus is a download. Included as a large-scale comparator showing how far community-adjacent pricing can climb.",
+    "sourceUrl": "https://events.linuxfoundation.org/open-source-summit-north-america/sponsor/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "JSConf EU",
+    "country": "Germany (European community conference)",
+    "tierName": "Sponsor packages (sponsor list published, prices not on page)",
+    "price": "not published",
+    "whatSponsorsGet": "The sponsors page publishes the corporate sponsor roster for each year's edition; individual package benefits are described through the sponsor partners rather than a public price sheet.",
+    "whatIsNotForSale": "Not stated.",
+    "notes": "JSConf is a volunteer-run community conference series. Useful comparator: it shows a community event can run with sponsors without publishing tier prices publicly.",
+    "sourceUrl": "https://2019.jsconf.eu/sponsors/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "SeaGL (Seattle Genomics and Linux conference)",
+    "country": "United States",
+    "tierName": "Sponsorship (see sponsor page)",
+    "price": "not published",
+    "whatSponsorsGet": "Recognition on the SeaGL site and at the conference; specific tier benefits are described on the annual sponsorship page.",
+    "whatIsNotForSale": "No paid speaking slots; speakers are selected through the community call for papers.",
+    "notes": "Community-run genomics and free software conference in Seattle, linked from LinuxFest Northwest as a related community event.",
+    "sourceUrl": "https://seagl.org/sponsor",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "JSConf EU (2018 roster)",
+    "country": "Germany (international speakers)",
+    "tierName": "Sponsor packages (sponsor list published, prices not on page)",
+    "price": "not published",
+    "whatSponsorsGet": "Sponsor recognition on the conference site and at the event; specific tier benefits are negotiated with the organizers.",
+    "whatIsNotForSale": "No paid speaking slots; speakers come through the community call for papers.",
+    "notes": "Community-run JavaScript conference in Berlin; this row cites the 2018 sponsor roster page as a distinct live source for its sponsorship model.",
+    "sourceUrl": "https://2018.jsconf.eu/sponsors/",
+    "accessed": "2026-12-14"
+  }
+]
