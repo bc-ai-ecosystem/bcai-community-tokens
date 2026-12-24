@@ -1,0 +1,102 @@
+[
+  {
+    "consultation": "Bill S-209, An Act to restrict young persons' online access to pornographic material: call for briefs",
+    "body": "House of Commons Standing Committee on Human Resources, Skills and Social Development and the Status of Persons with Disabilities (HUMA)",
+    "jurisdiction": "federal",
+    "closes": "2027-01-08",
+    "howToRespond": "Use the \"Submit a brief\" button on the study page before 11:59 p.m. EST on Friday, January 8, 2027.",
+    "whyItMatters": "The bill leans on online age verification or age estimation, so adults in BC could be asked to prove or have a system estimate their age. BC parents, youth, privacy advocates and companies that build age-check tools would all be affected.",
+    "sourceUrl": "https://www.ourcommons.ca/committees/en/HUMA/StudyActivity?studyActivityId=13666586",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Bill C-34, Safe Social Media Act (Digital Safety Act): call for briefs",
+    "body": "House of Commons Standing Committee on Canadian Heritage (CHPC)",
+    "jurisdiction": "federal",
+    "closes": "2027-01-11",
+    "howToRespond": "Use the \"Submit a brief\" button on the study page or email CHPC@parl.gc.ca by 11:59 p.m. ET on Monday, January 11, 2027. The limit is 2,000 words, and briefs are published online.",
+    "whyItMatters": "The bill sets safety duties for social media services and for AI chatbot services, and it defines synthetic content such as deepfakes. It touches BC families and young people who use these services, and BC companies that run a chatbot or platform the rules could cover.",
+    "sourceUrl": "https://www.ourcommons.ca/committees/en/CHPC/StudyActivity?studyActivityId=13668976",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Call for evidence: evaluation of the Digital Services Act",
+    "body": "European Commission",
+    "jurisdiction": "international",
+    "closes": "2027-01-22",
+    "howToRespond": "Follow \"Contribute to the consultation\" on the page to the Have Your Say portal, then register or log in to post feedback by midnight Brussels time on January 22, 2027. Feedback is published, and the portal already shows a response from a company outside the EU.",
+    "whyItMatters": "The Act applies to online services offered to people in the EU, so a BC platform, marketplace or app with EU users can fall under it. BC researchers and online safety groups can also comment on how it has worked while Canada studies its own online safety bill.",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "AI Chatbots: Closing gaps and updating the Online Safety Act's Illegal Content Duties",
+    "body": "UK Department for Digital, Culture, Media and Sport",
+    "jurisdiction": "international",
+    "closes": "2027-01-26",
+    "howToRespond": "Use the \"Respond online\" link on the page by 11:59 p.m. UK time on January 26, 2027. The page says it is open to any individual or organisation, and the form has an option for organisations that provide services outside the UK.",
+    "whyItMatters": "BC companies that offer an AI chatbot to people in the UK could be affected by the proposed duties. BC people following chatbot safety can also compare it with Canada's Bill C-34, which proposes duties for chatbot services here.",
+    "sourceUrl": "https://www.gov.uk/government/consultations/ai-chatbots-closing-gaps-and-updating-the-online-safety-acts-illegal-content-duties",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Proposed National Instrument 26-101 Information Technology System Integrity, with Phase 2 questions on AI",
+    "body": "BC Securities Commission, with the Canadian Securities Administrators",
+    "jurisdiction": "provincial",
+    "closes": "2027-01-29",
+    "howToRespond": "Open the notice from the BCSC page and use the comment link under \"How to Provide Comments\" by January 29, 2027. Annex A holds the Phase 2 questions, including Question 12 on AI oversight, and comments are published.",
+    "whyItMatters": "The notice asks whether exchanges, clearing agencies and similar market bodies should meet minimum standards for AI oversight, transparency and reporting. It touches BC investors who rely on those systems and BC firms that sell AI or other technology to them.",
+    "sourceUrl": "https://www.bcsc.bc.ca/securities-law/law-and-policy/requests-for-comment",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Draft Super Intelligence Risk Management Framework 2.0 (update to the AI Risk Management Framework)",
+    "body": "US National Institute of Standards and Technology (NIST)",
+    "jurisdiction": "international",
+    "closes": "2027-02-08",
+    "howToRespond": "Email SIframework@nist.gov by February 8, 2027 with the subject line \"Public Comment on SI RMF 2.0 IPD\". The call sets no residency limit, and all comments are made public.",
+    "whyItMatters": "This is a free, voluntary guide to managing AI risk, and any BC company, public body or non-profit that uses version 1.0 would move to this text. BC teams that build or buy AI can say now whether the draft works for smaller organizations.",
+    "sourceUrl": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Draft NIST IR 8605 and IR 8605A: Control Overlays for Securing SI (AI) Systems",
+    "body": "US National Institute of Standards and Technology (NIST)",
+    "jurisdiction": "international",
+    "closes": "2027-02-12",
+    "howToRespond": "Download the comment template from the publication page and email it to the address listed there by February 12, 2027. The call sets no residency limit.",
+    "whyItMatters": "The drafts list security and privacy controls for AI systems, starting with predictive AI. They touch BC security staff, auditors and AI vendors who follow NIST controls or sell to customers that do.",
+    "sourceUrl": "https://csrc.nist.gov/pubs/ir/8605/ipd",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Bill C-43, budget implementation bill, including the Digital Transformation Canada Act (Part 3, Division 37): call for briefs",
+    "body": "House of Commons Standing Committee on Finance (FINA)",
+    "jurisdiction": "federal",
+    "closes": "open-ended",
+    "howToRespond": "Use the \"Submit a brief\" button on the study page. The page gives no closing date, so send it early and check with the committee clerk.",
+    "whyItMatters": "Division 37 creates a federal department for government digital and IT services and sets rules for sharing personal information, including Social Insurance Numbers, with bodies such as provincial and municipal governments. It touches anyone in BC who uses federal services online and BC firms that sell technology to Ottawa.",
+    "sourceUrl": "https://www.ourcommons.ca/committees/en/FINA/StudyActivity?studyActivityId=13770589",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Bill S-5, Connected Care for Canadians Act: call for briefs",
+    "body": "House of Commons Standing Committee on Health (HESA)",
+    "jurisdiction": "federal",
+    "closes": "open-ended",
+    "howToRespond": "Use the \"Submit a brief\" button on the study page or email HESA@parl.gc.ca. The limit is 2,000 words, and the page gives no closing date.",
+    "whyItMatters": "The bill would require health software to share records securely between systems and would ban vendors from blocking data, in provinces named by a federal order. It touches BC patients and clinics that move records between systems, and BC health technology companies.",
+    "sourceUrl": "https://www.ourcommons.ca/committees/en/HESA/StudyActivity?studyActivityId=13775662",
+    "accessed": "2026-12-24"
+  },
+  {
+    "consultation": "Study: Risks and Threats to Canadian Science and Research",
+    "body": "House of Commons Standing Committee on Science and Research (SRSR)",
+    "jurisdiction": "federal",
+    "closes": "open-ended",
+    "howToRespond": "Use the \"Submit a brief\" button on the study page. The page gives no closing date and the last listed meeting was December 1, 2026, so send it early and check with the committee clerk.",
+    "whyItMatters": "The study covers cyber threats, unauthorized access and theft of sensitive research data at federal labs and post-secondary institutions. It touches researchers, students and data staff at BC universities and colleges, including those working on AI.",
+    "sourceUrl": "https://www.ourcommons.ca/committees/en/SRSR/StudyActivity?studyActivityId=13631120",
+    "accessed": "2026-12-24"
+  }
+]
