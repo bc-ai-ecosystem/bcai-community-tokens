@@ -1531,6 +1531,50 @@
       ]
     },
     {
+      "id": "ART-08",
+      "title": "Show six things a neighbourhood could do with public compute",
+      "tier": "standard",
+      "family": "creative",
+      "priority": 1,
+      "owner": "KK",
+      "eval": "media",
+      "tools": [
+        "image",
+        "design"
+      ],
+      "media": {
+        "minItems": 6,
+        "kinds": [
+          "image"
+        ],
+        "sizes": [
+          "1200x1200"
+        ],
+        "keyField": "use",
+        "keys": [
+          "radio",
+          "captions",
+          "game",
+          "salmon",
+          "comparison",
+          "accessibility"
+        ],
+        "coverAll": true
+      },
+      "why": "What would you do with an hour on a shared computer and someone there to help? The [BC Public Compute Project](https://bc-ai.ca/public-compute) needs examples for a public discussion. Show what a person could take home from that hour.",
+      "done": [
+        "Six original, text-free square illustrations in submissions/ART-08/ with media.json, alt text, tool and credit for each.",
+        "Use the following use values once each. radio finds a moment on a community radio tape. captions makes a public talk readable. game renders a neighbourhood for a game prototype. salmon counts fish in public footage. comparison checks two model answers side by side. accessibility tests an image description with a screen reader.",
+        "Give each illustration one short companion caption that names the result and what a person still needs to check. Keep the six scenes easy to tell apart at phone size.",
+        "Use a common palette and a local detail from British Columbia. Mark the set as proposed examples in notes.md. Include a source for the project framing and run npm run eval -- ART-08."
+      ],
+      "notOk": [
+        "A claim that the City has opened, approved or funded a computing centre. These are ideas for discussion.",
+        "Private recordings, personal details, logos, embedded captions or legible documents in the artwork.",
+        "AI-generated or AI-redrawn faces of real people, cloned voices or unlicensed material."
+      ]
+    },
+    {
       "id": "GRO-01",
       "title": "Pitch five membership drive ideas BC + AI could run in 2027",
       "tier": "standard",
