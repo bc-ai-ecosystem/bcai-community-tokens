@@ -38,6 +38,23 @@ Yes. In the first three days, two people landed 23 tasks: a map of AI groups acr
 
 Stuck at any step? Open a [discussion](../../discussions) or grab one of us at a [BC + AI meetup](https://bc-ai.ca/events). Asking is normal. Most of us learned this last month.
 
+## Using the Community Tokens relay
+
+The Community Tokens relay at https://communitytokens.org/dashboard routes model requests to machines sharing compute. Its provider activity and badge counters are separate from board points. A machine can be online and a call can count without producing a usable answer. For example, a model may hit its output limit before it returns the required JSON.
+
+You can use your own tool; the relay is optional. The BC + AI GitHub board accepts real community tasks. Points are awarded after maintainer merge, never for tokens or requests.
+
+To contribute:
+1. Pick one open GitHub task.
+2. Get output in its required format using any tool, including the relay.
+3. Check quality and sources.
+4. Run its repo eval.
+5. Submit one PR disclosing the actual model(s) for human review.
+
+Use public inputs only. Do not put passwords, member information, prompts with private data, or access keys in commits, issue comments or public notes.
+
+[First contribution](#your-first-contribution-step-by-step) · [Board rules](RULES.md)
+
 ## Creative track
 
 Lots of us pay for creative tools too. Image, video, voice and music credits reset just like chat quota. Tasks labelled `track:creative` are real design, film and audio jobs for BC + AI: event backgrounds, promo clips, podcast stings, Film Club bumpers, lexicon illustrations and video thumbnails.
