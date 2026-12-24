@@ -1,0 +1,146 @@
+[
+  {
+    "city": "Regional District of Bulkley-Nechako",
+    "item": "AI Governance Policy",
+    "date": "2025-09-18",
+    "kind": "policy",
+    "outcome": "The Board approved an AI Governance Policy (resolution 2025-BM-132, carried unanimously), which gives the regional district its own rules for using AI.",
+    "sourceUrl": "https://www.rdbn.bc.ca/application/files/5117/6116/6411/Board_Meeting_September_18_2025SOnilPww_Final.pdf",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Mackenzie",
+    "item": "Resolution on property tax class for AI compute and data centres",
+    "date": "2026-01-12",
+    "kind": "motion",
+    "outcome": "Council told staff to send a resolution to the North Central Local Government Association asking the Province and BC Assessment to tax AI compute centres, data centres and crypto mines as Class 5 Light Industry; this is a request to the Province and does not change any local tax rate.",
+    "sourceUrl": "https://districtofmackenzie.ca/wp-content/uploads/2026/01/Council-Highlights-January-12-2026.pdf",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Regional District of Okanagan-Similkameen",
+    "item": "Artificial Intelligence (AI) Usage Policy",
+    "date": "2026-01-22",
+    "kind": "policy",
+    "outcome": "The Board adopted a policy (Board Resolution B28/26) that makes Microsoft Copilot the only generative AI tool staff, elected officials and contractors may use, and requires training before they use it.",
+    "sourceUrl": "https://www.rdos.bc.ca/media/file/ai-policy",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Williams Lake",
+    "item": "Artificial Intelligence Policy for City operations",
+    "date": "2026-01-27",
+    "kind": "policy",
+    "outcome": "Council adopted a policy to guide how the City uses AI in its operations, and added a direction that it be reviewed or updated within one year.",
+    "sourceUrl": "https://www.williamslake.ca/m/newsflash/home/detail/936",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Mackenzie",
+    "item": "AI data centre water use information",
+    "date": "2026-03-23",
+    "kind": "motion",
+    "outcome": "Council directed staff to ask a Regional District of Kootenay Boundary director how other communities manage data centres without a dedicated water policy or bylaw; this is research only and sets no local rule.",
+    "sourceUrl": "https://districtofmackenzie.ca/wp-content/uploads/2026/03/Council-Highlights-March-23-2026.pdf",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Kamloops",
+    "item": "Draft AI data centre policy",
+    "date": "2026-05-26",
+    "kind": "motion",
+    "outcome": "Council directed staff to draft an AI data centre policy covering use, regulation, taxation, community benefit and partnerships, and to bring it to Committee of the Whole; no policy was adopted at this meeting.",
+    "sourceUrl": "https://www.kamloops.ca/city-hall/city-council/council-highlights/regular-council-meeting-may-26-2026",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Kamloops",
+    "item": "Request for a national data centre policy framework",
+    "date": "2026-06-09",
+    "kind": "motion",
+    "outcome": "Council resolved to ask the Federation of Canadian Municipalities to press the federal government for a coordinated data centre policy framework and to consult municipalities on AI infrastructure; it does not change City rules.",
+    "sourceUrl": "https://www.kamloops.ca/city-hall/city-council/council-highlights/regular-council-meeting-june-9-2026",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Warfield",
+    "item": "Responsible Use of Artificial Intelligence policy (GOV-2026-07)",
+    "date": "2026-07-13",
+    "kind": "policy",
+    "outcome": "Council approved a policy that lets Village employees use approved AI tools for low-risk office work, and bars them from putting personal or confidential information into public AI tools or letting AI make final decisions on matters such as permits, taxation and land use.",
+    "sourceUrl": "https://warfield.ca/wp-content/uploads/GEN-2026-07-Responsible-Use-of-AI.pdf",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Nanaimo",
+    "item": "Information required with data centre rezoning applications",
+    "date": "2026-07-20",
+    "kind": "motion",
+    "outcome": "Council directed staff to prepare an Official Community Plan amendment bylaw that would make future data centre rezoning applications include details on water use, energy use and conservation plans; the bylaw still has to come back to Council.",
+    "sourceUrl": "https://www.nanaimo.ca/your-government/city-council/council-meetings/summaries/lists/summaries/july-20--2026-regular-council-summary",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Vancouver",
+    "item": "Rezoning for bulk data storage at 111 East 5th Avenue and 2060 Quebec Street",
+    "date": "2026-07-21",
+    "kind": "motion",
+    "outcome": "Council directed staff to do more public consultation on the proposed data centre, so the rezoning came off the July 23 public hearing agenda; it is neither approved nor refused.",
+    "sourceUrl": "https://www.shapeyourcity.ca/111-e-5",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Prince George",
+    "item": "Regulation of data centres",
+    "date": "2026-08-31",
+    "kind": "motion",
+    "outcome": "Council unanimously directed staff to prepare an overview of regulatory tools and policy models for future data centres, amended to include options for public engagement; it does not yet change any rule.",
+    "sourceUrl": "https://www.princegeorge.ca/media/5886",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "North Cowichan",
+    "item": "Zoning amendment to define and prohibit data centres",
+    "date": "2026-09-02",
+    "kind": "motion",
+    "outcome": "Council asked for a zoning bylaw amendment that would define data centres and prohibit them as a land use throughout the municipality; the ban does not take effect unless a later bylaw is adopted.",
+    "sourceUrl": "https://www.northcowichan.ca/news/council-matters-september-2-2026",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Capital Regional District",
+    "item": "Staff report on AI data centres",
+    "date": "2026-09-09",
+    "kind": "motion",
+    "outcome": "The Board carried a motion for staff to report back on the environmental, utility and land use impacts of AI data centres in the region and on options for regulating them; it asks for a report and sets no rule.",
+    "sourceUrl": "https://www.crd.ca/media/file/2026-09-09minutesrb",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Campbell River",
+    "item": "Impact and accountability requirements for data centres",
+    "date": "2026-09-24",
+    "kind": "motion",
+    "outcome": "Council directed staff to explore requiring independent impact assessments, public reporting and community benefits for future data centre proposals; data centres stayed a permitted use at the former mill site.",
+    "sourceUrl": "https://www.campbellriver.ca/government/news/2026-09-25-council-meeting-highlights-september-24-2026",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Vancouver",
+    "item": "Addressing the Risks of Digital Infrastructure (Motion 10)",
+    "date": "2026-11-18",
+    "kind": "motion",
+    "outcome": "Passed unanimously. Staff must report back on impact assessments, noise rules, a business licence and public benefits for data centres, and on a separate land use definition for AI data centres. No rule changed on that date.",
+    "sourceUrl": "https://web.archive.org/web/20261211115031/https://council.vancouver.ca/20261118/documents/cfsc20261118min.pdf#page=19",
+    "accessed": "2026-12-24"
+  },
+  {
+    "city": "Campbell River",
+    "item": "Official Community Plan and zoning amendments for AI data centres",
+    "date": "2026-11-26",
+    "kind": "motion",
+    "outcome": "Council directed staff to prepare bylaw amendments that would remove AI data centres as a permitted use, so any future proposal would need a site-specific rezoning approved by Council; the amendments were not yet adopted.",
+    "sourceUrl": "https://www.campbellriver.ca/government/news/2026-11-27-council-meeting-highlights-november-26-2026",
+    "accessed": "2026-12-24"
+  }
+]
