@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Bell AI Fabric Kamloops (Mission Flats)",
+    "operator": "Bell Canada",
+    "city": "Kamloops",
+    "status": "operating",
+    "powerMW": 7,
+    "whatWeKnow": "Bell lists 7 MW capacity and calls this the first Bell AI Fabric facility to come online. Bell does not say if 7 MW is IT load or total.",
+    "sourceUrl": "https://businessmarkets.bell.ca/economic-impact",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Hillside AI Centre at Thompson Rivers University (Bell AI Fabric)",
+    "operator": "Bell Canada; developer TrueNorth Sustainable Infrastructure",
+    "city": "Kamloops",
+    "status": "under-construction",
+    "powerMW": 26,
+    "whatWeKnow": "The university's community trust says construction has begun at 1452 McGill Road, with completion expected in late 2027. The 26 MW is planned capacity, from Bell's data centre page.",
+    "sourceUrl": "https://inside.tru.ca/2026/04/09/tru-community-trust-advances-data-centre-development/",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://businessmarkets.bell.ca/economic-impact"
+    ]
+  },
+  {
+    "name": "Bell AI Fabric Merritt",
+    "operator": "Bell Canada",
+    "city": "Merritt",
+    "status": "unknown",
+    "powerMW": 6.5,
+    "whatWeKnow": "In March 2026 Bell said the site was expected online in the coming weeks. No later Bell statement found confirms it opened. The 6.5 MW is gross capacity taken by BUZZ HPC. Bell's data centre page lists two phases of 6.5 MW. See notes.md for conflicting reports.",
+    "sourceUrl": "https://explore.business.bell.ca/partners/buzz-hpc-partnership-advances-sovereign-accelerated-gpu-infrastructure-merritt-bc",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://businessmarkets.bell.ca/economic-impact"
+    ]
+  },
+  {
+    "name": "Bell Upper Nicola data centre",
+    "operator": "Bell Canada",
+    "city": "Upper Nicola Band reserve, near Merritt",
+    "status": "proposed",
+    "powerMW": "not published",
+    "whatWeKnow": "Bell says it intends to develop an AI data centre at Upper Nicola, and calls it proposed. Band meeting minutes from 2025 say the size depends on how much power BC Hydro can provide.",
+    "sourceUrl": "https://businessmarkets.bell.ca/upper-Nicola-info",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://uppernicola.com/wp-content/uploads/2025/10/Approved-General-Band-Meeting-Minutes-May-2025.pdf"
+    ]
+  },
+  {
+    "name": "TELUS Kamloops data centre (Kamloops AI Factory)",
+    "operator": "TELUS",
+    "city": "Kamloops",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "An existing data centre that TELUS is expanding into an AI Factory. In May 2026 TELUS said the AI Factory would come online later in 2026. The release gives 85 MW secured for a three-site cluster, not a figure for Kamloops alone.",
+    "sourceUrl": "https://www.telus.com/en/about/news-and-events/media-releases/TELUS-and-Government-of-Canada-advance-work-to-scale-Canadas-sovereign-AI-infrastructure",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "111 East 5th Avenue (M3, now called ALDER)",
+    "operator": "Westbank (developer); operator not named",
+    "city": "Vancouver",
+    "status": "proposed",
+    "powerMW": 26,
+    "whatWeKnow": "Rezoning application to allow bulk data storage in an existing building. The item was pulled from the July 23, 2026 public hearing. A new comment period runs from December 2, 2026 to February 28. The 26 MW is the project size on the developer's page.",
+    "sourceUrl": "https://www.shapeyourcity.ca/111-e-5",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://mainalley.ca/alder"
+    ]
+  },
+  {
+    "name": "150 West Georgia",
+    "operator": "Westbank (developer); operator not named",
+    "city": "Vancouver",
+    "status": "approved",
+    "powerMW": 39,
+    "whatWeKnow": "Council approved bulk data storage as a use here on September 28, 2023. Lender Allied describes a planned 10-storey AI data centre. The 39 MW is power BC Hydro has committed to provide, per Allied, not a built load. In October 2026 Allied said the site is marketed for development and operation by others.",
+    "sourceUrl": "https://alliedreit.com/wp-content/uploads/2026/02/Allied_Q4-2025-PressRelease_February-10-2026-FINAL-Typeset.pdf",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://www.shapeyourcity.ca/150-w-georgia-st",
+      "https://alliedreit.com/wp-content/uploads/2026/10/Allied_Q3QR_October-28-2026_Final.pdf"
+    ]
+  },
+  {
+    "name": "IREN Mackenzie",
+    "operator": "IREN",
+    "city": "Mackenzie",
+    "status": "operating",
+    "powerMW": 80,
+    "whatWeKnow": "IREN lists 80 MW power capacity on an 11-acre site it owns, connected to BC Hydro through its own substation. The figure is site power, not IT load.",
+    "sourceUrl": "https://iren.com/data-centers/mackenzie",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "IREN Prince George",
+    "operator": "IREN",
+    "city": "Prince George",
+    "status": "operating",
+    "powerMW": 50,
+    "whatWeKnow": "IREN lists 50 MW power capacity on a 12-acre site and more than 23,000 GPUs installed or on order. The figure is site power, not IT load.",
+    "sourceUrl": "https://iren.com/data-centers/prince-george",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "IREN Canal Flats",
+    "operator": "IREN",
+    "city": "Canal Flats",
+    "status": "operating",
+    "powerMW": 30,
+    "whatWeKnow": "IREN lists 30 MW power capacity on a 10-acre site, fed by a 30 MW substation it owns. The figure is site power, not IT load.",
+    "sourceUrl": "https://iren.com/data-centers/canal-flats",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "DMG Blockchain Christina Lake",
+    "operator": "DMG Blockchain Solutions",
+    "city": "Christina Lake",
+    "status": "operating",
+    "powerMW": 75,
+    "whatWeKnow": "An existing Bitcoin mining site that DMG plans to convert to AI. The 75 MW is total confirmed power: 15 MW firm and 60 MW non-firm. DMG has a letter of intent for 50 MW of critical IT load and now expects tenant servers in 2027.",
+    "sourceUrl": "https://www.dmgblockchain.com/p/dmg-blockchain-solutions-provides-update-on-its-christina-lake-ai-data-center-conversion",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Skeena Data Centers campus",
+    "operator": "Skeena Data Centers",
+    "city": "Terrace",
+    "status": "proposed",
+    "powerMW": 300,
+    "whatWeKnow": "An early-stage idea for a shared campus of private data centres. The 300 MW is an upper long-term target, not secured power. The company says feasibility work on land, power and water is still under way.",
+    "sourceUrl": "https://skeenadatacenters.com/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "2090 East Wellington Road data centre",
+    "operator": "2779022 Ontario Ltd. (applicant)",
+    "city": "Nanaimo",
+    "status": "approved",
+    "powerMW": "not published",
+    "whatWeKnow": "The City issued a development permit on March 3, 2026 for an 18,000 square metre, two-storey data centre built in phases. The permit expires March 2, 2028.",
+    "sourceUrl": "https://www.nanaimo.ca/whatsbuilding/Folder/DP001376",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://www.nanaimo.ca/whatsbuilding/Files/DP001376/DelegatedApproval_DP1376_2090EastWellingtonRoad_Pkg.pdf"
+    ]
+  },
+  {
+    "name": "Cologix VAN1",
+    "operator": "Cologix",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 0.52,
+    "whatWeKnow": "Colocation space in Harbour Centre at 555 West Hastings Street. Cologix lists 520 kW site capacity and about 5,000 square feet.",
+    "sourceUrl": "https://cologix.com/data-centers/vancouver/van1/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Cologix VAN2",
+    "operator": "Cologix",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 2,
+    "whatWeKnow": "Colocation at 1050 West Pender Street. Cologix lists 2 MW site capacity.",
+    "sourceUrl": "https://cologix.com/data-centers/vancouver/van2/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Cologix VAN3",
+    "operator": "Cologix",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 5,
+    "whatWeKnow": "Colocation at 2828 Natal Street. Cologix lists 5 MW site capacity and 42,000 square feet.",
+    "sourceUrl": "https://cologix.com/data-centers/vancouver/van3/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Cologix VAN4",
+    "operator": "Cologix",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 6.5,
+    "whatWeKnow": "Colocation and carrier hotel space at 175 West Cordova Street. Cologix lists 6.5 MW site capacity.",
+    "sourceUrl": "https://cologix.com/data-centers/vancouver/van4/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Cologix VAN5",
+    "operator": "Cologix",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 1.6,
+    "whatWeKnow": "Separate suites in the same building as VAN1, 555 West Hastings Street. Cologix gives 1.6 MW in its description and spec sheet, but 6.23 MW as site capacity on the same page. See notes.md.",
+    "sourceUrl": "https://cologix.com/data-centers/vancouver/van5/",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://cologix.com/resources/spec-sheets/van5-data-center-spec-sheet/"
+    ]
+  },
+  {
+    "name": "Equinix VA1",
+    "operator": "Equinix",
+    "city": "Burnaby",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Colocation at 4185 Still Creek Drive. Equinix describes it as carrier-neutral. No power capacity in MW was found on its page.",
+    "sourceUrl": "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/vancouver-data-centers/va1",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Equinix KA1",
+    "operator": "Equinix",
+    "city": "Kamloops",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Colocation at 1460 Bunker Road with 45,436 square feet. Equinix says it suits regional government operations and disaster recovery. No power capacity in MW was found on its page.",
+    "sourceUrl": "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/kamloops-data-centers/ka1",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "eStruxture VAN-1",
+    "operator": "eStruxture",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 2.4,
+    "whatWeKnow": "Colocation at 55 East 7th Avenue in Mount Pleasant. eStruxture lists 2.4 MW total capacity.",
+    "sourceUrl": "https://www.estruxture.com/data-centers/vancouver/van-1",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "eStruxture VAN-2",
+    "operator": "eStruxture",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 2.14,
+    "whatWeKnow": "Colocation in Harbour Centre, 555 West Hastings Street. eStruxture lists 2.14 MW total capacity.",
+    "sourceUrl": "https://www.estruxture.com/data-centers/vancouver/van-2",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "eStruxture VAN-3",
+    "operator": "eStruxture",
+    "city": "Burnaby",
+    "status": "unknown",
+    "powerMW": 13,
+    "whatWeKnow": "New site at 4590 Canada Way. The 13 MW is critical power. The page markets capacity but says carriers will be on site and certifications are planned. A City permit list from September 2025 shows $8.5 million in alterations. See notes.md.",
+    "sourceUrl": "https://www.estruxture.com/data-centers/vancouver/van-3",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://www.burnaby.ca/sites/default/files/acquiadam/2025-09/September-8-2025.pdf"
+    ]
+  },
+  {
+    "name": "Hut 8 KEL1",
+    "operator": "Hut 8 Canada",
+    "city": "Kelowna",
+    "status": "operating",
+    "powerMW": 3,
+    "whatWeKnow": "Colocation site with 3 MW designed capacity. Hut 8 says 2.5 MW of that was still available as of the third quarter of 2026.",
+    "sourceUrl": "https://canada.hut8.com/centers/british-columbia",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Hut 8 VAN1 (Vancouver Vault)",
+    "operator": "Hut 8 Canada",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 1,
+    "whatWeKnow": "Colocation at 900 West Hastings Street, in a former Bank of Canada vault. Hut 8 lists 1 MW designed power capacity.",
+    "sourceUrl": "https://canada.hut8.com/centers/vancouver-vault",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Hut 8 VAN2",
+    "operator": "Hut 8 Canada",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 0.6,
+    "whatWeKnow": "Colocation in downtown Vancouver. Hut 8 lists 0.6 MW designed power capacity and counts it as a separate site from VAN1.",
+    "sourceUrl": "https://canada.hut8.com/centers/colocation-vancouver",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://canada.hut8.com/centers/british-columbia"
+    ]
+  },
+  {
+    "name": "Uniserve VAN-2",
+    "operator": "Uniserve Communications",
+    "city": "Vancouver",
+    "status": "under-construction",
+    "powerMW": 1,
+    "whatWeKnow": "A 10,000 square foot development at 369 Terminal Avenue. In October 2026 Uniserve targeted an initial 1 MW of operating capacity by the end of 2026, with another 1 MW possible later. No opening notice found.",
+    "sourceUrl": "https://uniserve.com/about/newsroom/press-coverage/uniserve-provides-vancouver-data-centre-update-and-advances-canadian-digital-infrastructure-strategy",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Spencer Building Carrier Hotel (Colo5)",
+    "operator": "Spencer Building Carrier Hotel",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Colocation and meet-me rooms beside Harbour Centre. The operator says over 85% of Colo5 is under contract. Its January 2025 release adds two data halls of 2.5 MW each, the second slated for 2027. No MW figure was found for Colo5 itself.",
+    "sourceUrl": "https://spencerbuilding.com/colo5/",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://www.prnewswire.com/news-releases/downtown-vancouver-based-spencer-building-carrier-hotel-unveils-development-of-two-new-data-halls-302352665.html"
+    ]
+  },
+  {
+    "name": "PureColo Vancouver",
+    "operator": "Carrier Connect Data Solutions (PureColo)",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": 0.2,
+    "whatWeKnow": "Small colocation site at 200 Burrard Street. The 0.20 MW comes from the parent company's portfolio page.",
+    "sourceUrl": "https://purecolo.com/locations/vancouver/",
+    "accessed": "2026-12-24",
+    "supportingUrls": [
+      "https://www.carrierconnectds.com/"
+    ]
+  },
+  {
+    "name": "Atlas Cloud Vancouver",
+    "operator": "Atlas Cloud",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Colocation at 308 East 5th Avenue in Mount Pleasant. The operator says colocation is available and offers tours. No power figure was found on its page.",
+    "sourceUrl": "https://www.atlascloud.ca/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "Cedar Supercomputing Centre",
+    "operator": "Simon Fraser University",
+    "city": "Burnaby",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "Public research supercomputing centre on SFU's Burnaby campus. SFU gives a power usage effectiveness of 1.07. No power capacity in MW was found on its page.",
+    "sourceUrl": "https://www.sfu.ca/research/institutes-centres-facilities/other-facilities/supercomputer-cedar",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "UVic research computing data centre (Arbutus cloud)",
+    "operator": "University of Victoria",
+    "city": "Victoria",
+    "status": "operating",
+    "powerMW": 1,
+    "whatWeKnow": "Hosts the Arbutus research cloud and colocated research servers. UVic says almost 1 megawatt is available to the data centre, so the figure is rounded up.",
+    "sourceUrl": "https://www.uvic.ca/systems/researchcomputing/about-us/index.php",
+    "accessed": "2026-12-24"
+  },
+  {
+    "name": "UBC University Data Centre",
+    "operator": "University of British Columbia",
+    "city": "Vancouver",
+    "status": "operating",
+    "powerMW": "not published",
+    "whatWeKnow": "A 5,000 square foot facility in the Pharmaceutical Sciences Building with room for 110 racks. It serves UBC researchers and departments.",
+    "sourceUrl": "https://it.ubc.ca/services/web-servers-storage/data-centre-co-location-service",
+    "accessed": "2026-12-24"
+  }
+]
