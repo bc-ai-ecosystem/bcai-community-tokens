@@ -488,7 +488,8 @@
       ],
       "notOk": [
         "guessing speakers you cannot hear or see named"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "CT-04",
@@ -1948,7 +1949,8 @@
         "rumours and unsourced social posts",
         "exact locations that the operator has not made public"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "POL-01",
@@ -2008,7 +2010,8 @@
         "dead bills listed as live",
         "opinions about whether the policy is good. Save that for the meetup"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "DATA-05",
@@ -2163,7 +2166,8 @@
         "expired postings",
         "personal emails, phone numbers or anything about a private individual. Organizations and public pages only",
         "recruiter spam and listings with no named employer"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "WORK-02",
@@ -2341,7 +2345,8 @@
         "attendance numbers. They are not public",
         "events that were cancelled or are still upcoming",
         "other organizations' events"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "IMP-02",
@@ -2491,7 +2496,8 @@
         "opinion about any politician or party",
         "paraphrasing a promise into something stronger than what was said",
         "news stories as the only source for a vote"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "CIV-02",
@@ -2541,7 +2547,8 @@
       "notOk": [
         "items from before 2025",
         "provincial or federal items. Those go in POL-01"
-      ]
+      ],
+      "status": "done"
     },
     {
       "id": "REG-01",
@@ -2899,7 +2906,8 @@
         "drafting a response on BC + AI's behalf. Deciding what we say is a job for people",
         "consultations that have closed",
         "lobbying or opinion"
-      ]
+      ],
+      "status": "done"
     }
   ]
 }
