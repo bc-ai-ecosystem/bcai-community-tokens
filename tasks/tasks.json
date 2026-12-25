@@ -1740,6 +1740,10 @@
         "urlFields": [
           "sourceUrl"
         ],
+        "uniqueBy": [
+          "org",
+          "tierName"
+        ],
         "dateFields": [
           "accessed"
         ],

@@ -71,6 +71,30 @@ test('sourced table eval checks rows, urls, dates and enums', () => {
   assert.match(problems, /accessed must be YYYY-MM-DD/);
 });
 
+test('dates must be real days, and accessed dates cannot be in the future', () => {
+  const now = new Date('2026-12-24T09:59:00Z');
+  const event = (startDate, accessed) => checkSourcedTable(task('EVT-02'), [{ startDate, accessed }], { now }).filter((p) => /startDate|accessed/.test(p));
+  const lexicon = (accessed) => checkLexicon(task('LEX-01'), [entry('AI system', { sources: [{ title: 'x', url: 'https://example.org/x', accessed }] })], { now }).filter((p) => /accessed/.test(p));
+
+  assert.deepEqual(event('2027-06-01', '2026-12-24'), [], 'event dates may be ahead');
+  assert.deepEqual(event('2028-02-29', '2024-02-29'), [], 'leap days are real');
+  for (const bad of ['2026-99-99', '2026-02-30', '2026-02-29', '2026-04-31', '2026-00-10', '2026-01-00']) {
+    assert.match(event(bad, '2026-12-24').join(), /startDate is not a real calendar date/, bad);
+    assert.match(event('2027-06-01', bad).join(), /accessed is not a real calendar date/, bad);
+    assert.match(lexicon(bad).join(), /source 1 accessed is not a real calendar date/, bad);
+  }
+  for (const bad of ['yesterday', ['2026-12-24'], 20261224]) {
+    assert.match(event('2027-06-01', bad).join(), /accessed must be YYYY-MM-DD/);
+    assert.match(lexicon(bad).join(), /accessed must be YYYY-MM-DD/);
+  }
+
+  // It is still the 24th everywhere at 09:59 UTC. A minute later the 25th starts in the first time zone.
+  const later = new Date('2026-12-24T10:00:00Z');
+  assert.match(event('2027-06-01', '2026-12-25').join(), /accessed is in the future/);
+  assert.match(lexicon('2026-12-25').join(), /accessed is in the future/);
+  assert.deepEqual(checkSourcedTable(task('EVT-02'), [{ accessed: '2026-12-25' }], { now: later }).filter((p) => /accessed/.test(p)), []);
+});
+
 test('chapters eval wants every video, ascending times and short titles', () => {
   const t = task('CT-03');
   const good = Object.fromEntries(t.videos.map((v) => [v, [
@@ -112,6 +136,7 @@ test('runEval reads a submission folder end to end', async () => {
   await mkdir(path.join(base, 'submissions', 'LEX-01'), { recursive: true });
   await writeFile(path.join(base, 'submissions', 'LEX-01', 'entries.json'), JSON.stringify(task('LEX-01').terms.map((t) => entry(t))));
   assert.deepEqual(await runEval('LEX-01', { base }), []);
+  assert.match((await runEval('LEX-01', { base, now: new Date('2026-12-01T00:00:00Z') })).join(), /accessed is in the future/);
   assert.match((await runEval('LEX-02', { base })).join(), /file not found/);
   assert.match((await runEval('NOPE-01', { base })).join(), /unknown task/);
 });
@@ -246,4 +271,17 @@ test('leaderboard falls back to the PR title when the Task line is missing', () 
   const b = computeBoard([{ number: 9, author: 'dom', title: 'LEX-01: draft the Start Here collection', body: 'no disclosure', mergedAt: '2027-01-05T10:00:00Z' }], board);
   assert.equal(b.people[0].login, 'dom');
   assert.equal(b.people[0].points, 3);
+});
+
+test('table url fields must be one string, not a list', () => {
+  const task = { table: { minRows: 1, required: ['sourceUrl'], urlFields: ['sourceUrl'] } };
+  assert.deepEqual(checkSourcedTable(task, [{ sourceUrl: 'https://example.org/a' }]), []);
+  assert.match(checkSourcedTable(task, [{ sourceUrl: ['https://example.org/a'] }]).join(), /sourceUrl must be an https url/);
+});
+
+test('a task can let rows share a source when other fields tell them apart', () => {
+  const row = (org, tierName) => ({ org, tierName, sourceUrl: 'https://example.org/prospectus.pdf' });
+  const table = { minRows: 1, required: ['org', 'tierName', 'sourceUrl'], urlFields: ['sourceUrl'], uniqueBy: ['org', 'tierName'] };
+  assert.deepEqual(checkSourcedTable({ table }, [row('A', 'Gold'), row('A', 'Silver')]), []);
+  assert.match(checkSourcedTable({ table }, [row('A', 'Gold'), row('a', 'gold ')]).join(), /duplicate org and tierName/);
 });
