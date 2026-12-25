@@ -1,0 +1,252 @@
+[
+  {
+    "item": "Intimate Images Protection Act (SBC 2023, c. 11)",
+    "jurisdiction": "provincial",
+    "type": "law",
+    "status": "In force. Assented to March 30, 2023. The Province said on March 18, 2026 that amendments raising the damages limit were in effect.",
+    "date": "2023-03-30",
+    "whatItMeans": "The Act covers private sexual or nude images shared without consent, including images that have been altered, and the Province says that takes in AI deepfakes. People can apply to the Civil Resolution Tribunal to have images taken down and can seek up to $75,000 in damages.",
+    "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/23011",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Data Centre Facility and Hydrogen Production Facility Power Supply Regulation (B.C. Reg. 8/2026)",
+    "jurisdiction": "provincial",
+    "type": "law",
+    "status": "In force. Deposited January 30, 2026. The consolidation read was current to December 22, 2026.",
+    "date": "2026-01-30",
+    "whatItMeans": "New AI and other data centre projects of 10 megawatts or more must win a competitive process before BC Hydro can supply them, and total new power for them is capped. A shop, studio or office that only uses AI tools is not covered by it.",
+    "sourceUrl": "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/8_2026",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "BC Hydro 2026 Call for Demand for Emerging Industries (AI and data centres)",
+    "jurisdiction": "provincial",
+    "type": "program",
+    "status": "Closed to applications. BC Hydro says applications are under review and results were delayed by the provincial election. No results were posted on the page.",
+    "date": "2026-01-30",
+    "whatItMeans": "This is the competition for power held under the new data centre rules, and it drew 15 applications asking for close to 800 megawatts. It decides which large AI and data centre projects can move ahead with a grid connection, so it does not change service for ordinary business customers.",
+    "sourceUrl": "https://app.bchydro.com/accounts-billing/electrical-connections/large-load/emerging-industries-connections.html",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "BC Public Service policy on the use of generative AI",
+    "jurisdiction": "provincial",
+    "type": "guideline",
+    "status": "In effect. The page was last updated May 9, 2025.",
+    "date": "2025-05-09",
+    "whatItMeans": "Provincial employees may use generative AI, but they must check the output and must not put confidential information into public tools like ChatGPT. The policy binds government staff, not private businesses or artists.",
+    "sourceUrl": "https://digital.gov.bc.ca/ai/gen-ai-policy/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Responsible AI Policy Framework for the B.C. Health Sector",
+    "jurisdiction": "provincial",
+    "type": "guideline",
+    "status": "Published June 2026. Compliance is being phased in, with a first compliance expectation of August 31, 2027.",
+    "date": "2026-06",
+    "whatItMeans": "It sets expectations for AI used by the Ministry of Health and health authorities, including AI bought from vendors. A company selling AI to a health authority can expect to be assessed against it, while care providers working only in private practice are outside it.",
+    "sourceUrl": "https://www2.gov.bc.ca/assets/gov/health/practitioner-pro/responsible_ai_policy_framework_final_2026_06.pdf",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Considerations for Using AI Tools in K-12 Schools, and related B.C. school materials",
+    "jurisdiction": "provincial",
+    "type": "guideline",
+    "status": "Published guidance. The page was last updated July 18, 2024.",
+    "date": "2024-07-18",
+    "whatItMeans": "The Province gives school boards and teachers material to help them write their own local AI rules, so practice can differ between districts. People who sell to schools or teach in them can use it to see which questions districts are asked to consider.",
+    "sourceUrl": "https://www2.gov.bc.ca/gov/content/education-training/k-12/administration/program-management/ai-in-education",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "PIPA and AI Scribes: Best Practices for Healthcare Organizations in BC (B.C. privacy commissioner)",
+    "jurisdiction": "provincial",
+    "type": "guideline",
+    "status": "Published guidance, announced January 28, 2026. It explains the existing Personal Information Protection Act.",
+    "date": "2026-01-28",
+    "whatItMeans": "Private clinics that use AI to record and summarize visits are told to get express consent from patients, except in limited cases such as some emergencies. It is written for health care, but it shows how the B.C. privacy regulator reads the private-sector privacy law when AI is listening.",
+    "sourceUrl": "https://www.oipc.bc.ca/documents/guidance-documents/3082",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Clearview AI Inc. v. British Columbia (Information and Privacy Commissioner), 2026 BCCA 67",
+    "jurisdiction": "provincial",
+    "type": "court-decision",
+    "status": "Decided February 18, 2026, appeal dismissed. Clearview has asked the Supreme Court of Canada for leave to appeal (file 42312), and no leave decision was listed on the accessed date.",
+    "date": "2026-02-18",
+    "whatItMeans": "The B.C. Court of Appeal held that B.C. privacy law applies to a U.S. company that scraped photos of British Columbians from social media for facial recognition. The court found it reasonable to say that photos posted on social media were not \"publicly available\" in the legal sense, so consent was still needed.",
+    "sourceUrl": "https://www.bccourts.ca/jdb-txt/ca/26/00/2026BCCA0067.htm",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "City of Mission Workplace Artificial Intelligence Policy (HUM.16(A))",
+    "jurisdiction": "municipal",
+    "type": "guideline",
+    "status": "Adopted July 14, 2023 by the Chief Administrative Officer. It was due for review July 14, 2024, and the posted copy shows no review or amendment.",
+    "date": "2023-07-14",
+    "whatItMeans": "City staff may use generative AI at work, but they must keep private information out of it and check results for errors and bias. It covers people working for the city, including volunteers, and sets no rules for local businesses or residents.",
+    "sourceUrl": "https://www.mission.ca/media/file/workplace-artificial-intelligence-policy",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "District of Lake Country Use of AI Policy 228, 2026",
+    "jurisdiction": "municipal",
+    "type": "guideline",
+    "status": "In effect. Approved by the Chief Administrative Officer, dated May 7, 2026.",
+    "date": "2026-05-07",
+    "whatItMeans": "The District bars fully automated decisions that affect a person's rights, eligibility or access to services. District staff and contractors also need approval from its IT department before using an AI system for District business.",
+    "sourceUrl": "https://www.lakecountry.bc.ca/media/file/use-ai-policy",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Village of Harrison Hot Springs Policy 1.44, Generative AI and Information and Technology",
+    "jurisdiction": "municipal",
+    "type": "guideline",
+    "status": "In effect. Adopted by Council July 13, 2026.",
+    "date": "2026-07-13",
+    "whatItMeans": "Village staff, elected officials and consultants on its network must not put confidential information into public AI tools such as ChatGPT. The policy also says AI should not be used to complete procurement evaluations, which matters to anyone bidding on Village work.",
+    "sourceUrl": "https://www.harrisonhotsprings.ca/sites/default/files/2026-07/1.44-Generative-AI-and-Information-and-Technology.pdf",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Bill C-34, Safe Social Media Act (45th Parliament)",
+    "jurisdiction": "federal",
+    "type": "bill",
+    "status": "Not law. Passed second reading October 29, 2026 and is in committee in the House of Commons (Canadian Heritage).",
+    "date": "2026-10-29",
+    "whatItMeans": "If passed, it would put safety duties on large social media and AI chatbot services, and would require social media services to take steps to label realistic synthetic content. The duties fall on the operators of those services, not on a small business or artist who posts there.",
+    "sourceUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-34",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Bill C-36, Protecting Privacy and Consumer Data Act (45th Parliament)",
+    "jurisdiction": "federal",
+    "type": "bill",
+    "status": "Not law. At second reading in the House of Commons, last debated November 30, 2026.",
+    "date": "2026-11-30",
+    "whatItMeans": "If passed, it would replace the federal private-sector privacy rules, and organizations would have to explain, on request, automated decisions that significantly affect a person. B.C. has its own private-sector privacy law, and the bill lets Ottawa exempt organizations in provinces with substantially similar laws.",
+    "sourceUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-36",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Protecting Victims Act (Bill C-16, S.C. 2026, c. 19), sexual deepfake provisions",
+    "jurisdiction": "federal",
+    "type": "law",
+    "status": "Royal assent June 18, 2026. By the Act's own terms the intimate image changes came into force 30 days later.",
+    "date": "2026-06-18",
+    "whatItMeans": "The Criminal Code offence of sharing intimate images without consent now also covers realistic fake images of an identifiable person, including ones made with AI. This is criminal law across Canada and sits beside the B.C. tribunal process for takedowns and damages.",
+    "sourceUrl": "https://www.parl.ca/DocumentViewer/en/45-1/bill/C-16/royal-assent",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Bill C-277, Regulating the Online Use of Deepfakes Act (45th Parliament)",
+    "jurisdiction": "federal",
+    "type": "bill",
+    "status": "Not law. Private member's bill at first reading since May 6, 2026, outside the order of precedence.",
+    "date": "2026-05-06",
+    "whatItMeans": "It proposes transparency rules and penalties for deepfakes shared online, including fakes of a person's face or voice. It has not been debated at second reading, so it creates no duties or rights today.",
+    "sourceUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-277",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Bill C-297, An Act to amend the Competition Act (automated personalized pricing)",
+    "jurisdiction": "federal",
+    "type": "bill",
+    "status": "Not law. Private member's bill at first reading since November 23, 2026, outside the order of precedence.",
+    "date": "2026-11-23",
+    "whatItMeans": "It would let the Competition Act be used against sellers who use automated systems and customer data to charge people different prices without fair disclosure. Sales, stock levels and other factors that apply to every customer are left out of the definition.",
+    "sourceUrl": "https://www.parl.ca/legisinfo/en/bill/45-1/c-297",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Artificial Intelligence and Data Act (part of Bill C-27, 44th Parliament)",
+    "jurisdiction": "federal",
+    "type": "bill",
+    "status": "Dead. The bill was still in committee when the parliamentary session ended January 6, 2025. It never became law.",
+    "date": "2025-01-06",
+    "whatItMeans": "This was the federal government's proposed general AI law, and older articles still describe it as if it were on the way. No rules from it apply to anyone.",
+    "sourceUrl": "https://www.parl.ca/legisinfo/en/bill/44-1/c-27",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Canada's National Artificial Intelligence Strategy: AI for All",
+    "jurisdiction": "federal",
+    "type": "strategy",
+    "status": "Released June 4, 2026. It is a plan, not a law.",
+    "date": "2026-06-04",
+    "whatItMeans": "Ottawa says it will offer free AI training, help small and medium businesses adopt AI, and update privacy and online safety laws. The strategy does not itself put legal duties on businesses or artists.",
+    "sourceUrl": "https://ised-isde.canada.ca/site/ised/en/artificial-intelligence-ecosystem/overview-canadas-national-artificial-intelligence-strategy",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Treasury Board Directive on Automated Decision-Making",
+    "jurisdiction": "federal",
+    "type": "guideline",
+    "status": "In effect. It covers systems developed or bought after April 1, 2020. The official scope guide was last modified September 15, 2026.",
+    "date": "2020-04-01",
+    "whatItMeans": "Federal departments that use automated systems to help decide things like permits and benefits must assess the impact, be open about it and offer a way to challenge the decision. It binds most federal departments, not private businesses, and some bodies such as the Canada Revenue Agency are outside it.",
+    "sourceUrl": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making/guide-scope-directive-automated-decision-making.html",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Consultation on Copyright in the Age of Generative Artificial Intelligence",
+    "jurisdiction": "federal",
+    "type": "consultation",
+    "status": "Closed January 15, 2024. A What We Heard report has been published.",
+    "date": "2024-01-15",
+    "whatItMeans": "Ottawa asked whether AI training on copyrighted work needs permission, who owns AI-made work and who is liable for copying. The report records that creators and technology companies disagreed, and it does not change the law.",
+    "sourceUrl": "https://ised-isde.canada.ca/site/strategic-policy-sector/en/marketplace-framework-policy/consultation-copyright-age-generative-artificial-intelligence-what-we-heard-report",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "CRTC updated definition of Canadian content (Broadcasting Regulatory Policy CRTC 2025-299), AI provisions",
+    "jurisdiction": "federal",
+    "type": "guideline",
+    "status": "Decision issued November 18, 2025.",
+    "date": "2025-11-18",
+    "whatItMeans": "For a show to count as Canadian content, key creative jobs such as director and screenwriter should be held by humans, not AI. This matters to B.C. film and television workers whose projects seek that status.",
+    "sourceUrl": "https://www.canada.ca/en/radio-television-telecommunications/news/2025/11/backgrounder-crtc-updates-definition-of-canadian-content-to-better-support-canadian-stories-and-creators.html",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Principles for responsible, trustworthy and privacy-protective generative AI technologies",
+    "jurisdiction": "federal",
+    "type": "guideline",
+    "status": "Published December 7, 2023 by the federal, provincial and territorial privacy authorities, and also listed by the B.C. commissioner.",
+    "date": "2023-12-07",
+    "whatItMeans": "Canada's privacy regulators set out how existing privacy principles apply to anyone who builds or uses generative AI. It is guidance on laws already in place, not a new law.",
+    "sourceUrl": "https://www.priv.gc.ca/en/privacy-topics/technology/artificial-intelligence/gd_principles_ai/",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Assembly of First Nations Resolution 45/2025, Support for a First Nations Approach to Artificial Intelligence",
+    "jurisdiction": "first-nations",
+    "type": "strategy",
+    "status": "Carried by consensus December 3, 2025. It called for a national First Nations AI strategy by December 2026, and no published strategy was found on the accessed date.",
+    "date": "2025-12-03",
+    "whatItMeans": "Chiefs from across Canada affirmed that First Nations control what data of theirs is shared and how it is governed, including in AI. The resolution also calls for First Nations to be compensated when their data and knowledge are used, and leaves room for regional and local approaches.",
+    "sourceUrl": "https://afn.bynder.com/m/521dccba56666959/original/45-2025-Support-for-a-First-Nations-Approach-to-Artificial-Intelligence.pdf",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)",
+    "jurisdiction": "international",
+    "type": "law",
+    "status": "In force since August 1, 2024 and generally applicable since August 2, 2026. Rules for high-risk systems were pushed back to December 2, 2027 and August 2, 2028.",
+    "date": "2024-08-01",
+    "whatItMeans": "The European Commission says it applies to organizations inside and outside the EU that place AI on the EU market or use it there, so a B.C. company selling AI to EU customers can be covered. It includes rules on telling people when they are dealing with a chatbot and on labelling deepfakes.",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "accessed": "2026-12-24"
+  },
+  {
+    "item": "Council of Europe Framework Convention on Artificial Intelligence, signed by Canada",
+    "jurisdiction": "international",
+    "type": "law",
+    "status": "Signed by Canada February 11, 2025. Signing alone does not make it binding, and no Canadian ratification was found.",
+    "date": "2025-02-11",
+    "whatItMeans": "This treaty commits countries to protect human rights and democracy when AI is used. It is aimed at governments and gives a small business or artist nothing to do today.",
+    "sourceUrl": "https://www.canada.ca/en/global-affairs/news/2025/02/canada-signs-the-council-of-europe-framework-convention-on-artificial-intelligence-and-human-rights-democracy-and-the-rule-of-law.html",
+    "accessed": "2026-12-24"
+  }
+]
