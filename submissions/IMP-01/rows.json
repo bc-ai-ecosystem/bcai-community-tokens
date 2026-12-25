@@ -1,12 +1,30 @@
 [
   {
     "event": "AI Film Club: 1/08",
-    "date": "2026-01-09",
+    "date": "2026-01-08",
     "community": "AI Film Club",
     "city": "Vancouver",
     "format": "screening",
     "sourceUrl": "https://bc-ai.ca/events/2026-01-09-ai-film-club-1-08",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI in Education Meetup #4",
+    "date": "2026-01-22",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/collegiate",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Mind, AI & Consciousness Deep Dive #9: What does it mean for AI to understand?",
+    "date": "2026-01-22",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/mind-ai-consciousness/meaning-understanding",
+    "accessed": "2026-12-24"
   },
   {
     "event": "Vancouver AI Meetup - January 2026",
@@ -18,6 +36,15 @@
     "accessed": "2026-12-14"
   },
   {
+    "event": "AI Ethical Futures Lab Meetup",
+    "date": "2026-02-04",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://luma.com/ethics-lab",
+    "accessed": "2026-12-24"
+  },
+  {
     "event": "AI Film Club: 2/12",
     "date": "2026-02-12",
     "community": "AI Film Club",
@@ -25,6 +52,24 @@
     "format": "screening",
     "sourceUrl": "https://bc-ai.ca/events/2026-02-13-ai-film-club-2-12",
     "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI in Education Meetup #5",
+    "date": "2026-02-19",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/education-ai",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Mind, AI & Consciousness Deep Dive #10: Can AI companions be reciprocal relationships?",
+    "date": "2026-02-19",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/mind-ai-consciousness/love-and-ai",
+    "accessed": "2026-12-24"
   },
   {
     "event": "Vancouver AI Meetup: February 2026",
@@ -36,6 +81,15 @@
     "accessed": "2026-12-14"
   },
   {
+    "event": "AI Ethical Futures Lab #1",
+    "date": "2026-03-04",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://luma.com/peoplesAI",
+    "accessed": "2026-12-24"
+  },
+  {
     "event": "AI Film Club: March 2026",
     "date": "2026-03-12",
     "community": "AI Film Club",
@@ -43,6 +97,24 @@
     "format": "screening",
     "sourceUrl": "https://bc-ai.ca/events/2026-03-13-ai-film-club-03-12",
     "accessed": "2026-12-14"
+  },
+  {
+    "event": "AI in Education Meetup #6",
+    "date": "2026-03-19",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/blackathon",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Mind, AI & Consciousness Deep Dive #11: Are AI personas information parasites?",
+    "date": "2026-03-19",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/mind-ai-consciousness/information-parasites",
+    "accessed": "2026-12-24"
   },
   {
     "event": "Vancouver AI Meetup: March 2026",
@@ -54,6 +126,33 @@
     "accessed": "2026-12-14"
   },
   {
+    "event": "Animation Accelerator: AI-Powered Filmmaking (Cohort 1)",
+    "date": "2026-03-30",
+    "community": "AI Animation & Filmmaking Accelerator",
+    "city": "Online",
+    "format": "course",
+    "sourceUrl": "https://luma.com/anime",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI Ethical Futures Lab #2",
+    "date": "2026-04-01",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://luma.com/ethicslab",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "CV + AI Community Meetup #0",
+    "date": "2026-04-08",
+    "community": "CV + AI Community Meetup",
+    "city": "Courtenay",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/comox",
+    "accessed": "2026-12-24"
+  },
+  {
     "event": "AI Film Club: 04/09",
     "date": "2026-04-09",
     "community": "AI Film Club",
@@ -61,6 +160,24 @@
     "format": "screening",
     "sourceUrl": "https://bc-ai.ca/events/2026-04-10-ai-film-club-04-09",
     "accessed": "2026-12-14"
+  },
+  {
+    "event": "Mind, AI & Consciousness Deep Dive #12: When living tissue computes, what counts as a mind?",
+    "date": "2026-04-16",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/mind-ai-consciousness/synthetic-biological-minds",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI in Education Meetup #7",
+    "date": "2026-04-23",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/cylons",
+    "accessed": "2026-12-24"
   },
   {
     "event": "Vancouver AI Meetup: April 2026",
@@ -81,6 +198,78 @@
     "accessed": "2026-12-14"
   },
   {
+    "event": "AI Ethical Futures Lab #3",
+    "date": "2026-05-06",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://luma.com/verity",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "CV + AI Community Meetup #1",
+    "date": "2026-05-06",
+    "community": "CV + AI Community Meetup",
+    "city": "Courtenay",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/courtenay",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Calm Before the Storm #WebSummit2026",
+    "date": "2026-05-10",
+    "community": "BC + AI Events",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://luma.com/web-summit",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Web Summit Vancouver: Mind, AI & Consciousness Community Party",
+    "date": "2026-05-12",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://luma.com/MACsocial04",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI Film Club: 05/14",
+    "date": "2026-05-14",
+    "community": "AI Film Club",
+    "city": "Vancouver",
+    "format": "screening",
+    "sourceUrl": "https://luma.com/aifilm",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI in Education Meetup #8",
+    "date": "2026-05-21",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/hyperstition",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Responsible AI Professional Certification (May cohort)",
+    "date": "2026-05-22",
+    "community": "Responsible AI Professional",
+    "city": "Online",
+    "format": "course",
+    "sourceUrl": "https://luma.com/ai-ethics",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI Animation & Filmmaking Accelerator (Cohort 2)",
+    "date": "2026-05-25",
+    "community": "AI Animation & Filmmaking Accelerator",
+    "city": "Online",
+    "format": "course",
+    "sourceUrl": "https://luma.com/Toons",
+    "accessed": "2026-12-24"
+  },
+  {
     "event": "Vancouver AI Meetup: May 2026",
     "date": "2026-05-27",
     "community": "Vancouver AI Community Meetup",
@@ -88,6 +277,33 @@
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-05",
     "accessed": "2026-12-14"
+  },
+  {
+    "event": "BC + AI Life Sciences Meetup",
+    "date": "2026-06-02",
+    "community": "BC + AI Life Sciences Meetup",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/biology",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI Ethical Futures Lab #4",
+    "date": "2026-06-03",
+    "community": "AI Ethical Futures Lab",
+    "city": "Vancouver",
+    "format": "workshop",
+    "sourceUrl": "https://luma.com/ethics-june",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "CV + AI Community Meetup #2",
+    "date": "2026-06-04",
+    "community": "CV + AI Community Meetup",
+    "city": "Courtenay",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/comox-valley",
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Film Club: 06/11",
@@ -99,6 +315,24 @@
     "accessed": "2026-12-14"
   },
   {
+    "event": "AI in Education Meet-up #10",
+    "date": "2026-06-18",
+    "community": "ED + AI",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/june-educ",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "AI Happy Hour",
+    "date": "2026-06-19",
+    "community": "AI Happy Hour at FriendsQuarters",
+    "city": "Vancouver",
+    "format": "social",
+    "sourceUrl": "https://luma.com/ai-happy-hours",
+    "accessed": "2026-12-24"
+  },
+  {
     "event": "Vancouver AI Meetup #30: June 2026",
     "date": "2026-06-24",
     "community": "Vancouver AI Community Meetup",
@@ -106,6 +340,15 @@
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/vancouver-ai-meetup-2026-06",
     "accessed": "2026-12-14"
+  },
+  {
+    "event": "Mind, AI & Consciousness Deep Dive #13: Can science study experience without erasing the observer?",
+    "date": "2026-06-25",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/mind-ai-consciousness/the-blind-spot",
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Ethical Futures Lab #5",
@@ -144,6 +387,15 @@
     "accessed": "2026-12-14"
   },
   {
+    "event": "Animation Accelerator: AI-Powered Filmmaking (Cohort 3)",
+    "date": "2026-07-27",
+    "community": "AI Animation & Filmmaking Accelerator",
+    "city": "Online",
+    "format": "course",
+    "sourceUrl": "https://luma.com/Cartoon",
+    "accessed": "2026-12-24"
+  },
+  {
     "event": "Vancouver AI Meetup #31: July 2026",
     "date": "2026-07-29",
     "community": "Vancouver AI Community Meetup",
@@ -153,13 +405,13 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "AI Ethical Futures Lab #6: AI Transparency…",
+    "event": "AI Ethical Futures Lab #6: AI Transparency, Power & Trust",
     "date": "2026-08-04",
     "community": "AI Ethical Futures Lab",
     "city": "Vancouver",
     "format": "workshop",
     "sourceUrl": "https://bc-ai.ca/events/2026-08-05-ai-ethical-futures-lab-6",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
   },
   {
     "event": "CV + AI Community Meetup #4: Backyard BBQ",
@@ -172,12 +424,12 @@
   },
   {
     "event": "BC + AI Life Sciences Meetup #3",
-    "date": "2026-08-12",
+    "date": "2026-08-11",
     "community": "BC + AI Life Sciences Meetup",
     "city": "Vancouver",
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/2026-08-12-bc-ai-life-sciences-meetup",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Film Club: 08/13",
@@ -189,13 +441,13 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "AI, Creativity + Student Agency with Philippe…",
+    "event": "AI, Creativity + Student Agency with Philippe Pasquier",
     "date": "2026-08-20",
     "community": "ED + AI",
     "city": "Vancouver",
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/2026-08-21-ai-in-education-meetup-12",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Happy Hour at FriendsQuarters",
@@ -261,13 +513,31 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "ED + AI #13: Where You Stand on the Future of…",
+    "event": "Responsible AI Professional Certification: 9/18",
+    "date": "2026-09-18",
+    "community": "Responsible AI Professional",
+    "city": "Online",
+    "format": "course",
+    "sourceUrl": "https://luma.com/rap-2026-09-18",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "ED + AI #13: Where You Stand on the Future of Learning",
     "date": "2026-09-24",
     "community": "ED + AI",
     "city": "Vancouver",
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/2026-09-24-ed-ai-13-the-first-month-back",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Mind, AI & Consciousness (MAC) Deepdive #014",
+    "date": "2026-09-24",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://bc-ai.ca/events/mind-ai-consciousness/deepdive-014",
+    "accessed": "2026-12-24"
   },
   {
     "event": "Vancouver AI Meetup #33: AI Safety & Transparency",
@@ -306,13 +576,13 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "BC + AI Life Sciences: Taking action for the…",
+    "event": "BC + AI Life Sciences: Taking action for the Downtown Eastside",
     "date": "2026-10-13",
     "community": "BC + AI Life Sciences Meetup",
     "city": "Vancouver",
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/2026-10-13-bc-ai-life-sciences-patient-facing-ai",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
   },
   {
     "event": "FV + AI October: Fraser Valley AI Community Meetup",
@@ -342,13 +612,31 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "Open by Design: Tools for Participation, an…",
+    "event": "Open by Design: Tools for Participation, an evening with Internet Archive Canada",
     "date": "2026-10-27",
     "community": "Open by Design",
     "city": "Vancouver",
     "format": "other",
     "sourceUrl": "https://bc-ai.ca/events/2026-10-27-open-by-design-tools-for-participation",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "2 Day Responsible AI Professional Certification: Vancouver October 27 & 28",
+    "date": "2026-10-27",
+    "community": "Responsible AI Professional",
+    "city": "Vancouver",
+    "format": "course",
+    "sourceUrl": "https://luma.com/responsible",
+    "accessed": "2026-12-24"
+  },
+  {
+    "event": "Futureproof Festival of AI",
+    "date": "2026-10-28",
+    "community": "Futureproof Festival",
+    "city": "Vancouver",
+    "format": "festival",
+    "sourceUrl": "https://luma.com/futureproof-festival",
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Ethical Futures Lab #9",
@@ -360,13 +648,13 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "FV + AI November: Fraser Valley AI Community…",
+    "event": "FV + AI November: Fraser Valley AI Community Meetup",
     "date": "2026-11-11",
     "community": "FV + AI Community Meetup",
     "city": "Langley Twp",
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/2026-11-11-fv-ai-november-fraser-valley-ai-community-meetup",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Film Club with Kevin Friel | Nov 12",
@@ -387,13 +675,13 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "AI Happy Hour at FriendsQuarters #7: Heads…",
+    "event": "AI Happy Hour at FriendsQuarters #7: Heads Down, Look Up",
     "date": "2026-11-20",
     "community": "AI Happy Hour at FriendsQuarters",
     "city": "Vancouver",
     "format": "social",
     "sourceUrl": "https://bc-ai.ca/events/2026-11-20-ai-happy-hour-at-friendsquarters-7-heads-down-look-up",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
   },
   {
     "event": "Vancouver AI, November 25: Where Humans Go",
@@ -403,6 +691,15 @@
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/2026-11-25-vancouver-ai-community-meetup",
     "accessed": "2026-12-14"
+  },
+  {
+    "event": "Mind, AI & Consciousness (MAC) Deepdive #015",
+    "date": "2026-11-26",
+    "community": "Mind, AI & Consciousness",
+    "city": "Vancouver",
+    "format": "meetup",
+    "sourceUrl": "https://luma.com/MACdeepdive16",
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Ethical Futures Lab #10",
@@ -423,13 +720,13 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "Fraser Valley AI, December 9: photos, slides…",
+    "event": "FV + AI December: Fraser Valley AI Community Meetup",
     "date": "2026-12-09",
     "community": "FV + AI Community Meetup",
     "city": "Langley Twp",
     "format": "meetup",
     "sourceUrl": "https://bc-ai.ca/events/2026-12-09-fv-ai-december-fraser-valley-ai-community-meetup",
-    "accessed": "2026-12-14"
+    "accessed": "2026-12-24"
   },
   {
     "event": "AI Film Club with Kevin Friel | Dec 10",
@@ -450,93 +747,12 @@
     "accessed": "2026-12-14"
   },
   {
-    "event": "AI Film Club: January 2027 (upcoming)",
-    "date": "2027-01-14",
-    "community": "AI Film Club",
-    "city": "Vancouver",
-    "format": "screening",
-    "sourceUrl": "https://bc-ai.ca/events/series/film-club",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "AI Film Club: February 2027 (upcoming)",
-    "date": "2027-02-11",
-    "community": "AI Film Club",
-    "city": "Vancouver",
-    "format": "screening",
-    "sourceUrl": "https://bc-ai.ca/communities/film-club",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "Surrey AI Community Meetup: January 2027 (upcoming)",
-    "date": "2027-01-20",
-    "community": "Surrey AI Community Meetup",
-    "city": "Surrey",
-    "format": "meetup",
-    "sourceUrl": "https://bc-ai.ca/events/series/surrey-ai",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "AI Happy Hour at FriendsQuarters: January 2027 (upcoming)",
-    "date": "2027-01-15",
+    "event": "AI Happy Hour: Holiday Edition",
+    "date": "2026-12-18",
     "community": "AI Happy Hour at FriendsQuarters",
     "city": "Vancouver",
     "format": "social",
-    "sourceUrl": "https://bc-ai.ca/events/ahh-fq-2027-01",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "AI Happy Hour at FriendsQuarters: February 2027 (upcoming)",
-    "date": "2027-02-19",
-    "community": "AI Happy Hour at FriendsQuarters",
-    "city": "Vancouver",
-    "format": "social",
-    "sourceUrl": "https://bc-ai.ca/events/ahh-fq-2027-02",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "ED + AI #16: January 2027 (upcoming)",
-    "date": "2027-01-28",
-    "community": "ED + AI",
-    "city": "Vancouver",
-    "format": "meetup",
-    "sourceUrl": "https://bc-ai.ca/communities/ai-education",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "AI Ethical Futures Lab #11: January 2027 (upcoming)",
-    "date": "2027-01-12",
-    "community": "AI Ethical Futures Lab",
-    "city": "Vancouver",
-    "format": "workshop",
-    "sourceUrl": "https://bc-ai.ca/communities/futures-lab",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "CV + AI Community Meetup #9: January 2027 (upcoming)",
-    "date": "2027-01-21",
-    "community": "CV + AI Community Meetup",
-    "city": "Comox Valley",
-    "format": "meetup",
-    "sourceUrl": "https://bc-ai.ca/communities/comox-valley",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "FV + AI January 2027 (upcoming)",
-    "date": "2027-01-13",
-    "community": "FV + AI Community Meetup",
-    "city": "Fraser Valley",
-    "format": "meetup",
-    "sourceUrl": "https://bc-ai.ca/communities/fraser-valley-ai",
-    "accessed": "2026-12-14"
-  },
-  {
-    "event": "BC + AI Life Sciences Meetup #5: January 2027 (upcoming)",
-    "date": "2027-01-26",
-    "community": "BC + AI Life Sciences Meetup",
-    "city": "Vancouver",
-    "format": "meetup",
-    "sourceUrl": "https://bc-ai.ca/communities/life-sciences-ai",
-    "accessed": "2026-12-14"
+    "sourceUrl": "https://bc-ai.ca/events/2026-12-18-ai-happy-hour-at-friendsquarters-8-what-actually-shippe",
+    "accessed": "2026-12-24"
   }
 ]
