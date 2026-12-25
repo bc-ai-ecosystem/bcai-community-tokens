@@ -1,0 +1,57 @@
+[
+  {
+    "title": "BC + AI main intro sting",
+    "kind": "audio",
+    "file": "intro-main.wav",
+    "seconds": 8,
+    "tool": "custom Python synthesis (Karplus-style plucks + detuned sine pads)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "BC + AI short intro sting for video cold opens",
+    "kind": "audio",
+    "file": "intro-short.wav",
+    "seconds": 5,
+    "tool": "custom Python synthesis (Karplus-style plucks + detuned sine pads)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "BC + AI main outro sting",
+    "kind": "audio",
+    "file": "outro-main.wav",
+    "seconds": 10,
+    "tool": "custom Python synthesis (Karplus-style plucks + detuned sine pads)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "BC + AI short outro sting for video sign-offs",
+    "kind": "audio",
+    "file": "outro-short.wav",
+    "seconds": 6,
+    "tool": "custom Python synthesis (Karplus-style plucks + detuned sine pads)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  },
+  {
+    "title": "BC + AI ambient bed, seamless loop",
+    "kind": "audio",
+    "file": "bed-loop.wav",
+    "seconds": 45,
+    "tool": "Python synthesis (make_bed.py): detuned sine chords and sparse sine plucks",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental"
+  }
+]
