@@ -1,6 +1,7 @@
 // Deterministic evals for Community Tokens submissions.
 // Every check returns a list of human-readable problems. Empty list = pass.
 // No network, no dependencies: the same result on a laptop, a local lab or CI.
+// The clock matters in one place: an "accessed" date can't be in the future. Pass `now` to fix it.
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 const HTTPS = /^https:\/\/[^\s]+$/;
@@ -11,8 +12,22 @@ const words = (s) => String(s ?? '').trim().split(/\s+/).filter(Boolean).length;
 const norm = (s) => String(s ?? '').trim().toLowerCase();
 const isText = (v) => typeof v === 'string' && v.trim().length > 0;
 
-export function checkLexicon(task, entries) {
+// Says what is wrong with a date, or null. Date parsing alone can roll 02-30 over to March.
+function dateProblem(value, latest) {
+  if (typeof value !== 'string' || !ISO_DATE.test(value)) return 'must be YYYY-MM-DD';
+  const day = new Date(`${value}T00:00:00Z`);
+  if (Number.isNaN(day.getTime()) || day.toISOString().slice(0, 10) !== value) return 'is not a real calendar date';
+  if (latest && value > latest) return 'is in the future (use the day you opened the page)';
+  return null;
+}
+
+// The date in the time zone furthest ahead of UTC, so nobody is failed for living east of the CI runner.
+const FURTHEST_AHEAD_HOURS = 14;
+const latestToday = (now) => new Date(now.getTime() + FURTHEST_AHEAD_HOURS * 3600 * 1000).toISOString().slice(0, 10);
+
+export function checkLexicon(task, entries, { now = new Date() } = {}) {
   const problems = [];
+  const today = latestToday(now);
   if (!Array.isArray(entries)) return ['entries.json must be a JSON array'];
   const wanted = new Map(task.terms.map((t) => [norm(t), t]));
   const seenTerms = new Set();
@@ -45,7 +60,8 @@ export function checkLexicon(task, entries) {
       e.sources.forEach((s, j) => {
         if (!isText(s?.title)) problems.push(`${at}: source ${j + 1} needs a title`);
         if (!HTTPS.test(s?.url ?? '')) problems.push(`${at}: source ${j + 1} needs an https url`);
-        if (!ISO_DATE.test(s?.accessed ?? '')) problems.push(`${at}: source ${j + 1} needs accessed as YYYY-MM-DD`);
+        const badDate = dateProblem(s?.accessed, today);
+        if (badDate) problems.push(`${at}: source ${j + 1} accessed ${badDate}`);
       });
     }
     for (const field of ['definitionPlain', 'whyItMatters', 'example']) {
@@ -59,8 +75,9 @@ export function checkLexicon(task, entries) {
   return problems;
 }
 
-export function checkSourcedTable(task, rows) {
+export function checkSourcedTable(task, rows, { now = new Date() } = {}) {
   const spec = task.table;
+  const today = latestToday(now);
   const problems = [];
   if (!Array.isArray(rows)) return ['rows.json must be a JSON array'];
   if (rows.length < spec.minRows) problems.push(`needs at least ${spec.minRows} rows, found ${rows.length}`);
@@ -68,8 +85,12 @@ export function checkSourcedTable(task, rows) {
   rows.forEach((r, i) => {
     const at = `row ${i + 1}`;
     for (const f of spec.required) if (!isText(String(r?.[f] ?? ''))) problems.push(`${at}: ${f} is missing`);
-    for (const f of spec.urlFields ?? []) if (r?.[f] && !HTTPS.test(r[f])) problems.push(`${at}: ${f} must be an https url`);
-    for (const f of spec.dateFields ?? []) if (r?.[f] && !ISO_DATE.test(r[f])) problems.push(`${at}: ${f} must be YYYY-MM-DD`);
+    for (const f of spec.urlFields ?? []) if (r?.[f] && !(typeof r[f] === 'string' && HTTPS.test(r[f]))) problems.push(`${at}: ${f} must be an https url`);
+    for (const f of spec.dateFields ?? []) {
+      // Only "accessed" has to be in the past. Event dates and closing dates can be ahead.
+      const badDate = r?.[f] ? dateProblem(r[f], f === 'accessed' ? today : null) : null;
+      if (badDate) problems.push(`${at}: ${f} ${badDate}`);
+    }
     for (const [f, allowed] of Object.entries(spec.enums ?? {})) {
       if (r?.[f] && !allowed.includes(r[f])) problems.push(`${at}: ${f} must be one of ${allowed.join(', ')}`);
     }
@@ -84,8 +105,9 @@ export function checkSourcedTable(task, rows) {
     for (const [f, v] of Object.entries(r ?? {})) {
       if (typeof v === 'string' && EM_DASH.test(v)) problems.push(`${at}: ${f} uses an em dash (house style says no)`);
     }
-    const key = (spec.urlFields ?? []).map((f) => r?.[f]).join('|');
-    if (key && seen.has(key)) problems.push(`${at}: duplicate source ${key}`);
+    // One link per row, unless the task says which fields make a row unique (several tiers can share one prospectus).
+    const key = (spec.uniqueBy ?? spec.urlFields ?? []).map((f) => (spec.uniqueBy ? norm(r?.[f]) : r?.[f])).join('|');
+    if (key && seen.has(key)) problems.push(`${at}: duplicate ${spec.uniqueBy ? spec.uniqueBy.join(' and ') : 'source'} ${key}`);
     seen.add(key);
   });
   return problems;

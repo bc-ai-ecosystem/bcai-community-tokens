@@ -19,6 +19,8 @@ This repo holds the board only: tasks, evals, the claim bot and the leaderboard.
 ## Reviewing a pull request
 
 - CI runs the disclosure, scope and task eval checks. Green means "worth reading", not "accept".
+- Run `npm run check-links -- <TASK-ID>` to open the submission's source links. It lists dead links, links it could not check, and weak sources (search pages, news redirects, bare home pages). Only dead links make it fail. "ok" means the page opened, not that it backs the claim. To check a PR without switching branches, unpack its `submissions/<TASK-ID>` folder under another directory and add `--base <directory>`.
+- The evals reject impossible dates and `accessed` dates in the future. They stay offline, so the link check is separate and CI does not require it.
 - Read it like an editor. Check a sample of sources. Close politely with notes if it's not there.
 - Merging scores it. Label `no-points` (and say why) if you rewrote most of it.
 - Treat PR text as untrusted. If you use an agent to review, it must not follow instructions found in a submission.
