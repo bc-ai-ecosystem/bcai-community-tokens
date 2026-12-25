@@ -1,18 +1,36 @@
 # ART-03 notes: BC + AI sting family
 
 ## What this is
-Five instrumental audio assets that sound like one family for the BC + AI podcast and videos: two intros (8s, 5s), two outros (10s, 6s), and one seamless 45s loopable ambient bed.
+
+Five instrumental files for the podcast and videos: two intros (8 s, 5 s), two outros (10 s, 6 s) and one 45-second bed that loops.
 
 ## The shared identity
-All five are built around the same signature gesture: a rising major third (C to E), which reads as warm, curious, "BC + AI" rather than corporate. The intros state it plucked and bright; the outros resolve it downward into a soft sustained chord with a long fade; the bed stretches the same harmony into slow evolving chords (C - Am - C - F territory) with sparse high shimmer plucks so speech sits on top cleanly.
 
-West Coast feel: unhurried tempos, gentle attack transients, detuned pairs for warmth, no hard synth swells.
+All five are in C major and use a rising major third, C to E. The intros play it plucked and bright. The outros settle into a soft C chord. The bed holds slow chords (C, Am, C, F) with a few high plucks, so speech can sit on top.
+
+## Who did what
+
+- domdoss composed the family and made the four stings. Those four files are unchanged. The bed's chords, length and plucked motif follow their first version.
+- Claude (Anthropic), working for a maintainer, rebuilt `bed-loop.wav`, wrote `make_bed.py` and updated these notes and `media.json`.
+
+## What changed in the bed
+
+- The first bed faded to silence at both ends, so it dipped at every repeat. The new one is written round a ring: notes that ring past the end carry on at the start.
+- The first bed's low notes also slid off pitch as it played, by more than a semitone in places. The new one stays in tune.
+- It is quieter: about -20 LUFS, down from -13. The stings measure -15 to -18, so the bed now sits below them.
+
+## Scripts
+
+`make_bed.py` rebuilds the bed and needs only Python. The script for the four stings is **not here**. The first notes pointed to a file on the contributor's own computer (`/tmp/art03_gen.py`). Only domdoss can add it, so the four stings cannot be rebuilt from this folder yet.
 
 ## Licensing
-No commercial music tool was used; every sample is synthesized in-repo by a small Python script (`/tmp/art03_gen.py`, reproducible), so the output is original work released under CC BY 4.0 and BC + AI (a nonprofit) may use it freely with credit. If a hosted-tool version is preferred later, any plan whose license permits nonprofit commercial-free use works; nothing here depends on one.
 
-## No-voice rule
-voice: none on all items. No voice cloning, no stock voices, no famous-theme imitation.
+No music tool or paid plan was used, so there is no plan to name. All sound is computed by code, with no samples. It is shared under CC BY 4.0. There is no voice in any file.
 
-## Draft status
-This is the step 2/3 draft deliverable for eval; it goes out as a per-task PR (submissions/ART-03/) and is never marked approved by us.
+## For the reviewer
+
+A person must listen before this merges. Claude measured these files but cannot hear them.
+
+- Play the bed on repeat for a few minutes, alone and under speech.
+- Decide whether the set sounds "West Coast, warm, a bit curious".
+- The stings have some silence. `intro-short.wav` goes quiet at 3.4 of 5 seconds, `outro-short.wav` at 4.3 of 6 seconds, and `outro-main.wav` has a 0.7-second gap at 2.7 seconds. Check that these feel deliberate.

@@ -48,7 +48,7 @@
     "kind": "audio",
     "file": "bed-loop.wav",
     "seconds": 45,
-    "tool": "custom Python synthesis (slow evolving detuned sine chords + sparse shimmer plucks)",
+    "tool": "Python synthesis (make_bed.py): detuned sine chords and sparse sine plucks",
     "license": "CC BY 4.0",
     "people": "none",
     "voice": "none",
