@@ -1,50 +1,53 @@
 [
   {
-    "title": "Vancouver AI meetup poster February 2024 promo",
+    "title": "Vancouver AI Meetup #32 promo, August 2026",
     "kind": "video",
-    "file": "promo-2024-02.mp4",
+    "file": "promo-2026-08.mp4",
     "size": "1080x1920",
     "seconds": 15,
-    "tool": "ffmpeg (zoompan motion + end card)",
+    "tool": "ffmpeg and Python (make_promos.py): layout, camera move, light and text on the original poster",
     "license": "CC BY 4.0",
     "people": "none",
     "voice": "none",
-    "captions": "no speech; motion promo from poster artwork",
-    "alt": "Fifteen second vertical promo: slow zoom and drift on the real Vancouver AI meetup poster, ending on a plain card reading vancouver ai · bc-ai.ca",
+    "captions": "no speech, silent. On-screen text: Vancouver AI Meetup #32. August 26, 2026. H.R. MacMillan Space Centre, Vancouver. End card: vancouver ai · bc-ai.ca",
+    "alt": "Fifteen second vertical clip: opens close on a handheld virtual pet toy with a pixel creature on its screen, then pulls back to the whole poster against blue sky and a meadow. The meetup number, date and venue appear below. It ends on a plain dark card reading vancouver ai · bc-ai.ca.",
     "sources": [
-      "https://pub-163cd0d1569e46f48b869a9070f97d71.r2.dev/events/vancouver-ai-meetup-2024-02/large/e5972793df37.webp"
+      "https://bc-ai.ca/images/events/august-ai-2026/poster.webp",
+      "https://bc-ai.ca/events/vancouver-ai-meetup-2026-08"
     ]
   },
   {
-    "title": "Vancouver AI meetup poster May 2024 promo",
+    "title": "Vancouver AI Meetup #33 promo, September 2026",
     "kind": "video",
-    "file": "promo-2024-05.mp4",
+    "file": "promo-2026-09.mp4",
     "size": "1080x1920",
     "seconds": 15,
-    "tool": "ffmpeg (zoompan motion + end card)",
+    "tool": "ffmpeg and Python (make_promos.py): layout, camera move, light and text on the original poster",
     "license": "CC BY 4.0",
     "people": "none",
     "voice": "none",
-    "captions": "no speech; motion promo from poster artwork",
-    "alt": "Fifteen second vertical promo: slow zoom and drift on the real Vancouver AI meetup poster, ending on a plain card reading vancouver ai · bc-ai.ca",
+    "captions": "no speech, silent. On-screen text: Vancouver AI Meetup #33. September 30, 2026. H.R. MacMillan Space Centre, Vancouver. End card: vancouver ai · bc-ai.ca",
+    "alt": "Fifteen second vertical clip: opens close on the eye of a classical sculpture printed in electric blue, then pulls back to the whole poster with its star, pointing hand and moon. The meetup number, date and venue appear below. It ends on a plain dark card reading vancouver ai · bc-ai.ca.",
     "sources": [
-      "https://pub-163cd0d1569e46f48b869a9070f97d71.r2.dev/events/vancouver-ai-meetup-2024-05/large/76675af86dcb.webp"
+      "https://bc-ai.ca/images/events/september-ai-2026/campaign-cover.webp",
+      "https://bc-ai.ca/events/2026-09-30-vancouver-ai-meetup-33-september-30-at-the-space-centre"
     ]
   },
   {
-    "title": "Vancouver AI meetup poster August 2025 promo",
+    "title": "Vancouver AI Meetup #36 promo, December 2026",
     "kind": "video",
-    "file": "promo-2025-08.mp4",
+    "file": "promo-2026-12.mp4",
     "size": "1080x1920",
     "seconds": 15,
-    "tool": "ffmpeg (zoompan motion + end card)",
+    "tool": "ffmpeg and Python (make_promos.py): layout, camera move, light and text on the original poster",
     "license": "CC BY 4.0",
     "people": "none",
     "voice": "none",
-    "captions": "no speech; motion promo from poster artwork",
-    "alt": "Fifteen second vertical promo: slow zoom and drift on the real Vancouver AI meetup poster, ending on a plain card reading vancouver ai · bc-ai.ca",
+    "captions": "no speech, silent. On-screen text: Vancouver AI Meetup #36. December 16, 2026. H.R. MacMillan Space Centre, Vancouver. End card: vancouver ai · bc-ai.ca",
+    "alt": "Fifteen second vertical clip: opens close on a drawn Sasquatch in a space suit and party hat holding up a gold S trophy, then pulls back to the whole Squatchy Awards poster. The meetup number, date and venue appear below. It ends on a plain dark card reading vancouver ai · bc-ai.ca.",
     "sources": [
-      "https://pub-163cd0d1569e46f48b869a9070f97d71.r2.dev/events/vancouver-ai-meetup-2025-08/large/b8327f889ed8.webp"
+      "https://bc-ai.ca/images/events/vancouver-ai-december-2026/05-The-Squatchy-Awards.webp",
+      "https://bc-ai.ca/events/2026-12-16-vancouver-ai-community-meetup"
     ]
   }
 ]
