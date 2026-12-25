@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Games + AI start-screen theme loop",
+    "kind": "audio",
+    "file": "loop.wav",
+    "seconds": 64,
+    "tool": "Python synthesis (make_theme.py): original chiptune, pulse and triangle waves with noise drums",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental, no speech"
+  },
+  {
+    "title": "Games + AI night sting (top of recordings)",
+    "kind": "audio",
+    "file": "sting.wav",
+    "seconds": 8,
+    "tool": "Python synthesis (make_theme.py): bars 1, 2, 15 and 16 of the loop, with a held last chord",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental, no speech"
+  }
+]
