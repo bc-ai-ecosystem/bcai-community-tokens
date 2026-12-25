@@ -1,14 +1,15 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-24 20:12 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-25 21:40 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
 | Rank | Who | Points | Tasks merged | Ran locally |
 |---|---|---|---|---|
-| 1 | @domdoss | 66 | 23 | 20 |
+| 1 | @domdoss | 81 | 27 | 21 |
 | 2 | @WalksWithASwagger | 39 | 12 | 11 |
-| 3 | @dev-dyoo | 6 | 2 | 0 |
+| 3 | @MrScripty | 22 | 4 | 0 |
+| 4 | @dev-dyoo | 6 | 2 | 0 |
 
 ## Being worked on right now
 
@@ -19,20 +20,24 @@ Updated 2026-12-24 20:12 UTC. Points come from merged tasks only: local lab 1, s
 | ART-05: Make three short bumpers for BC + AI Film Club screenings | @domdoss | standard |
 | ART-06: Illustrate the 20 Start Here terms in the Living Lexicon | @WalksWithASwagger | standard |
 | ART-07: Design YouTube thumbnails for 10 BC + AI talks from real frames | @domdoss | local-lab |
-| CIV-01: Track what Vancouver's new mayor and council have said and done on AI | @domdoss | frontier |
-| CT-03: Write chapter markers for five full Vancouver AI meetup recordings | @domdoss | local-lab |
 | CT-04: Local lab bake-off: run one lexicon batch through local models and report what passes | @domdoss | local-lab |
 | GAME-01: Build Vancouver as a game world: 8 isometric scenes for Games + AI | @WalksWithASwagger | standard |
 | GAME-02: Compose a start-screen theme and a short sting for Games + AI nights | @domdoss | standard |
-| IMP-01: Count BC + AI's 2026: every public event, by community and city | @domdoss | standard |
 | PAR-02: Benchmark 12 sponsorship packages from comparable community organizations | @domdoss | standard |
 | PAR-03: Draft a sponsor and partner playbook: tiers, benefits and what we will not sell | @domdoss | frontier |
-| WORK-01: Find 25 BC employers publicly hiring or commissioning AI work right now | @domdoss | standard |
 
 ## Finished work
 
 | Task | Who | Points | Model | Merged |
 |---|---|---|---|---|
+| IMP-01 | @domdoss | 3 | warden-local, claude opus 5.6 | 2026-12-25 (#196) |
+| WORK-01 | @domdoss | 3 | claude-opus-4-5 (warden task loop) | 2026-12-25 (#195) |
+| CT-03 | @domdoss | 1 | claude (warden task loop) | 2026-12-25 (#178) |
+| CIV-01 | @domdoss | 8 | claude (anthropic), run unattended by the warden task loop | 2026-12-25 (#170) |
+| DATA-04 | @MrScripty | 8 | claude-opus-5-6 | 2026-12-25 (#206) |
+| POL-01 | @MrScripty | 8 | claude-opus-5-6 | 2026-12-25 (#205) |
+| CIV-02 | @MrScripty | 3 | claude-opus-5-6 | 2026-12-25 (#204) |
+| CON-01 | @MrScripty | 3 | claude-opus-5-6 | 2026-12-25 (#203) |
 | OSS-02 | @domdoss | 8 | warden task loop | 2026-12-18 (#166) |
 | FUND-01 | @dev-dyoo | 3 | claude-opus-5-5, claude-sonnet-5-5 | 2026-12-18 (#140) |
 | ART-01 | @WalksWithASwagger | 3 | z-image-turbo, qwen3.5:9b-q4_k_m | 2026-12-18 (#125) |
@@ -77,7 +82,7 @@ Merged work that ran on hardware in somebody's house, office or dumpster find.
 
 | Who | Local tasks merged |
 |---|---|
-| @domdoss | 20 |
+| @domdoss | 21 |
 | @WalksWithASwagger | 11 |
 
 ## Models
@@ -89,6 +94,7 @@ Self-reported in each PR. Which models are doing community work that survives re
 | strata/qwen4-35b-a3b-unlocked | 17 | 1 |
 | qwen3.8:27b | 7 | 1 |
 | chatgpt (public source research and editing) | 4 | 1 |
+| claude-opus-5-6 | 4 | 1 |
 | qwen3.5:9b-q4_k_m | 4 | 1 |
 | mercury (warden) | 3 | 1 |
 | chatgpt | 2 | 1 |
@@ -96,9 +102,15 @@ Self-reported in each PR. Which models are doing community work that survives re
 | claude-sonnet-5-5 | 2 | 1 |
 | qwen4:35b-a3b | 2 | 1 |
 | undisclosed | 2 | 1 |
+| claude (anthropic) | 1 | 1 |
+| claude (warden task loop) | 1 | 1 |
+| claude opus 5.6 | 1 | 1 |
+| claude-opus-4-5 (warden task loop) | 1 | 1 |
 | gpt-6 (codex) | 1 | 1 |
 | qwen3:4b | 1 | 1 |
+| run unattended by the warden task loop | 1 | 1 |
 | warden task loop | 1 | 1 |
+| warden-local | 1 | 1 |
 | z-image-turbo | 1 | 1 |
 
 ## Break the board hall of fame
@@ -106,4 +118,4 @@ Self-reported in each PR. Which models are doing community work that survives re
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-24 task(s) still open on the board.
+16 task(s) still open on the board.
