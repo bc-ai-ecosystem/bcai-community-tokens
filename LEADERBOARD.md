@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-25 21:40 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-29 09:14 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -21,8 +21,10 @@ Updated 2026-12-25 21:40 UTC. Points come from merged tasks only: local lab 1, s
 | ART-06: Illustrate the 20 Start Here terms in the Living Lexicon | @WalksWithASwagger | standard |
 | ART-07: Design YouTube thumbnails for 10 BC + AI talks from real frames | @domdoss | local-lab |
 | CT-04: Local lab bake-off: run one lexicon batch through local models and report what passes | @domdoss | local-lab |
+| DATA-05: Find 40 organizations working with AI in BC outside Metro Vancouver | @domdoss | standard |
 | GAME-01: Build Vancouver as a game world: 8 isometric scenes for Games + AI | @WalksWithASwagger | standard |
 | GAME-02: Compose a start-screen theme and a short sting for Games + AI nights | @domdoss | standard |
+| PAR-01: List 30 BC organizations that publicly sponsor tech, arts and community events | @domdoss | standard |
 | PAR-02: Benchmark 12 sponsorship packages from comparable community organizations | @domdoss | standard |
 | PAR-03: Draft a sponsor and partner playbook: tiers, benefits and what we will not sell | @domdoss | frontier |
 
