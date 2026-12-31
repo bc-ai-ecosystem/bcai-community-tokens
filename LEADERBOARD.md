@@ -1,6 +1,6 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-29 09:14 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2026-12-31 19:10 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
@@ -15,6 +15,7 @@ Updated 2026-12-29 09:14 UTC. Points come from merged tasks only: local lab 1, s
 
 | Task | Who | Tier |
 |---|---|---|
+| ARC-01: Write chapter markers for five more full meetup recordings | @domdoss | local-lab |
 | ART-02: Turn three past Vancouver AI posters into 15-second vertical promo clips | @domdoss | standard |
 | ART-03: Compose intro and outro stings for the BC + AI podcast and videos | @domdoss | standard |
 | ART-05: Make three short bumpers for BC + AI Film Club screenings | @domdoss | standard |
