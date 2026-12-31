@@ -11,17 +11,6 @@
   "accessed": "2026-12-24"
  },
  {
-  "org": "Code & Coffee Vancouver",
-  "country": "Canada",
-  "tierName": "12 Month Exclusive Sponsor",
-  "price": "$4,000 CAD",
-  "whatSponsorsGet": "Logo on the meetup home page, sponsors page and event pages, a company write-up in the monthly invitation email, marketing materials handed out at each event, and a mention by the MC at each event. No other cash sponsor is taken during the 12 months.",
-  "whatIsNotForSale": "not stated",
-  "notes": "Only offered when every other cash sponsor is month to month. The separate venue sponsor package lets the host say a few words at each meetup. Old: last edited in September 2017.",
-  "sourceUrl": "https://github.com/Code-and-Coffee-YVR/sponsorship-package",
-  "accessed": "2026-12-24"
- },
- {
   "org": "WordCamp Canada",
   "country": "Canada",
   "tierName": "Coast to Coast",
@@ -33,17 +22,6 @@
   "accessed": "2026-12-24"
  },
  {
-  "org": "WordCamp Canada",
-  "country": "Canada",
-  "tierName": "Confederation",
-  "price": "$8,000 CAD",
-  "whatSponsorsGet": "4 tickets, a swag bag item, prime table placement, a verbal thank-you during remarks, featured space on the Sponsor Wall, a website article and a place on the session timer slides.",
-  "whatIsNotForSale": "Not on the prospectus page. The WordCamp organizer handbook says WordCamps never provide a speaker slot or attendee information to sponsors.",
-  "notes": "Top 2026 tier, limited to three sponsors. The two tiers between are Maple Leaf at $2,000 and Northern Lights at $5,000. Handbook rule: https://make.wordpress.org/community/handbook/wordcamp-organizer/planning-details/fundraising/local-wordcamp-sponsorship/",
-  "sourceUrl": "https://canada.wordcamp.org/2026/sponsor-prospectus/",
-  "accessed": "2026-12-24"
- },
- {
   "org": "WordCamp Vancouver",
   "country": "Canada",
   "tierName": "Micro Sponsorship",
@@ -51,17 +29,6 @@
   "whatSponsorsGet": "Name, logo and link on the event website, thanks in a blog post, on social media and in a follow-up email, and 1 ticket.",
   "whatIsNotForSale": "Not on the package sheet. The WordCamp organizer handbook says WordCamps never provide a speaker slot or attendee information to sponsors.",
   "notes": "From the 2023 event. The sheet is dated July 1, 2023. It also invites in-kind gifts such as printing and A/V services. Handbook rule: https://make.wordpress.org/community/handbook/wordcamp-organizer/planning-details/fundraising/local-wordcamp-sponsorship/",
-  "sourceUrl": "https://vancouver.wordcamp.org/2023/files/2023/06/WordCamp-Vancouver-2023-Sponsorship-Levels.pdf",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "WordCamp Vancouver",
-  "country": "Canada",
-  "tierName": "Gold Sponsorship",
-  "price": "$2,000 (currency not stated)",
-  "whatSponsorsGet": "Website listing with description, thanks before and after the event, logo on slides between talks and on name badges, 4 tickets, a table, thanks in opening and closing remarks, a giveaway in closing remarks and an invitation to the speaker dinner.",
-  "whatIsNotForSale": "Not on the package sheet. The WordCamp organizer handbook says WordCamps never provide a speaker slot or attendee information to sponsors.",
-  "notes": "From the 2023 event. The sheet is dated July 1, 2023. Silver was $1,000 and Bronze was $500. Handbook rule: https://make.wordpress.org/community/handbook/wordcamp-organizer/planning-details/fundraising/local-wordcamp-sponsorship/",
   "sourceUrl": "https://vancouver.wordcamp.org/2023/files/2023/06/WordCamp-Vancouver-2023-Sponsorship-Levels.pdf",
   "accessed": "2026-12-24"
  },
@@ -99,17 +66,6 @@
   "accessed": "2026-12-24"
  },
  {
-  "org": "Sundar Prize Film Festival",
-  "country": "Canada",
-  "tierName": "Gold",
-  "price": "$15,000 (currency not stated)",
-  "whatSponsorsGet": "Everything in the lower tiers, including a 30 second video before screenings and thanks before every screening block, plus a speaking opportunity, naming recognition for an award, screening block or the festival, and 8 VIP all access passes.",
-  "whatIsNotForSale": "not stated",
-  "notes": "Speaking is sold from this tier up, so this is a contrast for our no paid stage time rule. The 2027 tiers run from $1,000 to $25,000 and up. Sponsors are promised an impact report after the festival.",
-  "sourceUrl": "https://sundarprize.com/wp-content/uploads/2026/06/Sundar-Prize-Film-Festival-Sponsorship-Kit-2027-2.pdf",
-  "accessed": "2026-12-24"
- },
- {
   "org": "BSDCan",
   "country": "Canada",
   "tierName": "Bronze",
@@ -143,17 +99,6 @@
   "accessed": "2026-12-24"
  },
  {
-  "org": "AI Tinkerers Montreal",
-  "country": "Canada",
-  "tierName": "Annual Gold",
-  "price": "$6,000 (currency not stated)",
-  "whatSponsorsGet": "2 guaranteed speaking slots a year, 3 sponsor announcements, a possible webinar, logo on slides, event page and partner page, swag distribution, and a mention in opening and closing remarks.",
-  "whatIsNotForSale": "not stated",
-  "notes": "Top tier. The webinar is subject to review. Speaking slots are guaranteed. Deck posted September 24, 2026.",
-  "sourceUrl": "https://speakerdeck.com/cncfcanada/2026-ai-tinkereres-montreal-sponsor-deck",
-  "accessed": "2026-12-24"
- },
- {
   "org": "Canada Cloud Native Meetups",
   "country": "Canada",
   "tierName": "Silver",
@@ -172,17 +117,6 @@
   "whatSponsorsGet": "Up to 2 tickets, up to 3 more at $50 each, name on the website, and name and link in the thank-you email to attendees.",
   "whatIsNotForSale": "No sponsored talks. Sponsors may submit a proposal like anyone else. No participant contact information, email access or badge scanners.",
   "notes": "Only for organizations with fewer than 20 employees. Old: from the 2017 event. The current rules for all DevOpsDays events still say speaking slots are not sold and attendee contacts are never shared: https://devopsdays.org/sponsor/",
-  "sourceUrl": "https://assets.devopsdays.org/events/2017/vancouver/sponsordevopsdays2017.pdf",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "DevOpsDays Vancouver",
-  "country": "Canada",
-  "tierName": "Gold Package",
-  "price": "$6,000 (currency not stated)",
-  "whatSponsorsGet": "5 tickets, featured logo on the website, logo on attendee emails, a dedicated table, a thank-you email mention, and a one minute pitch to the full audience.",
-  "whatIsNotForSale": "No sponsored talks. Sponsors may submit a proposal like anyone else. No participant contact information, email access or badge scanners.",
-  "notes": "Limited to 10 sponsors. The timed one minute pitch is the only stage time and is kept apart from the talks. Old: from the 2017 event.",
   "sourceUrl": "https://assets.devopsdays.org/events/2017/vancouver/sponsordevopsdays2017.pdf",
   "accessed": "2026-12-24"
  },
@@ -209,17 +143,6 @@
   "accessed": "2026-12-24"
  },
  {
-  "org": "SeaGL (Seattle GNU/Linux Conference)",
-  "country": "United States",
-  "tierName": "Platinum Sponsor",
-  "price": "$12,000 USD and up",
-  "whatSponsorsGet": "Full page in the program guide, sponsor credit for one track and one social event, extra thanks after the keynotes, and everything in Gold, Silver and Bronze.",
-  "whatIsNotForSale": "not stated",
-  "notes": "Volunteer-run, free conference. Bronze is $3,000, Silver $6,000 and Gold $9,000. No level lists a speaking slot. From the 2026 prospectus.",
-  "sourceUrl": "https://seagl.org/sponsors/SeaGL_Partnership_Sponsor_Prospectus_2026.pdf",
-  "accessed": "2026-12-24"
- },
- {
   "org": "PyOhio",
   "country": "United States",
   "tierName": "Bronze",
@@ -227,17 +150,6 @@
   "whatSponsorsGet": "Logo on the website sponsor page and the thank-you slide, and a quarter page ad in the printed program.",
   "whatIsNotForSale": "Sponsor talks must go through the call for proposals and be approved. Organizers may reject a talk.",
   "notes": "Volunteer-organized conference with free admission. No talk comes with this tier. A small business tier for 1 to 10 employees starts at $1,500. From the 2026 prospectus.",
-  "sourceUrl": "https://www.pyohio.org/2026/files/PyOhio-2026-Sponsorship-Prospectus.pdf",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "PyOhio",
-  "country": "United States",
-  "tierName": "Platinum",
-  "price": "$10,000 USD",
-  "whatSponsorsGet": "A 25 minute sponsor talk, a two minute introduction, booth, banner in the main spaces, website logo with description, full page program ad, job listing, swag distribution, social media and email mentions, and 3 T-shirts.",
-  "whatIsNotForSale": "Sponsor talks must go through the call for proposals and be approved. Organizers may reject a talk. The two minute introduction also needs approval.",
-  "notes": "Limited to 2 sponsors. Speaking is sold here with a review step, so this is a contrast for our draft. From the 2026 prospectus.",
   "sourceUrl": "https://www.pyohio.org/2026/files/PyOhio-2026-Sponsorship-Prospectus.pdf",
   "accessed": "2026-12-24"
  },
@@ -253,39 +165,6 @@
   "accessed": "2026-12-24"
  },
  {
-  "org": "IndieWebCamp",
-  "country": "United States (international events)",
-  "tierName": "Silver Individual Event Sponsor",
-  "price": "$1,000 USD",
-  "whatSponsorsGet": "Logo on the event page and in the website footer, verbal thank-yous, the right to hand out T-shirts and stickers, and a physical banner during the two-day event.",
-  "whatIsNotForSale": "No formal speaking slots, according to the current wiki page.",
-  "notes": "The sources disagree. The April 2017 PDF prospectus gives this tier a 5 minute presentation slot in the opening session. The wiki does not list it.",
-  "sourceUrl": "https://indieweb.org/how-to-sponsor",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "IndieWebCamp",
-  "country": "United States (international events)",
-  "tierName": "Platinum Full-Year Event Sponsor",
-  "price": "$2,500 USD",
-  "whatSponsorsGet": "Logo on each event page and in the website footer for a year, verbal thank-yous at each event, and the right to hand out T-shirts and stickers.",
-  "whatIsNotForSale": "No formal speaking slots, according to the current wiki page.",
-  "notes": "Covers a year of events. Neither the wiki nor the April 2017 PDF gives this tier a banner, although the cheaper Silver tier has one.",
-  "sourceUrl": "https://indieweb.org/how-to-sponsor",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "IndieWebCamp",
-  "country": "United States (international events)",
-  "tierName": "Diamond Full-Year Event Sponsor",
-  "price": "$5,000 USD",
-  "whatSponsorsGet": "Logo on each event page and in the website footer for a year, verbal thank-yous at each event, the right to hand out T-shirts and stickers, and a physical banner during each two-day event.",
-  "whatIsNotForSale": "No formal speaking slots, according to the current wiki page.",
-  "notes": "Top tier. The sources disagree. The April 2017 PDF prospectus gives this tier a 5 minute presentation slot in the opening session. The wiki does not list it.",
-  "sourceUrl": "https://indieweb.org/how-to-sponsor",
-  "accessed": "2026-12-24"
- },
- {
   "org": "PyGotham (Big Apple Py)",
   "country": "United States",
   "tierName": "Silver Corporate Sponsorship",
@@ -297,28 +176,6 @@
   "accessed": "2026-12-24"
  },
  {
-  "org": "PyGotham (Big Apple Py)",
-  "country": "United States",
-  "tierName": "Gold Corporate Sponsorship",
-  "price": "$3,000 USD",
-  "whatSponsorsGet": "Video ads between sessions, plus everything in Silver: chat server access during the conference, opt-in attendee contact sharing, logo and text in conference media, social media announcements, and priority access to 2024 sponsorship.",
-  "whatIsNotForSale": "Attendee contact details are shared only for people who opt in. Conference staff must approve all video ads.",
-  "notes": "Old: from the 2023 event. The logo on the video bumper is Platinum only. Community and open source groups can ask for an equivalent of this tier.",
-  "sourceUrl": "https://2023.pygotham.tv/sponsors/prospectus/",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "PyGotham (Big Apple Py)",
-  "country": "United States",
-  "tierName": "Platinum Corporate Sponsorship",
-  "price": "$6,000 USD",
-  "whatSponsorsGet": "Logo on the video bumper, video ads between sessions, and everything in Silver: chat server access during the conference, opt-in attendee contact sharing, logo and text in conference media, social media announcements, and priority access to 2024 sponsorship.",
-  "whatIsNotForSale": "Attendee contact details are shared only for people who opt in. Conference staff must approve all video ads.",
-  "notes": "Old: from the 2023 event. Limited to 4 sponsors. Sign language interpreting and captioning can be sponsored as add-ons.",
-  "sourceUrl": "https://2023.pygotham.tv/sponsors/prospectus/",
-  "accessed": "2026-12-24"
- },
- {
   "org": "LinuxFest Northwest",
   "country": "United States",
   "tierName": "Bronze Sponsor",
@@ -326,50 +183,6 @@
   "whatSponsorsGet": "5 foot table in the expo hall, small logo on the website, T-shirts for 2 people, and session prioritization.",
   "whatIsNotForSale": "not stated",
   "notes": "Free community event in Bellingham, Washington, run by a nonprofit. The 2027 call for sponsors closes February 26, and T-shirt placement is not guaranteed after that. Session prioritization is listed as a benefit but not explained.",
-  "sourceUrl": "https://www.lfnw.org/static/lfnw/lfnw2027SponsorshipProspectus.pdf",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "LinuxFest Northwest",
-  "country": "United States",
-  "tierName": "Silver Sponsor",
-  "price": "$1,500 USD",
-  "whatSponsorsGet": "5 foot table or 10 foot poster space, medium logo on the website, T-shirts for 2 people, session prioritization, and logo and name on the event T-shirts.",
-  "whatIsNotForSale": "not stated",
-  "notes": "From the 2027 prospectus. Session prioritization is listed as a benefit but not explained.",
-  "sourceUrl": "https://www.lfnw.org/static/lfnw/lfnw2027SponsorshipProspectus.pdf",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "LinuxFest Northwest",
-  "country": "United States",
-  "tierName": "Gold Sponsor",
-  "price": "$3,000 USD",
-  "whatSponsorsGet": "10 foot table or poster space, large logo on the website, T-shirts for 4 people, session prioritization, booth location prioritization, and logo and name on the event T-shirts.",
-  "whatIsNotForSale": "not stated",
-  "notes": "The 2027 prospectus suggests this level for most commercial organizations. Session prioritization is listed as a benefit but not explained.",
-  "sourceUrl": "https://www.lfnw.org/static/lfnw/lfnw2027SponsorshipProspectus.pdf",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "LinuxFest Northwest",
-  "country": "United States",
-  "tierName": "Title Sponsor (Exclusive)",
-  "price": "$7,000 USD",
-  "whatSponsorsGet": "20 foot booth space near the raffle, largest logo on the website, T-shirts for 6 people, top session prioritization, logo and name on the event T-shirts, and the option to provide lanyards.",
-  "whatIsNotForSale": "not stated",
-  "notes": "One sponsor only. From the 2027 prospectus. Session prioritization is listed as a benefit but not explained.",
-  "sourceUrl": "https://www.lfnw.org/static/lfnw/lfnw2027SponsorshipProspectus.pdf",
-  "accessed": "2026-12-24"
- },
- {
-  "org": "LinuxFest Northwest",
-  "country": "United States",
-  "tierName": "Coffee Sponsor",
-  "price": "$2,000 USD",
-  "whatSponsorsGet": "A table sign with the sponsor's logo at the coffee station, logo on the website, and T-shirts for 2 people.",
-  "whatIsNotForSale": "not stated",
-  "notes": "Pays for coffee from local providers, served by volunteers. A model for sponsoring one plain cost. From the 2027 prospectus.",
   "sourceUrl": "https://www.lfnw.org/static/lfnw/lfnw2027SponsorshipProspectus.pdf",
   "accessed": "2026-12-24"
  }
