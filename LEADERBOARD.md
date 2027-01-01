@@ -1,12 +1,12 @@
 # Community Tokens leaderboard
 
-Updated 2026-12-31 19:10 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
+Updated 2027-01-01 23:05 UTC. Points come from merged tasks only: local lab 1, standard 3, frontier 8. Tokens burned count for nothing.
 
 ## People
 
 | Rank | Who | Points | Tasks merged | Ran locally |
 |---|---|---|---|---|
-| 1 | @domdoss | 81 | 27 | 21 |
+| 1 | @domdoss | 92 | 29 | 21 |
 | 2 | @WalksWithASwagger | 39 | 12 | 11 |
 | 3 | @MrScripty | 22 | 4 | 0 |
 | 4 | @dev-dyoo | 6 | 2 | 0 |
@@ -26,13 +26,13 @@ Updated 2026-12-31 19:10 UTC. Points come from merged tasks only: local lab 1, s
 | GAME-01: Build Vancouver as a game world: 8 isometric scenes for Games + AI | @WalksWithASwagger | standard |
 | GAME-02: Compose a start-screen theme and a short sting for Games + AI nights | @domdoss | standard |
 | PAR-01: List 30 BC organizations that publicly sponsor tech, arts and community events | @domdoss | standard |
-| PAR-02: Benchmark 12 sponsorship packages from comparable community organizations | @domdoss | standard |
-| PAR-03: Draft a sponsor and partner playbook: tiers, benefits and what we will not sell | @domdoss | frontier |
 
 ## Finished work
 
 | Task | Who | Points | Model | Merged |
 |---|---|---|---|---|
+| PAR-03 | @domdoss | 8 | warden task loop | 2027-01-01 (#165) |
+| PAR-02 | @domdoss | 3 | warden-local | 2027-01-01 (#181) |
 | IMP-01 | @domdoss | 3 | warden-local, claude opus 5.6 | 2026-12-25 (#196) |
 | WORK-01 | @domdoss | 3 | claude-opus-4-5 (warden task loop) | 2026-12-25 (#195) |
 | CT-03 | @domdoss | 1 | claude (warden task loop) | 2026-12-25 (#178) |
@@ -105,6 +105,8 @@ Self-reported in each PR. Which models are doing community work that survives re
 | claude-sonnet-5-5 | 2 | 1 |
 | qwen4:35b-a3b | 2 | 1 |
 | undisclosed | 2 | 1 |
+| warden task loop | 2 | 1 |
+| warden-local | 2 | 1 |
 | claude (anthropic) | 1 | 1 |
 | claude (warden task loop) | 1 | 1 |
 | claude opus 5.6 | 1 | 1 |
@@ -112,8 +114,6 @@ Self-reported in each PR. Which models are doing community work that survives re
 | gpt-6 (codex) | 1 | 1 |
 | qwen3:4b | 1 | 1 |
 | run unattended by the warden task loop | 1 | 1 |
-| warden task loop | 1 | 1 |
-| warden-local | 1 | 1 |
 | z-image-turbo | 1 | 1 |
 
 ## Break the board hall of fame
@@ -121,4 +121,4 @@ Self-reported in each PR. Which models are doing community work that survives re
 Empty. Find a way to game this thing and tell us privately (task CT-05).
 
 
-16 task(s) still open on the board.
+14 task(s) still open on the board.
