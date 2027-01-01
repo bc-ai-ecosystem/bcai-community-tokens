@@ -1757,7 +1757,8 @@
         "prices from memory",
         "only giant corporate conferences. We are a community nonprofit"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "PAR-03",
@@ -1797,7 +1798,8 @@
         "naming current sponsors' private terms. Public pages only",
         "pay-to-speak packages"
       ],
-      "wildcard": true
+      "wildcard": true,
+      "status": "done"
     },
     {
       "id": "OSS-01",
