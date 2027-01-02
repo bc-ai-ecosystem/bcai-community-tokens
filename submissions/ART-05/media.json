@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Welcome bumper",
+    "kind": "video",
+    "file": "welcome.mp4",
+    "size": "1920x1080",
+    "seconds": 6,
+    "tool": "ffmpeg and Python (make_bumpers.py): drawn text, light and shapes",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech, silent. On-screen text: welcome. BC + AI FILM CLUB",
+    "alt": "The word welcome rises into place in large white letters on dark navy. A lime line draws out below it, then BC + AI FILM CLUB appears. A soft light and rows of film perforations drift slowly."
+  },
+  {
+    "title": "Phones down, film up bumper",
+    "kind": "video",
+    "file": "phones-down-film-up.mp4",
+    "size": "1920x1080",
+    "seconds": 8,
+    "tool": "ffmpeg and Python (make_bumpers.py): drawn text, light and shapes",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech, silent. On-screen text: PHONES DOWN, FILM UP. BC + AI FILM CLUB",
+    "alt": "PHONES DOWN settles downward in large white letters, then FILM UP rises in lime below it, on dark navy. A lime line and BC + AI FILM CLUB follow. A soft light and rows of film perforations drift slowly."
+  },
+  {
+    "title": "Thanks for coming bumper",
+    "kind": "video",
+    "file": "thanks-for-coming.mp4",
+    "size": "1920x1080",
+    "seconds": 7,
+    "tool": "ffmpeg and Python (make_bumpers.py): drawn text, light and shapes",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech, silent. On-screen text: thanks for coming. BC + AI FILM CLUB",
+    "alt": "The words thanks for coming rise into place in large white letters on dark navy. A lime line and BC + AI FILM CLUB follow. A soft light and rows of film perforations drift slowly."
+  }
+]
