@@ -19,7 +19,7 @@ async function readJson(file) {
   }
 }
 
-export async function runEval(taskId, { base = root } = {}) {
+export async function runEval(taskId, { base = root, now = new Date() } = {}) {
   const { tasks } = await readJson(path.join(root, 'tasks', 'tasks.json'));
   const task = tasks.find((t) => t.id === taskId);
   if (!task) return [`unknown task ${taskId}`];
@@ -28,9 +28,9 @@ export async function runEval(taskId, { base = root } = {}) {
   try {
     switch (task.eval) {
       case 'lexicon':
-        return checkLexicon(task, await readJson(path.join(dir, 'entries.json')));
+        return checkLexicon(task, await readJson(path.join(dir, 'entries.json')), { now });
       case 'sourced-table':
-        return checkSourcedTable(task, await readJson(path.join(dir, 'rows.json')));
+        return checkSourcedTable(task, await readJson(path.join(dir, 'rows.json')), { now });
       case 'chapters':
         return checkChapters(task, await readJson(path.join(dir, 'chapters.json')));
       case 'doc':
