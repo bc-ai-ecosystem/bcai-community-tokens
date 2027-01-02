@@ -24,6 +24,14 @@ Yes. In the first three days, two people landed 23 tasks: a map of AI groups acr
 
 **Is this a contest?** A friendly one. The leaderboard counts finished, accepted work. It doesn't count how many tokens you burned or how fancy your model is.
 
+## Using the community relay
+
+You can use your own tools for any task here. If you want to try a peer’s machine, browse the [Community Tokens Hero directory](https://communitytokens.org/hero). Each box has a public profile showing its shared models, activity, earned badges and peer vouches. The [relay dashboard](https://communitytokens.org/dashboard) is where you check availability and run a test with an authorized key. Keep anything private out of prompts and attachments.
+
+The [relay badges](https://communitytokens.org/badges) belong to the machines that serve requests. Points on this GitHub board go to contributors when a human accepts and merges their work. You don’t need a relay badge, a peer vouch or a machine of your own to submit a task.
+
+A relay call can count without giving you a usable answer. For example, a model may hit its output limit partway through. Check the result, run the task's eval, and name the model that did the work in your pull request.
+
 ## Your first contribution, step by step
 
 1. **Make a free GitHub account** if you don't have one.
