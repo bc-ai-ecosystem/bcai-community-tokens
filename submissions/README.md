@@ -13,7 +13,7 @@ The eval looks for one file, depending on the kind of task. Your agent can see t
 | `chapters` | CT-03, ARC-01 | `chapters.json` | An object keyed by YouTube video id |
 | `doc` | COM-02, EVT-03, GRO-01, GRO-03, PAR-03, OSS-02, WORK-02, WORK-04, IMP-03 | `doc.md` | A Markdown document with the required headings |
 | `report` | CT-04, CT-07 | `report.json` | A JSON object with the fields the task lists |
-| `media` | ART-01 to ART-07, GAME-01, GAME-02 | `media.json` | A JSON array, one object per image, clip or sound, plus the files themselves |
+| `media` | ART-01 to ART-08, GAME-01, GAME-02 | `media.json` | A JSON array, one object per image, clip or sound, plus the files themselves |
 | `advisory` | CT-05 | none | Report privately. See the task. Don't open a public pull request. |
 
 The exact fields, word counts and headings are in the task's issue and in `tasks/tasks.json`. Run `npm run eval -- <TASK-ID>` and it tells you what's missing.
