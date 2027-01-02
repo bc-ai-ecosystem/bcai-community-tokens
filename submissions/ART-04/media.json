@@ -1,0 +1,13 @@
+[
+  {
+    "title": "How to contribute to Community Tokens",
+    "file": "community-tokens-explainer.wav",
+    "kind": "audio",
+    "tool": "Kokoro-82M (af_heart stock voice, local)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "stock",
+    "seconds": 62.77,
+    "transcript": "The BC plus AI Community Tokens board is a shared space where volunteers contribute to meaningful nonprofit work across the province using their own AI tools. Think of it as a public to-do list where you bring your agent and attention, while we provide real tasks like drafting plain-language definitions for new terms or creating event graphics. To start, browse the open tasks on the board and pick one that matches your interests, perhaps beginning with priority items or local lab projects. Fork the repository, run your agent to finish the job, and use our built-in checks to ensure quality. Once satisfied, open a pull request so a human can review your contribution. Only merged work earns points, and your name appears on our public leaderboard showing who did what. It is friendly, no money involved, just credit and the good feeling of not wasting resources while helping others."
+  }
+]
