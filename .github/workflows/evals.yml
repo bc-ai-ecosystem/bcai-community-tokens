@@ -24,7 +24,7 @@ jobs:
       - name: Board tests
         run: npm test
       - name: Disclosure, scope and task eval
-        env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        # HEAD is GitHub's test merge of this PR into main, so HEAD^1 is main as it is now.
+        # The event's base.sha can be older, which counts other people's merged files as this PR's.
         run: |
-          CHANGED_FILES="$(git diff --name-only "$BASE_SHA"...HEAD)" node evals/check-pr.mjs
+          CHANGED_FILES="$(git diff --name-only HEAD^1 HEAD)" node evals/check-pr.mjs
